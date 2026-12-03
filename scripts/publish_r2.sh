@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: GPL-3.0-only
+# Copyright (C) 2026 WickedYoda
 # Push a local mirror tree to Cloudflare R2 with rclone.
 #
 #   export R2_ACCOUNT_ID=xxxxxxxx

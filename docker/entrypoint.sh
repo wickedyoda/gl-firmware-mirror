@@ -1,4 +1,6 @@
 #!/bin/sh
+# SPDX-License-Identifier: GPL-3.0-only
+# Copyright (C) 2026 WickedYoda
 # Container entrypoint: seed the catalogue, build the page, keep it fresh,
 # optionally mirror firmware, then hand over to nginx.
 set -eu

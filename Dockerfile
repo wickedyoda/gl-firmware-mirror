@@ -4,7 +4,7 @@ FROM python:3.12-alpine
 
 LABEL org.opencontainers.image.source="https://github.com/wickedyoda/gl-firmware-mirror" \
       org.opencontainers.image.description="Self-hosted GL.iNet firmware mirror: catalogue, download page, verified file store" \
-      org.opencontainers.image.licenses="MIT"
+      org.opencontainers.image.licenses="GPL-3.0-only"
 
 # nginx serves the files (Range, ETag, immutable caching); python refreshes the
 # catalogue and optionally mirrors firmware in the background.

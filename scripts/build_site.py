@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-only
+# Copyright (C) 2026 WickedYoda
 """Build a static download page from the catalogue.
 
     ./scripts/build_site.py                      # dist/index.html
