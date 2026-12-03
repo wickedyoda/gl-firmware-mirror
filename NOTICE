@@ -1,0 +1,22 @@
+gl-firmware-mirror
+A self-hosted catalogue and mirror of GL.iNet firmware builds.
+
+Copyright (C) 2026 WickedYoda
+
+This program is free software: you can redistribute it and/or modify it under the
+terms of the GNU General Public License as published by the Free Software Foundation,
+version 3 of the License.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+PARTICULAR PURPOSE. See the GNU General Public License for more details.
+
+The full licence text is in LICENSE. If it is missing, see
+<https://www.gnu.org/licenses/>.
+
+--------------------------------------------------------------------------------
+
+The firmware binaries this software catalogues, downloads and serves are NOT
+covered by this licence. They are published by GL.iNet and remain their property.
+This project only indexes them, verifies them against the sha256 GL.iNet publishes,
+and serves them. It is a convenience mirror, not an official channel.
