@@ -86,6 +86,14 @@ jobs:
           exit-code: '1'
           format: table
 
+      # --- The deployment bundle has to be loadable ---------------------------
+      - name: Compose bundle validates
+        run: |
+          set -euo pipefail
+          docker compose -f docker-compose/docker-compose.yml \
+                         --env-file docker-compose/.env config -q
+          echo "docker-compose/ is valid"
+
       # --- No secrets or site details committed -----------------------------
       - name: No credentials in tracked files
         run: |
@@ -94,8 +102,11 @@ jobs:
             echo "::error::credential-like string found in a tracked file"
             exit 1
           fi
-          if git ls-files | grep -E '(^|/)\.env$'; then
-            echo "::error::.env is tracked"
+          # The deployment bundle ships docker-compose/.env with configuration only
+          # (no credentials). Any other .env is a leak waiting to happen.
+          bad="$(git ls-files | grep -E '(^|/)\.env$' | grep -v '^docker-compose/\.env$' || true)"
+          if [ -n "$bad" ]; then
+            echo "::error::unexpected tracked .env: $bad"
             exit 1
           fi
-          echo "no credentials in tracked files; .env is not tracked"
+          echo "no credentials in tracked files; only docker-compose/.env is tracked"

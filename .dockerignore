@@ -1,0 +1,14 @@
+# The image copies only scripts/, catalog/ and docker/ — everything else is noise
+# in the build context. With the bundle's `context: ..`, this also keeps .git,
+# generated output and the deployment folder out of the upload.
+.git
+.github
+docker-compose
+dist
+files
+worker
+*.part
+*.md
+__pycache__
+*.pyc
+.venv

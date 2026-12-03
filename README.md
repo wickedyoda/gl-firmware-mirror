@@ -135,13 +135,18 @@ docker run -d --name gl-firmware-mirror -p 8080:8080 \
   ghcr.io/wickedyoda/gl-firmware-mirror:latest
 ```
 
-Or with Compose (see `docker-compose.yml` and `.env.example`):
+Or with Compose — the whole deployment is two files in [`docker-compose/`](docker-compose/):
 
 ```bash
-cp .env.example .env      # set MIRROR_BASE_URL, MIRROR_MODELS, PORT
+cd docker-compose
+docker compose pull      # or: docker compose up -d --build
 docker compose up -d
 curl -s localhost:8080/healthz
 ```
+
+Edit `docker-compose/.env` first: `MIRROR_BASE_URL` is the URL that appears in every
+download link, and `MIRROR_MODELS` decides whether firmware is stored locally or the
+links simply point at fw.gl-inet.com. There are no credentials in it.
 
 ### It runs as a non-root user
 
@@ -152,7 +157,7 @@ That makes ownership of the data directory the one thing to get right:
 
 | Mount | First run |
 |---|---|
-| **Named volume** (default in `docker-compose.yml`) | works — Docker initialises it from the image, so uid 100 owns it |
+| **Named volume** (the `DATA_PATH` default in `docker-compose/.env`) | works — Docker initialises it from the image, so uid 100 owns it |
 | **Bind mount** of a host path | `mkdir -p /srv/gl-fw && chown -R 100:101 /srv/gl-fw` first |
 
 A root-owned bind mount does not crash the container: it warns, serves the
