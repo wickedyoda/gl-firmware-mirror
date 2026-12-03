@@ -82,7 +82,13 @@ jobs:
         run: |
           set -euo pipefail
           echo "testing $IMAGE"
-          docker pull "$IMAGE"
+          # A PR builds a local tag, which cannot be pulled; a push or dispatch has
+          # already pushed, so pull the published image and test the bytes people
+          # will actually get.
+          case "$IMAGE" in
+            ghcr.io/*) docker pull "$IMAGE" ;;
+            *) echo "local build, nothing to pull" ;;
+          esac
           docker run -d --name smoke -p 18080:8080 "$IMAGE"
           trap 'docker rm -f smoke >/dev/null 2>&1 || true' EXIT
 
