@@ -1,0 +1,101 @@
+name: Security
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: '23 4 * * *'   # daily, 04:23 UTC — advisories land faster than releases
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  security-events: write
+
+concurrency:
+  group: security-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  security:
+    name: Security
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      # --- Python static analysis -------------------------------------------
+      # The scripts are standard library only, so there is no dependency tree to
+      # audit; bandit is the check that matters (subprocess, urllib, file writes,
+      # path handling).
+      - name: Bandit
+        run: |
+          set -euo pipefail
+          python -m pip install --quiet 'bandit[sarif]==1.8.6'
+          bandit -r scripts -f sarif -o bandit.sarif -ll
+          bandit -r scripts -ll -q
+
+      - name: Upload Bandit results
+        if: always()
+        uses: github/codeql-action/upload-sarif@v3
+        with:
+          sarif_file: bandit.sarif
+          category: bandit
+
+      # --- Syntax and shell hygiene -----------------------------------------
+      - name: Compile the scripts
+        run: python -m py_compile scripts/*.py
+
+      - name: Shell scripts parse
+        run: |
+          set -euo pipefail
+          for f in $(git ls-files '*.sh'); do bash -n "$f" && echo "ok  $f"; done
+
+      # --- Secrets and configuration ----------------------------------------
+      - name: Trivy
+        uses: aquasecurity/trivy-action@0.28.0
+        with:
+          scan-type: fs
+          scan-ref: .
+          scanners: secret,config
+          severity: HIGH,CRITICAL
+          ignore-unfixed: true
+          format: sarif
+          output: trivy-results.sarif
+
+      - name: Upload Trivy results
+        if: always()
+        uses: github/codeql-action/upload-sarif@v3
+        with:
+          sarif_file: trivy-results.sarif
+          category: trivy
+
+      # A HIGH/CRITICAL finding fails the build, so the backlog cannot grow silently.
+      - name: Fail on HIGH/CRITICAL
+        uses: aquasecurity/trivy-action@0.28.0
+        with:
+          scan-type: fs
+          scan-ref: .
+          scanners: secret,config
+          severity: HIGH,CRITICAL
+          ignore-unfixed: true
+          exit-code: '1'
+          format: table
+
+      # --- No secrets or site details committed -----------------------------
+      - name: No credentials in tracked files
+        run: |
+          set -euo pipefail
+          if git grep -nEi '(ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16}|-----BEGIN [A-Z ]*PRIVATE KEY-----)' -- .; then
+            echo "::error::credential-like string found in a tracked file"
+            exit 1
+          fi
+          if git ls-files | grep -E '(^|/)\.env$'; then
+            echo "::error::.env is tracked"
+            exit 1
+          fi
+          echo "no credentials in tracked files; .env is not tracked"

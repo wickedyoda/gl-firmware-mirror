@@ -65,8 +65,23 @@ def already_good(path: str, want: str | None) -> bool:
     return sha256_file(path) == want.lower()
 
 
+def check_url(url: str) -> str:
+    """Refuse anything that is not https.
+
+    The URL comes from the catalogue, and the catalogue is input: treat it as
+    untrusted. This guard is what makes the urlopen below safe.
+    """
+    parsed = urllib.parse.urlparse(url)
+    if parsed.scheme != "https":
+        raise ValueError(f"refusing non-https URL: {url}")
+    if not parsed.hostname:
+        raise ValueError(f"refusing URL with no host: {url}")
+    return url
+
+
 def download(url: str, dest: str, want: str | None, retries: int = 3) -> tuple[str, int]:
     """Download one file. Returns (status, bytes_written)."""
+    check_url(url)
     os.makedirs(os.path.dirname(dest) or ".", exist_ok=True)
     part = dest + ".part"
     have = os.path.getsize(part) if os.path.exists(part) else 0
@@ -77,7 +92,8 @@ def download(url: str, dest: str, want: str | None, retries: int = 3) -> tuple[s
             headers["Range"] = f"bytes={have}-"
         req = urllib.request.Request(url, headers=headers)
         try:
-            with urllib.request.urlopen(req, timeout=60) as resp:
+            # check_url() at the top of download() pins the scheme to https.
+            with urllib.request.urlopen(req, timeout=60) as resp:  # nosec B310
                 mode = "ab" if (have and resp.status == 206) else "wb"
                 if mode == "wb":
                     have = 0
