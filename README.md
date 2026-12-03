@@ -114,6 +114,54 @@ Run `--verify-only` on a schedule (or after a disk error) to re-hash the tree:
 verified 693/693; missing 0, corrupt 0
 ```
 
+## Running it as a container
+
+The image serves the page, the catalogue and (optionally) mirrored firmware from a
+single container: nginx for the files, a background loop that keeps the catalogue
+current and mirrors whatever models you name.
+
+```bash
+# catalogue-only site, links point at fw.gl-inet.com
+docker run -d --name gl-firmware-mirror -p 8080:8080 \
+  -v /srv/gl-fw:/data \
+  ghcr.io/wickedyoda/gl-firmware-mirror:latest
+
+# with firmware mirrored locally for a few models
+docker run -d --name gl-firmware-mirror -p 8080:8080 \
+  -v /srv/gl-fw:/data \
+  -e MIRROR_BASE_URL=http://gl-fw.example.internal:8080 \
+  -e MIRROR_MODELS=RM1,RM10,be14000 \
+  -e MIRROR_CHANNEL=stable \
+  ghcr.io/wickedyoda/gl-firmware-mirror:latest
+```
+
+Or with Compose (see `docker-compose.yml` and `.env.example`):
+
+```bash
+cp .env.example .env      # set MIRROR_BASE_URL, MIRROR_MODELS, PORT
+docker compose up -d
+curl -s localhost:8080/healthz
+```
+
+| Variable | Default | Meaning |
+|---|---|---|
+| `MIRROR_BASE_URL` | *(empty)* | Host used in download links; empty links to fw.gl-inet.com |
+| `MIRROR_MODELS` | *(empty)* | Comma-separated model codes to mirror locally. Empty = catalogue only |
+| `MIRROR_CHANNEL` | `stable` | `stable`, `beta`, `testing`, `clean`, `legacy`, `tor`, `snapshot`, or `all` |
+| `MIRROR_JOBS` | `2` | Parallel downloads |
+| `MIRROR_INTERVAL` | `86400` | Seconds between mirror passes |
+| `MIRROR_ON_START` | `true` | Mirror immediately on boot |
+| `REFRESH_INTERVAL` | `21600` | Seconds between catalogue refreshes |
+| `REFRESH_ON_START` | `true` | Crawl once at boot |
+
+Layout inside the container: `/data/catalog` (index), `/data/files` (firmware, path
+preserved from upstream), `/usr/share/nginx/html` (generated page). Mount one volume
+at `/data` and everything survives a restart.
+
+`/healthz` returns `ok`; `/catalog.json` is the machine-readable index. Firmware is
+served with `Accept-Ranges`, so resumed downloads work, and the hash of what you
+download matches the sha256 on the page.
+
 ## Hosting on Cloudflare (like the reference mirror)
 
 ```bash
