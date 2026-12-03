@@ -1,5 +1,16 @@
 name: gl-firmware-mirror
 
+# The image runs as the unprivileged nginx user, uid 100. A named volume is the
+# default because Docker initialises it from the image, so the ownership is right
+# on the first run.
+#
+# To keep the firmware on a specific disk instead, replace `- data:/data` below
+# with `- ${DATA_PATH}:/data` and chown the host directory once:
+#   mkdir -p /srv/gl-fw && chown -R 100:101 /srv/gl-fw
+#
+# A root-owned bind mount is not fatal: the container warns, serves the catalogue
+# baked into the image and disables mirroring rather than crash-looping.
+
 services:
   mirror:
     image: ghcr.io/wickedyoda/gl-firmware-mirror:${IMAGE_TAG:-latest}
@@ -25,10 +36,13 @@ services:
       MIRROR_INTERVAL: ${MIRROR_INTERVAL:-86400}
       MIRROR_ON_START: ${MIRROR_ON_START:-true}
     volumes:
-      - ${DATA_PATH:-./data}:/data
+      - data:/data
     healthcheck:
       test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8080/healthz"]
       interval: 30s
       timeout: 5s
       retries: 3
       start_period: 20s
+
+volumes:
+  data:

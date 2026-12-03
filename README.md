@@ -143,6 +143,22 @@ docker compose up -d
 curl -s localhost:8080/healthz
 ```
 
+### It runs as a non-root user
+
+The image sets `USER nginx` (uid **100**) and never needs root: the listener is
+8080, logs go to stdout/stderr, and the pid and temp paths live under `/tmp`.
+
+That makes ownership of the data directory the one thing to get right:
+
+| Mount | First run |
+|---|---|
+| **Named volume** (default in `docker-compose.yml`) | works — Docker initialises it from the image, so uid 100 owns it |
+| **Bind mount** of a host path | `mkdir -p /srv/gl-fw && chown -R 100:101 /srv/gl-fw` first |
+
+A root-owned bind mount does not crash the container: it warns, serves the
+catalogue baked into the image, and disables mirroring. Fix the ownership and
+restart to enable it.
+
 | Variable | Default | Meaning |
 |---|---|---|
 | `MIRROR_BASE_URL` | *(empty)* | Host used in download links; empty links to fw.gl-inet.com |

@@ -15,11 +15,24 @@ MIRROR_JOBS="${MIRROR_JOBS:-2}"
 MIRROR_INTERVAL="${MIRROR_INTERVAL:-86400}"
 MIRROR_ON_START="${MIRROR_ON_START:-true}"
 
-mkdir -p "$CATALOG_DIR" "$FILES_DIR" "$SITE_DIR"
+# The image runs unprivileged. A named volume inherits the image directory's
+# ownership (uid 101) and just works; a bind mount does not, so say exactly what
+# to do rather than dying with "Permission denied".
+if ! mkdir -p "$CATALOG_DIR" "$FILES_DIR" 2>/dev/null; then
+    echo "[entrypoint] WARNING: $DATA_DIR is not writable by uid $(id -u)."
+    echo "[entrypoint]   Bind mount? Run: chown -R $(id -u):$(id -g) <host path>"
+    echo "[entrypoint]   Or use the named volume from docker-compose.yml."
+    echo "[entrypoint]   Serving the catalogue baked into the image; mirroring disabled."
+    CATALOG_DIR=/app/catalog
+    FILES_DIR=/app/catalog/files
+    MIRROR_MODELS=""
+    MIRROR_ON_START="false"
+fi
+mkdir -p "$SITE_DIR" 2>/dev/null || true
 
 # First run: use the catalogue baked into the image so the page is never empty,
 # even with no network.
-if [ ! -f "$CATALOG_DIR/index.json" ]; then
+if [ ! -f "$CATALOG_DIR/index.json" ] && [ "$CATALOG_DIR" != "/app/catalog" ]; then
     echo "[entrypoint] seeding catalogue from image"
     cp -R /app/catalog/. "$CATALOG_DIR"/ 2>/dev/null || true
 fi

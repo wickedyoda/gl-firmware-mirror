@@ -8,17 +8,24 @@ LABEL org.opencontainers.image.source="https://github.com/wickedyoda/gl-firmware
 
 # nginx serves the files (Range, ETag, immutable caching); python refreshes the
 # catalogue and optionally mirrors firmware in the background.
+#
+# Runs as the unprivileged `nginx` user (uid 101). Nothing here needs root: the
+# listener is 8080, logs go to stdout/stderr, and the pid and temp paths live
+# under /tmp.
 RUN apk add --no-cache nginx curl tzdata \
- && mkdir -p /app /data /usr/share/nginx/html /run/nginx
+ && mkdir -p /app /data/catalog /data/files /usr/share/nginx/html /tmp/nginx \
+ && chown -R nginx:nginx /data /usr/share/nginx/html /tmp/nginx
 
 WORKDIR /app
-COPY scripts/ /app/scripts/
-COPY catalog/ /app/catalog/
+COPY --chown=nginx:nginx scripts/ /app/scripts/
+COPY --chown=nginx:nginx catalog/ /app/catalog/
 COPY docker/nginx.conf /etc/nginx/nginx.conf
 COPY docker/entrypoint.sh /entrypoint.sh
 
 RUN chmod +x /app/scripts/*.py /entrypoint.sh \
  && python3 -m py_compile /app/scripts/*.py
+
+USER nginx
 
 ENV DATA_DIR=/data \
     SITE_DIR=/usr/share/nginx/html \
