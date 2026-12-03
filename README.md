@@ -339,6 +339,8 @@ docker-compose/
   README.md               deploy notes
 
 Dockerfile                nginx + python, runs as uid 100
+LICENSE                   GNU GPL v3.0, verbatim
+NOTICE                    copyright, and the firmware exclusion
 worker/                   Cloudflare Worker + wrangler config
 ```
 
@@ -401,9 +403,12 @@ still render — links then point at `fw.gl-inet.com`.
 
 ## Licence
 
-**GNU General Public License v3.0** — see [LICENSE](LICENSE). You may use, modify and
-redistribute this software under its terms; if you distribute a modified version, it must
-stay under the same licence.
+**GNU General Public License v3.0** — the full text is in [LICENSE](LICENSE), with the
+copyright notice in [NOTICE](NOTICE). You may use, modify and redistribute this software
+under its terms; a distributed modified version must stay under the same licence.
+
+Every script carries an `SPDX-License-Identifier: GPL-3.0-only` header, and the container
+image is labelled `GPL-3.0-only`.
 
 The firmware binaries are **not** covered by this licence. They are published by GL.iNet
 and remain their property; this project only catalogues, verifies and serves them.
