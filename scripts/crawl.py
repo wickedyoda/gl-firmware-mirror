@@ -46,12 +46,31 @@ STAGE_CHANNEL = {
 }
 
 
+def check_url(url: str) -> str:
+    """Refuse anything that is not https on the catalogue host.
+
+    The API response decides where the mirror later writes and what it downloads,
+    so it is treated as untrusted input. This guard is what makes the urlopen
+    below safe: without it a `file:` or plain-http URL in the payload would be
+    followed.
+    """
+    parsed = urllib.parse.urlparse(url)
+    if parsed.scheme != "https":
+        raise ValueError(f"refusing non-https URL: {url}")
+    allowed = urllib.parse.urlparse(API).hostname
+    if parsed.hostname != allowed:
+        raise ValueError(f"refusing host {parsed.hostname!r}; expected {allowed!r}")
+    return url
+
+
 def api_get(path: str, params: dict | None = None, timeout: int = 30) -> dict:
     url = API + path
     if params:
         url += "?" + urllib.parse.urlencode(params)
+    check_url(url)
     req = urllib.request.Request(url, headers={"Accept": "application/json", "User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
+    # check_url() above pins the scheme to https and the host to the API host.
+    with urllib.request.urlopen(req, timeout=timeout) as resp:  # nosec B310
         return json.loads(resp.read().decode("utf-8"))
 
 
