@@ -1,0 +1,64 @@
+name: Validate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Compile scripts
+        run: python -m py_compile scripts/*.py
+
+      - name: Crawl a few models
+        run: ./scripts/crawl.py --types ROUTER,KVM,IOT --max-models 2 --out /tmp/cat
+
+      - name: Catalogue is well formed
+        run: |
+          python3 - <<'PY'
+          import json, sys
+          d = json.load(open("/tmp/cat/index.json"))
+          assert d["models"], "no models returned — the upstream API may have changed"
+          for m in d["models"]:
+              assert m["code"] and m["versions"], m
+              for v in m["versions"]:
+                  for f in v["files"]:
+                      assert f["url"].startswith("https://"), f
+                      assert len(f["sha256"] or "") == 64, f
+          print(f'{len(d["models"])} models, {d["stats"]["files"]} files, all with sha256')
+          PY
+
+      - name: Build the site
+        run: |
+          ./scripts/build_site.py --catalog /tmp/cat/index.json --out /tmp/site --base-url https://example.com
+          test -s /tmp/site/index.html
+          grep -q 'class="model"' /tmp/site/index.html
+          echo "site built: $(wc -c < /tmp/site/index.html) bytes"
+
+      - name: Committed catalogue matches the crawler
+        run: |
+          set -euo pipefail
+          ./scripts/crawl.py --out /tmp/fresh --quiet
+          python3 - <<'PY'
+          import json, sys
+          a = {(m["code"], v["version"], v["stage"]) for m in json.load(open("catalog/index.json"))["models"] for v in m["versions"]}
+          b = {(m["code"], v["version"], v["stage"]) for m in json.load(open("/tmp/fresh/index.json"))["models"] for v in m["versions"]}
+          missing, extra = b - a, a - b
+          if missing:
+              print(f"::warning::{len(missing)} build(s) upstream are not in the committed catalogue — the daily refresh will pick them up")
+          if extra:
+              print(f"::warning::{len(extra)} build(s) in the catalogue are no longer published upstream")
+          print(f"catalogue {len(a)} builds, upstream {len(b)} builds")
+          PY

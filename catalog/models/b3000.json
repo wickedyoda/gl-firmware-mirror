@@ -1,0 +1,159 @@
+{
+  "code": "b3000",
+  "name": "GL-B3000 Marble",
+  "type": "ROUTER",
+  "versions": [
+    {
+      "model": "b3000",
+      "type": "ROUTER",
+      "version": "4.5.24",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-11-24 20:35:22",
+      "notes_html": "<h1>V4.5.24</h1>\n<ul>\n<li>Fixed vulnerability vdb-submit-1112986 and hardened rtty security.</li>\n<li>Fixed vulnerability vdb-submit-1112997 by adding configuration and parameter validation to prevent shell injection attacks.</li>\n<li>Applied Linux kernel security patches for CVE-2026-98432 and CVE-2026-99288.</li>\n<li>Updated the CA certificate bundle to version 20260816 and removed trust for the emSign ECC Root CA - G3 root certificate.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "b3000-4.5.24_release2-1-1124-1795499087.bin",
+          "url": "https://fw.gl-inet.com/firmware/b3000/release/b3000-4.5.24_release2-1-1124-1795499087.bin",
+          "sha256": "fa3c28ad46ea6293b12ee6f2fa2f65e960c4d2b880e0e5d679f173cf83bda8f9",
+          "size": 60861357,
+          "compiled": "2026-11-24 13:44:47"
+        }
+      ]
+    },
+    {
+      "model": "b3000",
+      "type": "ROUTER",
+      "version": "4.7.15",
+      "stage": "TESTING",
+      "channel": "testing",
+      "released": "2025-08-01 11:52:32",
+      "notes_html": "<h1>V4.7.15</h1>\n<h2>Overview</h2>\n<p>This version includes adjustments to enhance device security.</p>\n<h2>New Features</h2>\n<ul>\n<li>Added a global SSH toggle.</li>\n</ul>\n<h2>Optimization</h2>\n<ul>\n<li>Added a user privacy policy statement to the initialization wizard page.</li>\n<li>Added a security warning when WiFi security is set to OPEN.</li>\n<li>Optimized the network abnormal traffic protection mechanism, adding flood protection for ICMP and other protocols.</li>\n<li>LuCI functionality is no longer pre-installed; users can install LuCI with one click on the advanced settings page.</li>\n<li>Optimized Nginx log management, adding login and configuration change logs. Logs are automatically synchronized to Flash upon reboot.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-b3000-4.7.15-0801-1754021959.img",
+          "url": "https://fw.gl-inet.com/firmware/b3000/testing/openwrt-b3000-4.7.15-0801-1754021959.img",
+          "sha256": "d948080234667cf6645704a1ff23085e9d343dbf1a6baf14b019b1aa7343927d",
+          "size": 68201646,
+          "compiled": "2025-08-01 11:52:32"
+        }
+      ]
+    },
+    {
+      "model": "b3000",
+      "type": "ROUTER",
+      "version": "4.5.22",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2025-04-07 17:38:39",
+      "notes_html": "<h1>V4.5.22</h1>\n<h2>Overview</h2>\n<p>This version fixed some security vulnerabilities.</p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-b3000-4.5.22-0407-1744021171.img",
+          "url": "https://fw.gl-inet.com/firmware/b3000/release/openwrt-b3000-4.5.22-0407-1744021171.img",
+          "sha256": "4beef3c6ca44d3fd057003144781309cf7d863d439c298dc9f4354629594e43f",
+          "size": 59812441,
+          "compiled": "2025-04-07 17:38:39"
+        }
+      ]
+    },
+    {
+      "model": "b3000",
+      "type": "ROUTER",
+      "version": "4.5.19",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-08-26 17:39:21",
+      "notes_html": "<h1>V4.5.19</h1>\n<h2>Overview</h2>\n<p>This version fixes some security vulnerabilities.</p>\n<h2>Supported Models</h2>\n<p>GL-X300B Collie, GL-A1300 Slate Plus, GL-B3000 Marble.</p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-b3000-4.5.19-0826-1724667664.img",
+          "url": "https://fw.gl-inet.com/firmware/b3000/release/openwrt-b3000-4.5.19-0826-1724667664.img",
+          "sha256": "f865155b7e3094053efc8a6c5c2f5e4a7f2e40c17a270e537ffe4d7c2dcb010b",
+          "size": 60074658,
+          "compiled": "2024-08-26 17:39:21"
+        }
+      ]
+    },
+    {
+      "model": "b3000",
+      "type": "ROUTER",
+      "version": "4.5.18",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-07-31 11:03:34",
+      "notes_html": "<h2>V4.5.18</h2>\n<h2>Overview</h2>\n<p>This firmware version mainly fixes bugs.</p>\n<h2>Supported Models</h2>\n<p>GL-B3000</p>\n<h2>Improvements</h2>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed an issue where the device cloned the MAC of the PC on the LAN side and then switched the WAN port to LAN, and the MAC addresses conflicted.</li>\n<li>Fixed the issue that the device crashes when the manual MAC clone input is all 0 during relay networking.</li>\n<li>Fixed the issue that after 5G WiFi DFS channel detects radar signal evasion, setting DFS channel in the same band will cause wireless not to start.</li>\n<li>Fixed the issue that the parental control ruleset does not take effect.</li>\n<li>Fixed the issue that MAC address cloning of WAN2 port did not work in some cases.</li>\n<li>Fixed an issue where the relay interface MAC address was not synchronized when the MAC address was occasionally switched from the cloned client MAC back to the factory setting.</li>\n<li>Fixed the issue that if you modify 2.4G WiFi with 40 bandwidth to relay 20 bandwidth WiFi, and then switch to relay 5G WiFi without disconnecting the relay, 2.4G WiFi bandwidth is still 20.</li>\n<li>Fixed the problem of incorrect channel change after restarting with specific bandwidth setting.</li>\n<li>Fixed the problem of duplicate configuration prompt after VLAN ID deletion.</li>\n<li>Fixed the issue that modifying 5G WiFi encryption and changing wireless mode may cause the MAC to change to 0 and WiFi cannot be searched.</li>\n<li>Fixed the issue that after relaying a WiFi with Chinese characters in the SSID, the display is not normal when using the iw dev command.</li>\n<li>Fixed the issue that the 5G 144 channel does not have DFS channel identification when the WiFi country code is JP.</li>\n<li>Fixed the issue that the old VLAN ID value of WAN2 is not cleared when the device is in Dual WAN mode and the network is restored by pressing the reset button 4S on the device.</li>\n<li>Fixed the issue that the relay scanning timeout occurs when the AP is in DFS state.</li>\n<li>Fixed the issue that some WiFi with special characters cannot be relayed.</li>\n<li>Fixed the issue that the device can not get IPV6 address when switching to AP mode and then switching back to routing mode after IPV6 is enabled.</li>\n<li>Fixed the issue that the IPV6 address is not reachable when the device is switched to dual WAN mode and the cable of WAN2 port is switched to WAN1 port.</li>\n<li>Fixed the issue that the superior did not configure the VLAN ID, and after setting the VLAN ID value to 1, the device can get the IP address but cannot access the Internet.</li>\n<li>Fixed the issue that the device will fail to connect to 2.4G WiFi when relaying data in the known list for the first time, and will automatically switch to other WiFi in the known list.</li>\n<li>Fix the issue that the page prompts abnormality when the device opens dual WAN mode and unplugs the WAN1 port cable when configuring the WAN2 port.</li>\n<li>Fixed the issue that setting the wireless timer switch and switching the transmit power in the timer task does not take effect after the port number of HTTP is modified.</li>\n<li>Fixed the issue that the relay scanning page prompts that the EAP network is not supported to be relayed, but it can be scanned and relayed successfully in the test result.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-b3000-4.5.18-0731-1722397535.img",
+          "url": "https://fw.gl-inet.com/firmware/b3000/release/openwrt-b3000-4.5.18-0731-1722397535.img",
+          "sha256": "c2bc7ef1b3063bda9cac16eccd2f041f620b5d32ca8975be2a1b77ecb5c50b30",
+          "size": 60077741,
+          "compiled": "2024-07-31 11:03:34"
+        }
+      ]
+    },
+    {
+      "model": "b3000",
+      "type": "ROUTER",
+      "version": "4.5.15",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-07-17 19:03:22",
+      "notes_html": "<h2>V4.5.15</h2>\n<h2>Overview</h2>\n<p>This firmware version mainly fixes bugs.</p>\n<h2>Supported Models</h2>\n<p>GL-B3000</p>\n<h2>Improvements</h2>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed the issue that SSID or Wi-Fi password with special characters would cause the Wi-Fi to fail to start up.</li>\n<li>Fixed the issue that encrypted DNS may be leaked under special scenarios.</li>\n<li>Fixed the issue where 5G Wi-Fi would probabilistically have a wrong MAC address under certain operations, causing the Wi-Fi to not be searched.</li>\n<li>Fixed the issue that after enabling Tailscale remote access, the device rebooted and the accompanying test device could not access the tested subordinate PC and the superior WAN-side PC.</li>\n<li>Fixed the issue where Tailscale had memory leaks under certain circumstances.</li>\n<li>Fixed the issue that when the device client is set to whitelist and switched to AP or WDS mode, the device cannot get the IP address assigned by the superior.</li>\n<li>Fixed the issue that the configuration may be lost after the device is powered off when switching black and white lists multiple times in quick succession.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-b3000-4.5.15-0717-1721216281.img",
+          "url": "https://fw.gl-inet.com/firmware/b3000/release/openwrt-b3000-4.5.15-0717-1721216281.img",
+          "sha256": "9ea1477db40a0e649b16fc522534d4337ec03b9357f6f552b9b9a7c86bbc9540",
+          "size": 60075603,
+          "compiled": "2024-07-17 19:03:22"
+        }
+      ]
+    },
+    {
+      "model": "b3000",
+      "type": "ROUTER",
+      "version": "4.5.12",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-07-02 00:08:53",
+      "notes_html": "<h2>V4.5.12</h2>\n<h2>Overview</h2>\n<p>This version is mainly to optimize and fix bugs.</p>\n<h2>Supported Models</h2>\n<p>GL-B3000</p>\n<h2>Improvements</h2>\n<ul>\n<li>Optimize WireGuard upload rate.</li>\n<li>Update tailscale version to 1.66.4.</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Bandwidth is not synchronized after successful relay.</li>\n<li>When relaying a wifi with Chinese name, the page displaying the relayed wifi name is abnormal.</li>\n<li>After successful relaying, the MAC address is not correct when checking the connection rate in the background.</li>\n<li>Fix the problem of interface setting failure when switching to high frequency channel.</li>\n<li>Occasionally 2.4G guest WiFi is not available.</li>\n<li>WiFi name is 32 characters and ends with English special character, background ESSID shows unknown.</li>\n<li>After turning on all WiFi and relaying 5G WiFi, turn off 5G WiFi of the device, the relay keeps disconnecting, and the front-end does not show relay status.</li>\n<li>When there is no network on the parent, kmwan detects IPv6 abnormally.</li>\n<li>Fix the problem that executing firstboot -y reboot does not reboot automatically after turning on tailscale.</li>\n<li>PPPOE dialing with VLANID when LAN1 is switched to WAN, then switch to WDS mode, and then switch back to routing mode, the VLANID of PPPOE needs to be re-entered to dial successfully.</li>\n<li>The secondwan function on the page adds a prompt corresponding to the WAN and LAN1 physical network ports.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-b3000-4.5.12-0702-1719852246.img",
+          "url": "https://fw.gl-inet.com/firmware/b3000/release/openwrt-b3000-4.5.12-0702-1719852246.img",
+          "sha256": "c486dd37c9217855aa4485a6b488fff4b9f1f23e9fadc8c60a8a4dbcf76c9727",
+          "size": 60075923,
+          "compiled": "2024-07-02 00:08:53"
+        }
+      ]
+    },
+    {
+      "model": "b3000",
+      "type": "ROUTER",
+      "version": "4.5.11",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-06-03 21:37:34",
+      "notes_html": "<h1>V4.5.11</h1>\n<h2>Overview</h2>\n<p>This is the initial firmware release for the b3000.</p>\n<p>This release is available for the following models:<br />\nGL-B3000</p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-b3000-4.5.11-0603-1717423958.img",
+          "url": "https://fw.gl-inet.com/firmware/b3000/release/openwrt-b3000-4.5.11-0603-1717423958.img",
+          "sha256": "94e111d0667e6718d36e7e82473e6d9f8dd88e1710315ebc4b7837651ec7a2a7",
+          "size": 62827176,
+          "compiled": "2024-06-03 21:37:34"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "code": "b2200",
+  "name": "GL-B2200 Velica",
+  "type": "ROUTER",
+  "versions": [
+    {
+      "model": "b2200",
+      "type": "ROUTER",
+      "version": "3.218",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-07-09 16:36:41",
+      "notes_html": "<h1>V3.218</h1>\n<h2>Overview</h2>\n<p>This firmware release provides fixes to various bugs and security vulnerabilities.</p>\n<h2>Supported Models</h2>\n<p>Velica (GL-B2200), Brume (GL-MV1000), Brume-W (GL-MV1000W), Microuter (GL-USB150), microuter-N300, GL-SF1200.</p>\n<h2>Bug fixes</h2>\n<ul>\n<li>Fixed an issue that the client device of the router could not get an IP address if the router as a VPN client disconnects and reconnects with an OpenVPN server in S2S-TAP mode.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "qsdk-b2200-3.218-0709-1720514201.img",
+          "url": "https://fw.gl-inet.com/firmware/b2200/v4/qsdk-b2200-3.218-0709-1720514201.img",
+          "sha256": "07e03f98b136ba0a2bb73d037d3024c4f0632c50cdac372f441d9b903ec68844",
+          "size": 33301416,
+          "compiled": "2024-07-09 16:36:41"
+        }
+      ]
+    },
+    {
+      "model": "b2200",
+      "type": "ROUTER",
+      "version": "3.216",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2023-04-26 11:47:11",
+      "notes_html": "<h2>System</h2>\n<ol>\n<li>Based on openwrt 19.07.8  (AR150,MIFI,AR300M,USB150,N300,AR750,AR750S,X750,E750,XE300,MT1300,MT300N-V2,MV1000)<br></li>\n<li>Based on QSDK11 (B1300,S1300,AP1300,B2200,AX1800)<br></li>\n<li>Based on Siflower SDK (SF1200,SFT1200)<br></li>\n</ol>\n<h2>Security</h2>\n<ol>\n<li>Fixed shell injection vulnerabilities.<br></li>\n</ol>\n<h2>New features</h2>\n<ol>\n<li>Support upgrade to sdk4.x.<br></li>\n</ol>\n<h2>Important bugfix</h2>\n<ol>\n<li>Fixed SF1200/SFT1200 VPN data leaks.<br></li>\n<li>Fixed MT300N-V2 switch does not reset after the network is restarted.<br></li>\n<li>Fixed X750 wireless initialization exception.<br></li>\n<li>Fixed B2200 WiFi mac error.<br></li>\n<li>Fixed B2200 MESH clients display error.<br></li>\n<li>Fixed B2200 MESH link instability.<br></li>\n<li>Fixed B2200 MESH status LED display error.<br></li>\n<li>Fixed B2200 MESH network failure after the upgrade.<br></li>\n<li>Fixed B2200 MESH sub-router web error message.<br></li>\n<li>Fixed AX1800 USB output is powered off because the manual modem reset.<br></li>\n<li>Fixed Wireguard client reconnect failure in some scenarios.<br></li>\n<li>Fixed Error occurs when the wireguare client name contains spaces.<br></li>\n</ol>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "qsdk-b2200-3.216-0426-1682480831.img",
+          "url": "https://fw.gl-inet.com/firmware/b2200/release/qsdk-b2200-3.216-0426-1682480831.img",
+          "sha256": "6ba25013d5cb38b36d6867a7028223de347bbd23b38be3a476f8527f939048eb",
+          "size": 33301416,
+          "compiled": "2023-04-26 11:47:11"
+        }
+      ]
+    },
+    {
+      "model": "b2200",
+      "type": "ROUTER",
+      "version": "3.215",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2022-09-21 11:54:56",
+      "notes_html": "<h2>System</h2>\n<ol>\n<li>Based on openwrt 19.07.8  (AR150,MIFI,AR300M,USB150,N300,AR750,AR750S,X750,E750,XE300,MT1300,MT300N-V2,MV1000)<br></li>\n<li>Based on QSDK11 (B1300,S1300,AP1300,B2200)<br></li>\n<li>Based on Siflower SDK (SF1200,SFT1200)<br></li>\n</ol>\n<h2>Security</h2>\n<ol>\n<li>Synchronously repair OpenWrt 19.07.10 CVE.(AR150,MIFI,AR300M,USB150,N300,AR750,AR750S,X750,E750,XE300,MT1300,MT300N-V2,MV1000).<br></li>\n</ol>\n<h2>New feature</h2>\n<ol>\n<li>SF1200/SFT1200 WIFI supports WPA3 Personal Security.<br></li>\n<li>Modem add Verizon,Visible support.<br></li>\n<li>Modem add QFirehose tools.<br></li>\n<li>Modem add SIM puk detection.<br></li>\n<li>Guest wifi supports IPv6.<br></li>\n</ol>\n<h2>Optimize</h2>\n<ol>\n<li>Optimized the handling mode of Modem Reset.<br></li>\n<li>Optimize AT instructions:AT+COPS=?.<br></li>\n</ol>\n<h2>Important bugfix</h2>\n<ol>\n<li>Fixed MT1300 using MAC Clone causing wifi to not work properly.<br></li>\n<li>Fixed MT1300 cannot relay Fritzbox's wifi.<br></li>\n<li>Fixed MT1300 HNAT causes VPN data leakage.<br></li>\n<li>Fixed MT300N-V2 unable to change wifi password when using MAC Clone.<br></li>\n<li>Fixed MT300N-V2 cannot relay special characters SSID.<br></li>\n<li>Fixed MT300N-V2 data leak caused by switch bridge during startup.<br></li>\n<li>Fixed MT300N-V2 removes WPA3 because it is not yet supported.<br></li>\n<li>Fixed TxPower batch modification in GoodCloud not working.<br></li>\n<li>Fixed the control logic conflict of traffic statistics switch between router and Goodcloud. <br></li>\n<li>Fixed WireGuard manual edit allowedip parsing error.<br></li>\n<li>Fixed the WireGuard server whose IP address is DDNS cannot be automatically reconnected after the IP address changes.<br></li>\n<li>Fixed override DNS causes internet access failure in extender mode.<br></li>\n</ol>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "qsdk-b2200-3.215-0921-1663732496.img",
+          "url": "https://fw.gl-inet.com/firmware/b2200/release/qsdk-b2200-3.215-0921-1663732496.img",
+          "sha256": "94e79f58a3611c186157dfcdf3721900a5b720729ae01dfc24ed8e7bcd0d35d2",
+          "size": 33301416,
+          "compiled": "2022-09-21 11:54:56"
+        }
+      ]
+    },
+    {
+      "model": "b2200",
+      "type": "ROUTER",
+      "version": "3.105",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2020-12-30 21:56:23",
+      "notes_html": "",
+      "partner": null,
+      "files": [
+        {
+          "name": "qsdk-b2200-3.105-1230-1609336583.img",
+          "url": "https://fw.gl-inet.com/firmware/b2200/release/qsdk-b2200-3.105-1230-1609336583.img",
+          "sha256": "e82d19e7570ecd82016183c956bbab0a4d90abc0a01f26fc9ac8a419bafcf6b8",
+          "size": 28936696,
+          "compiled": "2020-12-30 21:56:23"
+        }
+      ]
+    }
+  ]
+}

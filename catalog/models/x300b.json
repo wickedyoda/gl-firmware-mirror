@@ -1,0 +1,197 @@
+{
+  "code": "x300b",
+  "name": "GL-X300B Collie",
+  "type": "ROUTER",
+  "versions": [
+    {
+      "model": "x300b",
+      "type": "ROUTER",
+      "version": "4.5.25",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-12-03 10:25:33",
+      "notes_html": "<h1>V4.5.25</h1>\n<ul>\n<li>Fixed vulnerability CVE-2026-26793 by adding configuration and parameter validation to prevent shell injection attacks.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "x300b-4.5.25_release1-393-1130-1796034965.bin",
+          "url": "https://fw.gl-inet.com/firmware/x300b/release4/x300b-4.5.25_release1-393-1130-1796034965.bin",
+          "sha256": "1d2e18ce58f123c720a2d6e73e13b68f1e8ae6b4aec26a9f692125fcdc262b25",
+          "size": 13959917,
+          "compiled": "2026-11-30 18:36:05"
+        }
+      ]
+    },
+    {
+      "model": "x300b",
+      "type": "ROUTER",
+      "version": "4.5.24",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-11-24 07:10:02",
+      "notes_html": "<h1>V4.5.24</h1>\n<ul>\n<li>Fixed vulnerability vdb-submit-1112986 and hardened rtty security.</li>\n<li>Fixed vulnerability vdb-submit-1112997 by adding configuration and parameter validation to prevent shell injection attacks.</li>\n<li>Applied Linux kernel security patches for CVE-2026-98432 and CVE-2026-99288.</li>\n<li>Updated the CA certificate bundle to version 20260816 and removed trust for the emSign ECC Root CA - G3 root certificate.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "x300b-4.5.24_release1-392-1124-1795470583.bin",
+          "url": "https://fw.gl-inet.com/firmware/x300b/release4/x300b-4.5.24_release1-392-1124-1795470583.bin",
+          "sha256": "9bdf93819900058dae461344ef4fb95203ccd31fe62aa0c3351b9df5ea664dea",
+          "size": 13960202,
+          "compiled": "2026-11-24 05:49:43"
+        }
+      ]
+    },
+    {
+      "model": "x300b",
+      "type": "ROUTER",
+      "version": "3.203",
+      "stage": "TOR",
+      "channel": "tor",
+      "released": "2025-07-02 14:12:49",
+      "notes_html": "<h2>OpenWrt Distribution</h2>\n<p>Based on OpenWrt 19.07.7 (AR150, MIFI, AR300M, USB150, N300, AR750, AR750S, X750, E750, X1200,XE300, MT300N-V2, MT1300, MV1000)<br>\nBased on QSDK11 (B1300, S1300, AP1300)<br></p>\n<h2>Security fix</h2>\n<p>mac80211: backport upstream fixes for FragAttacks(CVE-2020-24586, CVE-2020-24587, CVE-2020-24588, CVE-2020-26139, CVE-2020-26140, CVE-2020-26141, CVE-2020-26142, CVE-2020-26143, CVE-2020-26144, CVE-2020-26145, CVE-2020-26146, CVE-2020-26147)<br></p>\n<h2>Important bug fix</h2>\n<p>Fixed a BUG where the OpenVPN connection status was displayed incorrectly on the E750 LCD<br>\nFixed XE300 modem manual settings always being overwritten when reboot<br>\nFixed DNS leakage when using OpenVPN and Wireguard<br></p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-x300b-tor-3.203.bin",
+          "url": "https://fw.gl-inet.com/firmware/x300b/tor/openwrt-x300b-tor-3.203.bin",
+          "sha256": "cf26e62706073a9971ec9b7751b078d645e409ef8e72bc998273db7f2982e78c",
+          "size": 11993412,
+          "compiled": "2025-07-02 14:12:49"
+        }
+      ]
+    },
+    {
+      "model": "x300b",
+      "type": "ROUTER",
+      "version": "4.5.22",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2025-04-10 14:43:10",
+      "notes_html": "<h1>V4.5.22</h1>\n<h2>Overview</h2>\n<p>This version fixed some security vulnerabilities.</p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-x300b-4.5.22-0410-1744267427.bin",
+          "url": "https://fw.gl-inet.com/firmware/x300b/release4/openwrt-x300b-4.5.22-0410-1744267427.bin",
+          "sha256": "33b6579552a0ebfcaf343c16977d4b97f864c9120ed5655aef7fbc2c7eb6fe9b",
+          "size": 14025398,
+          "compiled": "2025-04-10 14:43:10"
+        }
+      ]
+    },
+    {
+      "model": "x300b",
+      "type": "ROUTER",
+      "version": "4.5.19",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-08-26 02:17:51",
+      "notes_html": "<h1>V4.5.19</h1>\n<h2>Overview</h2>\n<p>This version fixes some security vulnerabilities.</p>\n<h2>Supported Models</h2>\n<p>GL-X300B Collie, GL-A1300 Slate Plus, GL-B3000 Marble.</p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-x300b-4.5.19-0826-1724609970.bin",
+          "url": "https://fw.gl-inet.com/firmware/x300b/release4/openwrt-x300b-4.5.19-0826-1724609970.bin",
+          "sha256": "97febfa2bbebb81c10d97cd2862ee74438ea74695408251cf8e94c8753e697ee",
+          "size": 13959935,
+          "compiled": "2024-08-26 02:17:51"
+        }
+      ]
+    },
+    {
+      "model": "x300b",
+      "type": "ROUTER",
+      "version": "4.5.17",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-06-07 06:27:42",
+      "notes_html": "<h1>V4.5.17</h1>\n<h2>Overview</h2>\n<p>This version mainly includes security vulnerability resolutions.</p>\n<p>Note: Version 4.x does not support the GPS feature.</p>\n<h2>Supported Models</h2>\n<p>GL-X300B Collie.</p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-x300b-4.5.17-0607-1717712958.bin",
+          "url": "https://fw.gl-inet.com/firmware/x300b/release4/openwrt-x300b-4.5.17-0607-1717712958.bin",
+          "sha256": "203f6a660c958a664db83b50930d3ea1fd113f5343b62eb74946cd7cb6329648",
+          "size": 13961591,
+          "compiled": "2024-06-07 06:27:42"
+        }
+      ]
+    },
+    {
+      "model": "x300b",
+      "type": "ROUTER",
+      "version": "4.5.16",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-03-29 17:18:32",
+      "notes_html": "<h1>V4.5.16</h1>\n<h2>Overview</h2>\n<p>This release version mainly enhances network security and fixes known issues with network status detection, providing users with the option to manually add languages in the language community and the option to pre-emptively experience the new version. It is compatible with Full Cone NAT and SIP ALG features found in other routers.\nOptimization, bug fixing, and vulnerability repair for more vendors are shown below.\nNote: Version 4.x does not support the GPS feature.</p>\n<h2>Supported Models</h2>\n<p>GL-A1300 Slate Plus, GL-AX1800 Flint, GL-AXT1800 Slate AX, GL-MT3000 Beryl AX, GL-MT2500/GL-MT2500A Brume 2, GL-X300B Collie</p>\n<h2>New features</h2>\n<ul>\n<li>Reconstructed mwan3 and renamed it as kmwan. Optimized failover and load balancing, as well as network status in various scenarios.</li>\n<li>Added the Security configuration page.</li>\n<li>Added grayscale testing design. Added RC version subscription and upgrade.</li>\n<li>Added the communityization of language packs to support manual addition.</li>\n<li>Added support for IPoE, and support for configuring VLAN ID during DHCP and static dialing.</li>\n<li>Added Full Cone NAT function.</li>\n<li>Added the SIP ALG option.</li>\n<li>Added new temperature protection setting for MTK Wi-Fi.</li>\n</ul>\n<h2>Improvements</h2>\n<ul>\n<li>Optimized the side route UI interaction and add the option to turn off the DHCP server itself.</li>\n<li>Optimized the restart process of the relay program.</li>\n<li>[Only for GL-X300B Collie] Optimized the functionality of RS485, the UI, and localization.</li>\n<li>Optimized the Tailscale mechanism.</li>\n<li>Updated language files and pull translation scripts.</li>\n</ul>\n<h2>Bug fixes</h2>\n<ul>\n<li>Fixed an issue where the interface jumped due to the incorrect change in the client's online time.</li>\n<li>Fixed an issue with the TTL settings not taking effect.</li>\n<li>Fixed an issue where scanning always indicated that it was in DFS when all interfaces were disabled.</li>\n<li>Fixed an issue of failing to enable Wi-Fi for the first time after upgrading.</li>\n<li>Fixed an issue of failing to connect to the AP due to a failure to parse IE_HT_CAP.</li>\n<li>Fixed an issue where multiple parsed AllowedIPs were incorrect when parsing the uploaded WireGuard client configuration files.</li>\n<li>Fixed an IP conflict issue that occured when adding a client profile to WireGuard after modifying the PeerIP of the WireGuard server configuration via SSH.</li>\n<li>Fixed an issue where inbound data from non-VPN interfaces would not trigger port forwarding rules when VPN was enabled.</li>\n<li>Fixed an issue where some devices from the TAP-S2S OpenVPN client would not display properly on the client page.</li>\n<li>Fixed an issue where the OpenVPN server certificate may be lost after rebooting the device.</li>\n<li>Fixed an issue where selecting manual mode on the MAC address page and entering the factory default MAC address on the ethernet page would result in an unsuccessful configuration even after connecting to the repeater successfully at first.</li>\n<li>Fixed an issue where the network speed limit feature was still activated after enabling network speed limit, enabling network acceleration, and rebooting the device.</li>\n<li>Fixed some known vulnerabilities.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-x300b-4.5.16-0329-1711704011.bin",
+          "url": "https://fw.gl-inet.com/firmware/x300b/release4/openwrt-x300b-4.5.16-0329-1711704011.bin",
+          "sha256": "0bdc822549d42bc42b79c98b4da9a7f7ffcadf1e5a060052579a826e31408b93",
+          "size": 13962819,
+          "compiled": "2024-03-29 17:18:32"
+        }
+      ]
+    },
+    {
+      "model": "x300b",
+      "type": "ROUTER",
+      "version": "3.217",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2023-05-08 10:45:26",
+      "notes_html": "<h2>System</h2>\n<ol>\n<li>Based on openwrt 19.07.8  (MIFI,X750,E750,XE300,XE300)<br></li>\n<li>Based on QSDK11 (AP1300)<br></li>\n</ol>\n<h2>Important bugfix</h2>\n<ol>\n<li>Fix account error for SMTP settings.<br></li>\n</ol>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-x300b-3.217-0508-1683513926.bin",
+          "url": "https://fw.gl-inet.com/firmware/x300b/release/openwrt-x300b-3.217-0508-1683513926.bin",
+          "sha256": "44621110f771982c837baa07bb801dbc9e0d92527b9afe809bf136858f58bf27",
+          "size": 12058948,
+          "compiled": "2023-05-08 10:45:26"
+        }
+      ]
+    },
+    {
+      "model": "x300b",
+      "type": "ROUTER",
+      "version": "3.216",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2023-03-21 17:39:06",
+      "notes_html": "<h2>System</h2>\n<ol>\n<li>Based on openwrt 19.07.8  (AR150,MIFI,AR300M,USB150,N300,AR750,AR750S,X750,E750,XE300,MT1300,MT300N-V2,MV1000)<br></li>\n<li>Based on QSDK11 (B1300,S1300,AP1300,B2200,AX1800)<br></li>\n<li>Based on Siflower SDK (SF1200,SFT1200)<br></li>\n</ol>\n<h2>Security</h2>\n<ol>\n<li>Fixed shell injection vulnerabilities.<br></li>\n</ol>\n<h2>New features</h2>\n<ol>\n<li>Support upgrade to sdk4.x.<br></li>\n</ol>\n<h2>Important bugfix</h2>\n<ol>\n<li>Fixed SF1200/SFT1200 VPN data leaks.<br></li>\n<li>Fixed MT300N-V2 switch does not reset after the network is restarted.<br></li>\n<li>Fixed X750 wireless initialization exception.<br></li>\n<li>Fixed B2200 WiFi mac error.<br></li>\n<li>Fixed B2200 MESH clients display error.<br></li>\n<li>Fixed B2200 MESH link instability.<br></li>\n<li>Fixed B2200 MESH status LED display error.<br></li>\n<li>Fixed B2200 MESH network failure after the upgrade.<br></li>\n<li>Fixed B2200 MESH sub-router web error message.<br></li>\n<li>Fixed AX1800 USB output is powered off because the manual modem reset.<br></li>\n<li>Fixed Wireguard client reconnect failure in some scenarios.<br></li>\n<li>Fixed Error occurs when the wireguare client name contains spaces.<br></li>\n</ol>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-x300b-3.216-0321-1679391546.bin",
+          "url": "https://fw.gl-inet.com/firmware/x300b/release/openwrt-x300b-3.216-0321-1679391546.bin",
+          "sha256": "2068a20426a5267a166db4b31114f0c0db884866970bb2665b0eb87e52f3b4b6",
+          "size": 12058948,
+          "compiled": "2023-03-21 17:39:06"
+        }
+      ]
+    },
+    {
+      "model": "x300b",
+      "type": "ROUTER",
+      "version": "3.215",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2022-09-21 11:53:40",
+      "notes_html": "<h2>Security</h2>\n<ol>\n<li>Synchronously repair OpenWrt 19.07.10 CVE.(AR150,MIFI,AR300M,USB150,N300,AR750,AR750S,X750,E750,XE300,MT1300,MT300N-V2,MV1000).<br></li>\n</ol>\n<h2>New feature</h2>\n<ol>\n<li>SF1200/SFT1200 WIFI supports WPA3 Personal Security.<br></li>\n<li>Modem add Verizon,Visible support.<br></li>\n<li>Modem add QFirehose tools.<br></li>\n<li>Modem add SIM puk detection.<br></li>\n<li>Guest wifi supports IPv6.<br></li>\n</ol>\n<h2>Optimize</h2>\n<ol>\n<li>Optimized the handling mode of Modem Reset.<br></li>\n<li>Optimize AT instructions:AT+COPS=?.<br></li>\n</ol>\n<h2>Important bugfix</h2>\n<ol>\n<li>Fixed MT1300 using MAC Clone causing wifi to not work properly.<br></li>\n<li>Fixed MT1300 cannot relay Fritzbox's wifi.<br></li>\n<li>Fixed MT1300 HNAT causes VPN data leakage.<br></li>\n<li>Fixed MT300N-V2 unable to change wifi password when using MAC Clone.<br></li>\n<li>Fixed MT300N-V2 cannot relay special characters SSID.<br></li>\n<li>Fixed MT300N-V2 data leak caused by switch bridge during startup.<br></li>\n<li>Fixed MT300N-V2 removes WPA3 because it is not yet supported.<br></li>\n<li>Fixed TxPower batch modification in GoodCloud not working.<br></li>\n<li>Fixed the control logic conflict of traffic statistics switch between router and Goodcloud. <br></li>\n<li>Fixed WireGuard manual edit allowedip parsing error.<br></li>\n<li>Fixed the WireGuard server whose IP address is DDNS cannot be automatically reconnected after the IP address changes.<br></li>\n<li>Fixed override DNS causes internet access failure in extender mode.<br></li>\n</ol>\n<h2>System</h2>\n<ol>\n<li>Based on openwrt 19.07.8  (AR150,MIFI,AR300M,USB150,N300,AR750,AR750S,X750,E750,XE300,MT1300,MT300N-V2,MV1000)<br></li>\n<li>Based on QSDK11 (B1300,S1300,AP1300,B2200)<br></li>\n<li>Based on Siflower SDK (SF1200,SFT1200)<br></li>\n</ol>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-x300b-3.215-0921-1663732420.bin",
+          "url": "https://fw.gl-inet.com/firmware/x300b/release/openwrt-x300b-3.215-0921-1663732420.bin",
+          "sha256": "cf1a81ddab5fbeb874cb084af9c8e358bdc9d6dedb410c3270e9fcace8d04b2b",
+          "size": 12058948,
+          "compiled": "2022-09-21 11:53:40"
+        }
+      ]
+    }
+  ]
+}

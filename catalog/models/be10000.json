@@ -1,0 +1,102 @@
+{
+  "code": "be10000",
+  "name": "GL-BE10000 Slate 7 Pro",
+  "type": "ROUTER",
+  "versions": [
+    {
+      "model": "be10000",
+      "type": "ROUTER",
+      "version": "4.8.8",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-11-25 01:22:57",
+      "notes_html": "<h1>V4.8.8</h1>\n<ul>\n<li>Fixed vulnerability VDB-submit-1113491 and enhanced the security protection of NAS identity authentication.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "be10000-4.8.8_release1-1004-1124-1795503894.bin",
+          "url": "https://fw.gl-inet.com/firmware/be10000/release/be10000-4.8.8_release1-1004-1124-1795503894.bin",
+          "sha256": "c4728cb7f64f672bdb0973d3c80d04a0ac31e0efcd56da46dd18df334d99eb59",
+          "size": 88607557,
+          "compiled": "2026-11-24 15:04:54"
+        }
+      ]
+    },
+    {
+      "model": "be10000",
+      "type": "ROUTER",
+      "version": "4.8.7",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-11-23 06:36:22",
+      "notes_html": "<h1>V4.8.7</h1>\n<h2>Overview</h2>\n<p><strong>To keep your device secure, we strongly recommend upgrading to the latest version immediately.</strong>\nThis release fixes a vulnerability in the cloud platform’s remote management that could lead to unauthorized access to affected devices and the installation of malware.</p>\n<h2>Improvements and Enhancements</h2>\n<ul>\n<li><strong>Security</strong>: Strengthened the security of the cloud-based remote management service.</li>\n<li><strong>Kernel</strong>: Incorporated the security patch for CVE-2026-98432 and CVE-2026-99288.</li>\n<li><strong>Tor</strong>: Updated to version 0.4.9.15.</li>\n<li><strong>CA certificates</strong>: Updated the CA certificate bundle to version 20260816 and added 'emSign ECC Root CA - G3' to the blocklist.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "be10000-4.8.7_release1-1003-1123-1795372295.bin",
+          "url": "https://fw.gl-inet.com/firmware/be10000/release/be10000-4.8.7_release1-1003-1123-1795372295.bin",
+          "sha256": "4bee2d7e9cdbc8639d95d3469e97d75864d03f27f804afa4b73801baf1f80de0",
+          "size": 88608592,
+          "compiled": "2026-11-23 02:31:35"
+        }
+      ]
+    },
+    {
+      "model": "be10000",
+      "type": "ROUTER",
+      "version": "4.8.6",
+      "stage": "CLEAN",
+      "channel": "clean",
+      "released": "2026-09-16 14:54:18",
+      "notes_html": "<h1>V4.8.6</h1>\n<h2>Overview</h2>\n<p>This release provides a clean OpenWrt firmware image.</p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "be10000-4.8.6_release1-gpl-0915-1789475128.bin",
+          "url": "https://fw.gl-inet.com/firmware/be10000/clean/be10000-4.8.6_release1-gpl-0915-1789475128.bin",
+          "sha256": "45c7e4a082abcf20db6f14d3a2f8cf422393c3725a3051dafd7191b36f912889",
+          "size": 71250471,
+          "compiled": "2026-09-15 20:25:28"
+        }
+      ]
+    },
+    {
+      "model": "be10000",
+      "type": "ROUTER",
+      "version": "4.8.6",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-09-01 14:38:59",
+      "notes_html": "<h1>V4.8.6</h1>\n<h2>Overview</h2>\n<p>This version fixes some issues to improve the user experience.</p>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed the MIC certification issue.</li>\n<li>Fixed the issue where the BE200 wireless adapter could not connect after the upstream network encryption mode was changed from WPA3 to WPA2.</li>\n<li>Fixed the PN code issue.</li>\n<li>Fixed the scan dumpall interface issue and synchronized the corresponding driver patch.</li>\n<li>Fixed the issue with the Repeater blacklist rules and added a timeout mechanism for clearing blacklist entries.</li>\n<li>Fixed the issue where the Repeater would not select the optimal target BSS during reconnection after going offline, even when the BSS was not blacklisted.</li>\n<li>Fixed the issue where the previous state could override the new connection state when a connection was triggered immediately after disabling the Repeater.</li>\n<li>Fixed the issue where wireless clients were unexpectedly isolated from each other in AP mode.</li>\n<li>Fixed the issue where the bandwidth setting did not take effect when the automatic channel and bandwidth settings were changed at the same time.</li>\n<li>Updated the available channel list for 6G ACS to prevent ACS from selecting channels unsupported in certain countries or regions.</li>\n<li>Added support for connecting the Repeater to WPA3-EAP networks.</li>\n<li>Added support for displaying the Germany (DE) country code on the Luci page.</li>\n<li>Fixed the Web UI display issue in firmware versions that support obfuscated VPN.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "be10000-4.8.6_release1-1001-0723-1784782120.bin",
+          "url": "https://fw.gl-inet.com/firmware/be10000/release/be10000-4.8.6_release1-1001-0723-1784782120.bin",
+          "sha256": "ea53fc7dc71c80df659792005dffbc60bc095fa062486ff98c031afb66fa3892",
+          "size": 87718949,
+          "compiled": "2026-07-23 12:48:40"
+        }
+      ]
+    },
+    {
+      "model": "be10000",
+      "type": "ROUTER",
+      "version": "4.8.4",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-04-21 18:17:18",
+      "notes_html": "<h1>V4.8.4</h1>\n<h2>Overview</h2>\n<p>This is initial firmware.</p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "be10000-4.8.4_release1-999-0414-1776157157.bin",
+          "url": "https://fw.gl-inet.com/firmware/be10000/release/be10000-4.8.4_release1-999-0414-1776157157.bin",
+          "sha256": "7d54205721c43f57ccd22c03cf831886bca8ea5ebcb46675631bb48160f29020",
+          "size": 87716517,
+          "compiled": "2026-04-14 16:59:17"
+        }
+      ]
+    }
+  ]
+}

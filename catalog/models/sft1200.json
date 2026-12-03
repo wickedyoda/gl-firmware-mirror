@@ -1,0 +1,345 @@
+{
+  "code": "sft1200",
+  "name": "GL-SFT1200 Opal",
+  "type": "ROUTER",
+  "versions": [
+    {
+      "model": "sft1200",
+      "type": "ROUTER",
+      "version": "4.8.5",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-11-25 00:51:28",
+      "notes_html": "<h1>V4.8.5</h1>\n<ul>\n<li>Fixed vulnerability vdb-submit-1112986 and hardened rtty security.</li>\n<li>Fixed vulnerability vdb-submit-1112997 by adding configuration and parameter validation to prevent shell injection attacks.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "sft1200-4.8.5_release1-1008-1124-1795511859.img",
+          "url": "https://fw.gl-inet.com/firmware/sft1200/release4/sft1200-4.8.5_release1-1008-1124-1795511859.img",
+          "sha256": "27736588b6ec99edc0b3d6a51ccf902a96518aabf7303208574d221f18456e34",
+          "size": 24379392,
+          "compiled": "2026-11-24 17:17:39"
+        },
+        {
+          "name": "sft1200-4.8.5_release1-1008-1124-1795511859.tar",
+          "url": "https://fw.gl-inet.com/firmware/sft1200/release4/sft1200-4.8.5_release1-1008-1124-1795511859.tar",
+          "sha256": "63c0094bef87fdaec4d339d50973ade384286493a5e7244865f18b6f8526907b",
+          "size": 21771278,
+          "compiled": "2026-11-24 17:17:39"
+        }
+      ]
+    },
+    {
+      "model": "sft1200",
+      "type": "ROUTER",
+      "version": "4.8.4",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-11-23 08:21:19",
+      "notes_html": "<h1>V4.8.4</h1>\n<h2>Overview</h2>\n<p><strong>To keep your device secure, we strongly recommend upgrading to the latest version immediately.</strong>\nThis release fixes a vulnerability in the cloud platform’s remote management that could lead to unauthorized access to affected devices and the installation of malware.</p>\n<h2>Improvements and Enhancements</h2>\n<ul>\n<li><strong>Security</strong>: Strengthened the security of the cloud-based remote management service.</li>\n<li><strong>Kernel</strong>: Incorporated the security patch for CVE-2026-98432 and CVE-2026-99288.</li>\n<li><strong>Tor</strong>: Updated to version 0.4.9.15.</li>\n<li><strong>CA certificates</strong>: Updated the CA certificate bundle to version 20260816 and added 'emSign ECC Root CA - G3' to the blocklist.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "sft1200-4.8.4_release1-1007-1123-1795369060.img",
+          "url": "https://fw.gl-inet.com/firmware/sft1200/release4/sft1200-4.8.4_release1-1007-1123-1795369060.img",
+          "sha256": "825a0b42109bd37b5b23642e319101f8c6b9bba1b455f9c205aa79642dae20cc",
+          "size": 24379392,
+          "compiled": "2026-11-23 01:37:40"
+        },
+        {
+          "name": "sft1200-4.8.4_release1-1007-1123-1795369060.tar",
+          "url": "https://fw.gl-inet.com/firmware/sft1200/release4/sft1200-4.8.4_release1-1007-1123-1795369060.tar",
+          "sha256": "d4553deda7b6c7dad553219d378e4c667d3e9545e544b7805fee4858cbdfc455",
+          "size": 21772128,
+          "compiled": "2026-11-23 01:37:40"
+        }
+      ]
+    },
+    {
+      "model": "sft1200",
+      "type": "ROUTER",
+      "version": "4.8.3",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-07-03 09:09:02",
+      "notes_html": "<h1>V4.8.3</h1>\n<h2>Overview</h2>\n<p>This version introduces several new features and enhancements that improve the interface interaction for the overall user experience.</p>\n<h2>New Features</h2>\n<ul>\n<li>Added VPN multi-instance to support enabling multiple VPN clients simultaneously.</li>\n<li>Added VPN composite policy, allowing traffic diversion based on multiple criteria, including source interface, source MAC address, and destination domain/IP.</li>\n<li>Added an option to enable or disable VPN internet access on the Clients page, which is effective only when the VPN policy is based on MAC.</li>\n<li>Added the isolation feature between the Guest Network and the Upstream network.</li>\n<li>Added support for HTTPS in RTTY.</li>\n<li>Added a one-click option to send logs to technical support.</li>\n<li>Added support for IPv6 in VPN.</li>\n<li>Added network storage functionality.</li>\n</ul>\n<h2>Optimization</h2>\n<ul>\n<li>Refactored the Cellular function to improve performance and user interface, supporting more parameter configurations and status displays.</li>\n<li>Redesigned the UI style, improved the Web Admin Panel topology, and introduced new controls to support the presentation of complex services.</li>\n<li>Optimized toggle switch functionality to support Repeater, Cellular, Wi-Fi and LED light control.</li>\n<li>Optimized VPN setup wizard to simplify usage.</li>\n<li>Optimized VPN configuration to support IPv6.</li>\n<li>Optimized the export of client configuration files for the VPN Server, allowing users to manually enter the server address in the configuration file.</li>\n<li>Optimized the Clients page, supporting quick setting of reserved IP addresses.</li>\n<li>Optimized the Log display to support filtering by Log level, module, and keywords, as well as exporting more debugging information.</li>\n<li>Optimized the GoodCloud platform's device binding functionality.</li>\n<li>Optimized the display of VPN Server page status information.</li>\n<li>Optimized the Upgrade function, replacing Release Candidate with Gray Release.</li>\n<li>Improved the ease of use of the AstroWarp functionality.</li>\n<li>Upgraded OpenVPN to version 2.6.12.</li>\n<li>Upgraded Dnscrypt-proxy to version 2.1.1.</li>\n<li>Upgraded Stubby to version 0.4.3.</li>\n<li>Optimized the Repeater's detection logic of Captive Portal to be compatible with identifying more authentication pages in different formats.</li>\n<li>Optimized the switching logic of the Repeater; when the internet is already connected, the repeater will not scan for available networks to ensure wireless communication quality.</li>\n</ul>\n<h2>Removal</h2>\n<ul>\n<li>Removed Tor function due to insufficient remaining memory.</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed security vulnerability CVE-2025-44018</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "sft1200-4.8.3_release4-1006-0609-1780999327.img",
+          "url": "https://fw.gl-inet.com/firmware/sft1200/release4/sft1200-4.8.3_release4-1006-0609-1780999327.img",
+          "sha256": "c2d3376a37c2369fffb36123c330123e06c274330be0fed00f77bdb5b162fa82",
+          "size": 24510464,
+          "compiled": "2026-06-09 18:02:07"
+        },
+        {
+          "name": "sft1200-4.8.3_release4-1006-0609-1780999327.tar",
+          "url": "https://fw.gl-inet.com/firmware/sft1200/release4/sft1200-4.8.3_release4-1006-0609-1780999327.tar",
+          "sha256": "f84630b6b95f7558c0708672f739892b54acc3d78a4c92dae866faada9ff5e1f",
+          "size": 21836194,
+          "compiled": "2026-06-09 18:02:07"
+        }
+      ]
+    },
+    {
+      "model": "sft1200",
+      "type": "ROUTER",
+      "version": "4.3.25",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2025-03-07 11:19:12",
+      "notes_html": "<h1>V4.3.25</h1>\n<h2>Overview</h2>\n<p>This version fixes some security vulnerabilities.</p>\n<h2>Synchronize Updated Models</h2>\n<p>Opal (GL-SFT1200), Beryl (GL-MT1300), Slate (GL-AR750S), Creta (GL-AR750), Shadow (GL-AR300M), Shadow (GL-AR300M16), Mango (GL-MT300N-V2), Mudi (GL-E750), Spitz (GL-X750), Puli (GL-XE300), Convexa-B (GL-B1300).</p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-sft1200-4.3.25-0307-1741318217.img",
+          "url": "https://fw.gl-inet.com/firmware/sft1200/release4/openwrt-sft1200-4.3.25-0307-1741318217.img",
+          "sha256": "095e16f4d4c30e62ad016636337d1e5acee94fa81cd113722aa5a45707da0399",
+          "size": 19660800,
+          "compiled": "2025-03-07 11:19:12"
+        },
+        {
+          "name": "openwrt-sft1200-4.3.25-0307-1741318217.tar",
+          "url": "https://fw.gl-inet.com/firmware/sft1200/release4/openwrt-sft1200-4.3.25-0307-1741318217.tar",
+          "sha256": "294611525e5498670a3262fcdce4ee92953612b02e0ad4abedc5279c77bb4188",
+          "size": 17204110,
+          "compiled": "2025-03-07 11:19:12"
+        }
+      ]
+    },
+    {
+      "model": "sft1200",
+      "type": "ROUTER",
+      "version": "4.3.24",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2025-01-15 21:27:24",
+      "notes_html": "<h1>V4.3.24</h1>\n<h2>Overview</h2>\n<p>This version mainly fixes some known bugs.</p>\n<h2>Synchronized Updated Model</h2>\n<p>Opal(GL-SFT1200).</p>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed the issue of abnormal transmit power in some cases.</li>\n<li>Fixed the problem of abnormal display of channel list in some cases.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-sft1200-4.3.24-0115-1736948303.img",
+          "url": "https://fw.gl-inet.com/firmware/sft1200/release4/openwrt-sft1200-4.3.24-0115-1736948303.img",
+          "sha256": "18553e0de02a308377d13dee200894ab41254dfca701ccea892a5d038c711fe0",
+          "size": 19660800,
+          "compiled": "2025-01-15 21:27:24"
+        },
+        {
+          "name": "openwrt-sft1200-4.3.24-0115-1736948303.tar",
+          "url": "https://fw.gl-inet.com/firmware/sft1200/release4/openwrt-sft1200-4.3.24-0115-1736948303.tar",
+          "sha256": "38ba1d9cab5ff812522ddc1cb74486c763783a0d1bd50a874b3ee4df9f1bc23e",
+          "size": 17193829,
+          "compiled": "2025-01-15 21:27:24"
+        }
+      ]
+    },
+    {
+      "model": "sft1200",
+      "type": "ROUTER",
+      "version": "4.3.21",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-10-16 12:32:41",
+      "notes_html": "<h1>V4.3.21</h1>\n<h2>Overview</h2>\n<p>This version mainly fixes bugs and security vulnerabilities.</p>\n<h2>Supported Models</h2>\n<p>Opal(GL-SFT1200).</p>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed an issue where the device would not be forcibly disconnected from the logged-in RTTY-SSH and RTTY-web after being bound to the cloud platform.</li>\n<li>Fixed an issue where the closed port rule would not disconnect the connected remote ssh.</li>\n<li>Fixed an issue where the name of the configuration file uploaded by the OpenVPN and WireGuard VPN client contains ~, causing file uploading failure.</li>\n<li>Fixed an issue where the Client list displayed the device offline for a long time.</li>\n<li>Fixed an issue where unauthenticated devices could set DFS channels through LuCI.</li>\n<li>Fixed an issue where dialing from an external modem fails when QMI is selected as the protocol, the APN is set manually, and PAP/CHAP is chosen as the authentication method.</li>\n<li>Fixed an issue where the SMS page could not be opened when the USB port was connected to the external M2 (RM520N) module.</li>\n<li>Fixed an issue that the web home page displays abnormally when the WAN port static address, eth0.2 interface address is not cleared after unplugging the WAN port cable.</li>\n<li>Fixed an issue where the lua-cjson package update failed.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-sft1200-4.3.21-1016-1729054354.img",
+          "url": "https://fw.gl-inet.com/firmware/sft1200/release4/openwrt-sft1200-4.3.21-1016-1729054354.img",
+          "sha256": "1655adc90864572d50bd4a0ce1c061ba1d59bc36ce4850ca0674dc48493fc213",
+          "size": 19660800,
+          "compiled": "2024-10-16 12:32:41"
+        },
+        {
+          "name": "openwrt-sft1200-4.3.21-1016-1729054354.tar",
+          "url": "https://fw.gl-inet.com/firmware/sft1200/release4/openwrt-sft1200-4.3.21-1016-1729054354.tar",
+          "sha256": "e4eabfb15eb958aa46e7d6c46c9e4a9edb6386c83fb85e44ee69e0179ec04715",
+          "size": 17205024,
+          "compiled": "2024-10-16 12:32:41"
+        }
+      ]
+    },
+    {
+      "model": "sft1200",
+      "type": "ROUTER",
+      "version": "4.3.19",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-08-23 10:44:31",
+      "notes_html": "<h1>V4.3.19</h1>\n<h2>Overview</h2>\n<p>This version fixes some security vulnerabilities.</p>\n<h2>Supported models</h2>\n<p>Beryl (GL-MT1300), Spitz (GL-X750), Opal (GL-SFT1200).</p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-sft1200-4.3.19-0823-1724382267.img",
+          "url": "https://fw.gl-inet.com/firmware/sft1200/release4/openwrt-sft1200-4.3.19-0823-1724382267.img",
+          "sha256": "5d76f8470a7b3b3bafb0a900ac90cd86a99906e58ffbe98b4c4c0040cda7926c",
+          "size": 19529728,
+          "compiled": "2024-08-23 10:44:31"
+        },
+        {
+          "name": "openwrt-sft1200-4.3.19-0823-1724382267.tar",
+          "url": "https://fw.gl-inet.com/firmware/sft1200/release4/openwrt-sft1200-4.3.19-0823-1724382267.tar",
+          "sha256": "558401f701b2a8200b83616c54bbe135344a0aa60988da00746db67d0540b78a",
+          "size": 17081052,
+          "compiled": "2024-08-23 10:44:31"
+        }
+      ]
+    },
+    {
+      "model": "sft1200",
+      "type": "ROUTER",
+      "version": "4.3.18",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-07-26 16:39:43",
+      "notes_html": "<h1>V4.3.18</h1>\n<h2>Overview</h2>\n<p>This version introduces new SIM APN support, alongside various bug fixes and security enhancements.</p>\n<h2>Supported Models</h2>\n<p>Beryl(GL-MT1300), Spitz(GL-X750V2), Opal(GL-SFT1200).</p>\n<h2>New Features</h2>\n<ul>\n<li>Added APN support for Webbing SIM cards (WeData)(GL-X750V2).</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed the issue where the device fails to connect to the network via QMI or QCM protocols when a telecom card is inserted and IPv6 is enabled.</li>\n<li>Fixed the issue of dnscrypt generating unnecessary logs on SFT1200 devices.</li>\n<li>Fixed the misidentification of LAN port speed on SFT1200 devices.</li>\n<li>Fixed the issue where the default LUCI page of SFT1200 only supports English configurations, excluding Chinese.</li>\n<li>Fixed the generation of unnecessary netclash logs during the startup process.</li>\n<li>Fixed dial-up failures on the modem during the dialing process when using QMI protocol, manually setting APN, and selecting PAP/CHAP authentication.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-sft1200-4.3.18-0726-1721984376.img",
+          "url": "https://fw.gl-inet.com/firmware/sft1200/release4/openwrt-sft1200-4.3.18-0726-1721984376.img",
+          "sha256": "dbbfaf51b241e4955949ae0307b830a127acb5bb4f01e403bc357d0aba678d93",
+          "size": 19529728,
+          "compiled": "2024-07-26 16:39:43"
+        },
+        {
+          "name": "openwrt-sft1200-4.3.18-0726-1721984376.tar",
+          "url": "https://fw.gl-inet.com/firmware/sft1200/release4/openwrt-sft1200-4.3.18-0726-1721984376.tar",
+          "sha256": "f7ddbddf679c808b7805627615bca7cae704032f119bcbadde39a648e89ccac5",
+          "size": 17081843,
+          "compiled": "2024-07-26 16:39:43"
+        }
+      ]
+    },
+    {
+      "model": "sft1200",
+      "type": "ROUTER",
+      "version": "4.3.17",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-06-07 04:03:16",
+      "notes_html": "<h1>V4.3.17</h1>\n<h2>Overview</h2>\n<p>This version fixes some security vulnerabilities and other bugs.</p>\n<h2>Supported models</h2>\n<p>Opal (GL-SFT1200), Beryl (GL-MT1300), Slate (GL-AR750S), Creta (GL-AR750), Shadow (GL-AR300M), Shadow (GL-AR300M16), Mango (GL-MT300N-V2), Mudi (GL-E750), Spitz (GL-X750), Puli (GL-XE300), Convexa-B (GL-B1300).</p>\n<h2>Bug fixes</h2>\n<ul>\n<li>Fixed the issue that the Web may show an error message when modifying the Maximum Number of Users or DHCP Gateway in the LAN page.</li>\n<li>Fixed the issue that some disconnected Wi-Fi clients still show online in the client list.</li>\n<li>Fixed the issue that the color of the online upgrade dialog is abnormal under the dark theme.</li>\n<li>Fixed the issue that GL-SFT1200 can not be upgraded online.</li>\n<li>Fixed the issue that the client device cannot access the Internet IPv6 address in Static IPv6 mode of GL-SFT1200.</li>\n<li>Fixed some interface text errors.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-sft1200-4.3.17-0607-1717705398.img",
+          "url": "https://fw.gl-inet.com/firmware/sft1200/release4/openwrt-sft1200-4.3.17-0607-1717705398.img",
+          "sha256": "4ccd22643136a91c3ed029ade842166724bd368bad6c359f74d6d7510e7448d8",
+          "size": 19529728,
+          "compiled": "2024-06-07 04:03:16"
+        },
+        {
+          "name": "openwrt-sft1200-4.3.17-0607-1717705398.tar",
+          "url": "https://fw.gl-inet.com/firmware/sft1200/release4/openwrt-sft1200-4.3.17-0607-1717705398.tar",
+          "sha256": "99b662d97d5f6bf5f34f79ecbce45d654c2c3cb2cb8b1745ad247ed520b36e05",
+          "size": 17051062,
+          "compiled": "2024-06-07 04:03:16"
+        }
+      ]
+    },
+    {
+      "model": "sft1200",
+      "type": "ROUTER",
+      "version": "4.3.11",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-03-21 01:05:10",
+      "notes_html": "<h1>V4.3.11</h1>\n<h2>Overview</h2>\n<p>This firmware release provides optimizations, bug fixes, and fixes for security vulnerabilities.</p>\n<h2>Supported Models</h2>\n<p>GL-AR300M,GL-AR300M16,GL-AR750,GL-AR750S,GL-B1300,GL-MT300N-V2,GL-MT1300,GL-SFT1200 and GL-X750</p>\n<h2>New features</h2>\n<ul>\n<li>Added language support for Korean.</li>\n<li>(Only available on GL-X750) Added some software packages: kmod-fs-vfat, kmod-fs-ntfs, kmod-fs-ext4, e2fsprogs.</li>\n</ul>\n<h2>Bug fixes</h2>\n<ul>\n<li>Fixed an issue with GL-MT300N-V2 where the dip switch and the UI display were reversed.</li>\n<li>Fixed an issue with GL-MT300N-V2 where wireless terminals could not obtain an address after successfully switching to the Extend and WDS modes.</li>\n<li>Fixed an issue where two routers acting as the VPN server and the VPN client respectively could not automatically reconnect after disconnection due to network volatility.</li>\n<li>Fixed an issue where client devices connected through an ethernet cable would not automatically reconnect after the LAN IP address was modified.</li>\n<li>Fixed a conflicted that occurred with GL-SFT1200 between PPPoE protocol with VLAN ID and hardware acceleration.</li>\n<li>Fixed an error that happened when a device using PPPoE protocol first switched to the Extender mode and then restored the Route mode.</li>\n<li>Fixed various known vulnerabilities.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-sft1200-4.3.11-0321-1710954461.img",
+          "url": "https://fw.gl-inet.com/firmware/sft1200/release4/openwrt-sft1200-4.3.11-0321-1710954461.img",
+          "sha256": "9e12cbb46699d987490eb2b76ae01bc934f2f6cb40ef36854a12e1ef61655e67",
+          "size": 19529728,
+          "compiled": "2024-03-21 01:05:10"
+        },
+        {
+          "name": "openwrt-sft1200-4.3.11-0321-1710954461.tar",
+          "url": "https://fw.gl-inet.com/firmware/sft1200/release4/openwrt-sft1200-4.3.11-0321-1710954461.tar",
+          "sha256": "92149b8d7d17fd507dd53ff338b1343e9bb4cf449eb0b68461219a07fbbb1eae",
+          "size": 17010478,
+          "compiled": "2024-03-21 01:05:10"
+        }
+      ]
+    },
+    {
+      "model": "sft1200",
+      "type": "ROUTER",
+      "version": "4.3.7",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2023-12-22 17:04:10",
+      "notes_html": "<h1>V4.3.7</h1>\n<h2>Cautions</h2>\n<ul>\n<li>Your settings can <strong>NOT</strong> be kept when upgrading to this version from 3.x. Please backup your settings first.</li>\n<li>This version of firmware does <strong>NOT</strong> include the following features:\n<ul>\n<li>File Sharing</li>\n<li>Captive Portal</li>\n<li>Automatic Upgrade</li>\n<li>RS485</li>\n<li>GPS</li>\n<li>Mesh</li>\n</ul>\n</li>\n<li>This admin panel does <strong>NOT</strong> include the following languages:\n<ul>\n<li>French</li>\n<li>Korean</li>\n<li>Russian</li>\n</ul>\n</li>\n<li>Limited by CPU performance and storage space, this version of firmware also does <strong>NOT</strong> include Network Storage fature. (Allow users to install via plug-in after exroot)</li>\n</ul>\n<h2>OpenWrt Upgrade</h2>\n<ul>\n<li>Built based on OpenWrt 22.03.4 (AR300,AR750,AR750S,X300B,X750,XE300,MT300N-V2,MT1300,E750,MV1000).</li>\n<li>Built based on OpenWrt 21.02.2 (B1300).</li>\n<li>Built based on OpenWrt 18.06 (SFT1200).</li>\n</ul>\n<h2>New Features</h2>\n<ul>\n<li>Added Scheduled Tasks feature.</li>\n<li>Added Overview page to display system loading and set LED.</li>\n<li>Added Multi-WAN feature, allowing users to switch between failover and load balancing modes.</li>\n<li>Added Drop-in Gateway feature.</li>\n</ul>\n<h2>Optimization</h2>\n<ul>\n<li>Refactored and optimized System Architecture.</li>\n<li>Redesigned interface UI.</li>\n<li>Optimized sidebar structure.</li>\n<li>Refactored and optimized repeater feature.</li>\n<li>Refactored and optimized VPN features.</li>\n<li>Refactored and optimized clients feature.</li>\n<li>Optimized Cellular Settings feature.</li>\n<li>Optimized DNS feature.</li>\n<li>Optimized MAC Clone feature, which has been renamed to MAC address.</li>\n<li>Optimized IPv6 feature with the addition of Native mode.</li>\n<li>Optimized Guest Wi-Fi with the addition of SSID Visibility option.</li>\n<li>Optimized DDNS Test.</li>\n<li>Optimized connections with GoodCloud.</li>\n<li>Optimized VPN configuration file generation and parsing speed.</li>\n</ul>\n<h2>Bug fix</h2>\n<ul>\n<li>Fixed the TTL settings not taking effect when fw4 is used.</li>\n<li>Fixed VPN DNS leak.</li>\n</ul>\n<h2>Vulnerability fix</h2>\n<ul>\n<li>Fixed a vulnerability that allowed arbitrary files to be created or modified through the API. (CVE-2023-47464)</li>\n<li>Fixed an unauthorized remote code inclusion vulnerability in the webDAV file server. (CVE-2023-47463)</li>\n<li>Fixed a bypassing vulnerability where Nginx authentication could be bypassed through a Lua string pattern matching vulnerability. (CVE-2023-50919)</li>\n<li>Fixed an issue where users could bypass authentication or access control measures by assigning the same session ID each time they restarted. (CVE-2023-50920)</li>\n<li>Fixed an issue where accessing the add_user interface in the system module could allow root access. (CVE-2023-50921)</li>\n<li>Fixed a vulnerability that allowed arbitrary shell commands to be executed through carefully crafted package names. (CVE-2023-46454)</li>\n<li>Fixed a path traversal vulnerability in the OpenVPN client file upload, which could lead to arbitrary file writes. (CVE-2023-46455, CVE-2023-46456)</li>\n<li>Fixed a vulnerability that allowed an attacker who stole the AdminToken cookie to upload a crontab-formatted file to a specific directory and wait for it to execute, executing arbitrary code in the process. (CVE-2023-50922)</li>\n<li>Fixed an injection vulnerability in the gl_system_log and gl_crash_log interfaces of the logread module, which could allow arbitrary shell commands to be executed via JSON parameters, posing a significant security threat. (CVE-2023-50445)</li>\n<li>Fixed an injection vulnerability in the upgrade_online interface of the upgrade module, which could allow arbitrary shell commands to be executed through JSON parameters, representing a significant security risk. (CVE-2023-50445)</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-sft1200-4.3.7-1222-1703236005.img",
+          "url": "https://fw.gl-inet.com/firmware/sft1200/release4/openwrt-sft1200-4.3.7-1222-1703236005.img",
+          "sha256": "cd208e7b7e7f4c713e487c274bc81f69c5951ec8f07463ce9dc049feb62ef09a",
+          "size": 19922944,
+          "compiled": "2023-12-22 17:04:10"
+        },
+        {
+          "name": "openwrt-sft1200-4.3.7-1222-1703236005.tar",
+          "url": "https://fw.gl-inet.com/firmware/sft1200/release4/openwrt-sft1200-4.3.7-1222-1703236005.tar",
+          "sha256": "8eec38e33fe348b8b7f5d6b87300fb0876c97f5b926c4fee06311e333b7bb092",
+          "size": 17401875,
+          "compiled": "2023-12-22 17:04:10"
+        }
+      ]
+    },
+    {
+      "model": "sft1200",
+      "type": "ROUTER",
+      "version": "3.216",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2023-03-21 17:34:24",
+      "notes_html": "<h2>Security</h2>\n<ol>\n<li>Fixed shell injection vulnerabilities.<br></li>\n</ol>\n<h2>New features</h2>\n<ol>\n<li>Support upgrade to sdk4.x.<br></li>\n</ol>\n<h2>Important bugfix</h2>\n<ol>\n<li>Fixed SF1200/SFT1200 VPN data leaks.<br></li>\n<li>Fixed MT300N-V2 switch does not reset after the network is restarted.<br></li>\n<li>Fixed X750 wireless initialization exception.<br></li>\n<li>Fixed B2200 WiFi mac error.<br></li>\n<li>Fixed B2200 MESH clients display error.<br></li>\n<li>Fixed B2200 MESH link instability.<br></li>\n<li>Fixed B2200 MESH status LED display error.<br></li>\n<li>Fixed B2200 MESH network failure after the upgrade.<br></li>\n<li>Fixed B2200 MESH sub-router web error message.<br></li>\n<li>Fixed AX1800 USB output is powered off because the manual modem reset.<br></li>\n<li>Fixed Wireguard client reconnect failure in some scenarios.<br></li>\n<li>Fixed Error occurs when the wireguare client name contains spaces.<br></li>\n</ol>\n<h2>System</h2>\n<ol>\n<li>Based on openwrt 19.07.8  (AR150,MIFI,AR300M,USB150,N300,AR750,AR750S,X750,E750,XE300,MT1300,MT300N-V2,MV1000)<br></li>\n<li>Based on QSDK11 (B1300,S1300,AP1300,B2200,AX1800)<br></li>\n<li>Based on Siflower SDK (SF1200,SFT1200)<br></li>\n</ol>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-sft1200-3.216-0321-1679391264.img",
+          "url": "https://fw.gl-inet.com/firmware/sft1200/release/openwrt-sft1200-3.216-0321-1679391264.img",
+          "sha256": "928bf870e4629dd82f6b05347a145ec159b5cc5a9551b6e8e9051fd385a05be5",
+          "size": 19005440,
+          "compiled": "2023-03-21 17:34:24"
+        },
+        {
+          "name": "openwrt-sft1200-3.216-0321-1679391264.tar",
+          "url": "https://fw.gl-inet.com/firmware/sft1200/release/openwrt-sft1200-3.216-0321-1679391264.tar",
+          "sha256": "5a88a3f715a3457c26e8ea43dac1e782e3e83310e04839d0ed5d28944813816e",
+          "size": 16537886,
+          "compiled": "2023-03-21 17:34:24"
+        }
+      ]
+    },
+    {
+      "model": "sft1200",
+      "type": "ROUTER",
+      "version": "3.215",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2022-09-21 11:49:05",
+      "notes_html": "<h2>System</h2>\n<ol>\n<li>Based on openwrt 19.07.8  (AR150,MIFI,AR300M,USB150,N300,AR750,AR750S,X750,E750,XE300,MT1300,MT300N-V2,MV1000)<br></li>\n<li>Based on QSDK11 (B1300,S1300,AP1300,B2200)<br></li>\n<li>Based on Siflower SDK (SF1200,SFT1200)<br></li>\n</ol>\n<h2>Security</h2>\n<ol>\n<li>Synchronously repair OpenWrt 19.07.10 CVE.(AR150,MIFI,AR300M,USB150,N300,AR750,AR750S,X750,E750,XE300,MT1300,MT300N-V2,MV1000).<br></li>\n</ol>\n<h2>New feature</h2>\n<ol>\n<li>SF1200/SFT1200 WIFI supports WPA3 Personal Security.<br></li>\n<li>Modem add Verizon,Visible support.<br></li>\n<li>Modem add QFirehose tools.<br></li>\n<li>Modem add SIM puk detection.<br></li>\n<li>Guest wifi supports IPv6.<br></li>\n</ol>\n<h2>Optimize</h2>\n<ol>\n<li>Optimized the handling mode of Modem Reset.<br></li>\n<li>Optimize AT instructions:AT+COPS=?.<br></li>\n</ol>\n<h2>Important bugfix</h2>\n<ol>\n<li>Fixed MT1300 using MAC Clone causing wifi to not work properly.<br></li>\n<li>Fixed MT1300 cannot relay Fritzbox's wifi.<br></li>\n<li>Fixed MT1300 HNAT causes VPN data leakage.<br></li>\n<li>Fixed MT300N-V2 unable to change wifi password when using MAC Clone.<br></li>\n<li>Fixed MT300N-V2 cannot relay special characters SSID.<br></li>\n<li>Fixed MT300N-V2 data leak caused by switch bridge during startup.<br></li>\n<li>Fixed MT300N-V2 removes WPA3 because it is not yet supported.<br></li>\n<li>Fixed TxPower batch modification in GoodCloud not working.<br></li>\n<li>Fixed the control logic conflict of traffic statistics switch between router and Goodcloud. <br></li>\n<li>Fixed WireGuard manual edit allowedip parsing error.<br></li>\n<li>Fixed the WireGuard server whose IP address is DDNS cannot be automatically reconnected after the IP address changes.<br></li>\n<li>Fixed override DNS causes internet access failure in extender mode.<br></li>\n</ol>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-sft1200-3.215-0921-1663732145.img",
+          "url": "https://fw.gl-inet.com/firmware/sft1200/release/openwrt-sft1200-3.215-0921-1663732145.img",
+          "sha256": "5968129d02198240a0d742fb49a6e401dce4ce525fcb3a351b82c5237d2f328e",
+          "size": 19005440,
+          "compiled": "2022-09-21 11:49:05"
+        },
+        {
+          "name": "openwrt-sft1200-3.215-0921-1663732145.tar",
+          "url": "https://fw.gl-inet.com/firmware/sft1200/release/openwrt-sft1200-3.215-0921-1663732145.tar",
+          "sha256": "a071d82e4988967983a46f2c6429438eef30d80e9746bca9ef7075d69fef16de",
+          "size": 16537886,
+          "compiled": "2022-09-21 11:49:05"
+        }
+      ]
+    }
+  ]
+}

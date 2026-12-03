@@ -1,0 +1,59 @@
+{
+  "code": "x1200",
+  "name": "GL-X1200 Amarok",
+  "type": "ROUTER",
+  "versions": [
+    {
+      "model": "x1200",
+      "type": "ROUTER",
+      "version": "3.203",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2021-07-01 18:09:16",
+      "notes_html": "<h2>OpenWrt Distribution</h2>\n<p>Based on OpenWrt 19.07.7 (AR150, MIFI, AR300M, USB150, N300, AR750, AR750S, X750, E750, X1200,XE300, MT300N-V2, MT1300, MV1000)<br>\nBased on QSDK11 (B1300, S1300, AP1300)<br></p>\n<h2>Security fix</h2>\n<p>mac80211: backport upstream fixes for FragAttacks(CVE-2020-24586, CVE-2020-24587, CVE-2020-24588, CVE-2020-26139, CVE-2020-26140, CVE-2020-26141, CVE-2020-26142, CVE-2020-26143, CVE-2020-26144, CVE-2020-26145, CVE-2020-26146, CVE-2020-26147)<br></p>\n<h2>Important bug fix</h2>\n<p>Fixed a BUG where the OpenVPN connection status was displayed incorrectly on the E750 LCD<br>\nFixed XE300 modem manual settings always being overwritten when reboot<br>\nFixed DNS leakage when using OpenVPN and Wireguard<br></p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-x1200-3.203-0701-1625134156.img",
+          "url": "https://fw.gl-inet.com/firmware/x1200/release/openwrt-x1200-3.203-0701-1625134156.img",
+          "sha256": "c80ff966395b853d9197b0fc6ae3691eca881d5056ffb6ed3167b919b462c531",
+          "size": 16515402,
+          "compiled": "2021-07-01 18:09:16"
+        },
+        {
+          "name": "openwrt-x1200-3.203-0701-1625134156.tar",
+          "url": "https://fw.gl-inet.com/firmware/x1200/release/openwrt-x1200-3.203-0701-1625134156.tar",
+          "sha256": "d039372310a05f59bc75817b58007457f238e511beb3a05441fea55b4cce96a1",
+          "size": 15575370,
+          "compiled": "2021-07-01 18:09:16"
+        }
+      ]
+    },
+    {
+      "model": "x1200",
+      "type": "ROUTER",
+      "version": "3.105",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2020-12-07 15:28:29",
+      "notes_html": "",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-x1200-3.105-1207-1607326109.img",
+          "url": "https://fw.gl-inet.com/firmware/x1200/release/openwrt-x1200-3.105-1207-1607326109.img",
+          "sha256": "5547abcc3ca9371272eef00e088a6de7898039872ac357e27e3f2a66a6024dcf",
+          "size": 17301504,
+          "compiled": "2020-12-07 15:28:29"
+        },
+        {
+          "name": "openwrt-x1200-3.105-1207-1607326109.tar",
+          "url": "https://fw.gl-inet.com/firmware/x1200/release/openwrt-x1200-3.105-1207-1607326109.tar",
+          "sha256": "ed8f200c1a8146e3e698d5c23d046a05389f039f546cec6159725b6a0640cb7e",
+          "size": 16087040,
+          "compiled": "2020-12-07 15:28:29"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+name: Refresh catalogue
+
+on:
+  schedule:
+    - cron: '17 5 * * *'   # daily, 05:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Crawl the public catalogue
+        run: ./scripts/crawl.py
+
+      - name: Commit only when something changed
+        run: |
+          set -euo pipefail
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet -- catalog/; then
+            echo "catalogue unchanged"
+            exit 0
+          fi
+          # Surface what moved, so the commit message is useful.
+          python3 - <<'PY'
+          import json, subprocess
+          old = json.loads(subprocess.run(["git","show","HEAD:catalog/index.json"],
+                                          capture_output=True, text=True).stdout or "{}")
+          new = json.load(open("catalog/index.json"))
+          o = {m["code"] for m in old.get("models", [])}
+          n = {m["code"] for m in new["models"]}
+          added = sorted(n - o)
+          removed = sorted(o - n)
+          print("added models:", added or "none")
+          print("removed models:", removed or "none")
+          PY
+          git add catalog/
+          git commit -m "catalog: refresh $(date -u +%Y-%m-%d)"
+          git push

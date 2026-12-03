@@ -1,0 +1,159 @@
+{
+  "code": "mt300a",
+  "name": "GL-MT300A",
+  "type": "ROUTER",
+  "versions": [
+    {
+      "model": "mt300a",
+      "type": "ROUTER",
+      "version": "3.0",
+      "stage": "CLEAN",
+      "channel": "clean",
+      "released": "2025-07-02 14:12:37",
+      "notes_html": "",
+      "partner": null,
+      "files": [
+        {
+          "name": "gl-mt300a-3.0-1011_clean.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt300a/clean/gl-mt300a-3.0-1011_clean.bin",
+          "sha256": "7f430979c19ecfc988d9cb0d7e6b79299ce578c5f97ace25eca095b7c185d9ec",
+          "size": 4194478,
+          "compiled": "2025-07-02 14:12:37"
+        }
+      ]
+    },
+    {
+      "model": "mt300a",
+      "type": "ROUTER",
+      "version": "3.100",
+      "stage": "TESTING",
+      "channel": "testing",
+      "released": "2025-07-02 14:12:32",
+      "notes_html": "",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-mt300a-3.100-1217.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt300a/testing/openwrt-mt300a-3.100-1217.bin",
+          "sha256": "3afe35b03b5eefdde0848a06d296231670c04e9b983b857f9bff66417e81652b",
+          "size": 13631662,
+          "compiled": "2025-07-02 14:12:32"
+        }
+      ]
+    },
+    {
+      "model": "mt300a",
+      "type": "ROUTER",
+      "version": "2.264",
+      "stage": "CLEAN",
+      "channel": "clean",
+      "released": "2025-07-02 14:12:31",
+      "notes_html": "",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-gl-mt300a-clean-2.264.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt300a/clean/openwrt-gl-mt300a-clean-2.264.bin",
+          "sha256": "f69240c24196457fc9452158180a145318ffb1a0c1b8f05e2f177aa873fa89d0",
+          "size": 3670020,
+          "compiled": "2025-07-02 14:12:31"
+        }
+      ]
+    },
+    {
+      "model": "mt300a",
+      "type": "ROUTER",
+      "version": "1.0",
+      "stage": "TOR",
+      "channel": "tor",
+      "released": "2025-07-02 14:12:31",
+      "notes_html": "",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-gl-mt300a-tor-luci-1.0.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt300a/tor/openwrt-gl-mt300a-tor-luci-1.0.bin",
+          "sha256": "df5c3befb3bb9c302fb2e1914051bf544563e26212fa7f24d594058e420ee9d7",
+          "size": 5767172,
+          "compiled": "2025-07-02 14:12:31"
+        }
+      ]
+    },
+    {
+      "model": "mt300a",
+      "type": "ROUTER",
+      "version": "2.265",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2025-07-02 14:12:30",
+      "notes_html": "",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-mt300a-2.265.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt300a/v1/openwrt-mt300a-2.265.bin",
+          "sha256": "641a18f9261be3e0215fdb4deae069ee197a8072fd8ccd1a03692387bf541aeb",
+          "size": 9437188,
+          "compiled": "2025-07-02 14:12:30"
+        }
+      ]
+    },
+    {
+      "model": "mt300a",
+      "type": "ROUTER",
+      "version": "1.4",
+      "stage": "TOR",
+      "channel": "tor",
+      "released": "2025-07-02 14:12:30",
+      "notes_html": "",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-mt300a-tor-1.4.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt300a/tor/openwrt-mt300a-tor-1.4.bin",
+          "sha256": "9c45519021a46220d7b3d526b8e0de4e824f1409e7e9ed2a65a9d421cee8e4a3",
+          "size": 8126468,
+          "compiled": "2025-07-02 14:12:30"
+        }
+      ]
+    },
+    {
+      "model": "mt300a",
+      "type": "ROUTER",
+      "version": "1.0",
+      "stage": "CLEAN",
+      "channel": "clean",
+      "released": "2025-07-02 14:12:30",
+      "notes_html": "",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-gl-mt300a-clean-1.0.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt300a/clean/openwrt-gl-mt300a-clean-1.0.bin",
+          "sha256": "ac012a0a78ab1a367606597ccee7e8f975e305b04b6500ff0c2fb89cfb4124e3",
+          "size": 3670020,
+          "compiled": "2025-07-02 14:12:30"
+        }
+      ]
+    },
+    {
+      "model": "mt300a",
+      "type": "ROUTER",
+      "version": "2.264",
+      "stage": "TOR",
+      "channel": "tor",
+      "released": "2025-07-02 13:12:31",
+      "notes_html": "",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-mt300a-tor-2.264.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt300a/tor/openwrt-mt300a-tor-2.264.bin",
+          "sha256": "3367b1746530daf15f3ec3a96116e6b76addb4e56ec65fbd31a0d78268e59f3a",
+          "size": 8388612,
+          "compiled": "2025-07-02 13:12:31"
+        }
+      ]
+    }
+  ]
+}

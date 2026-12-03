@@ -1,0 +1,197 @@
+{
+  "code": "e5800",
+  "name": "GL-E5800 Mudi 7",
+  "type": "ROUTER",
+  "versions": [
+    {
+      "model": "e5800",
+      "type": "ROUTER",
+      "version": "4.10.4",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-11-25 01:24:09",
+      "notes_html": "<h1>V4.10.4</h1>\n<ul>\n<li>Fixed vulnerability VDB-submit-1113491 and enhanced the security protection of NAS identity authentication.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "e5800-4.10.4_release1-1109-1124-1795508127.zip",
+          "url": "https://fw.gl-inet.com/firmware/e5800/release/e5800-4.10.4_release1-1109-1124-1795508127.zip",
+          "sha256": "72ff7c4a509d2b874841e48b43f151bcc714a320f845e810e6e4948ef01b4ef6",
+          "size": 371571598,
+          "compiled": "2026-11-24 16:15:27"
+        }
+      ]
+    },
+    {
+      "model": "e5800",
+      "type": "ROUTER",
+      "version": "4.10.3",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-11-23 03:54:32",
+      "notes_html": "<h1>V4.10.3</h1>\n<h2>Overview</h2>\n<p><strong>To keep your device secure, we strongly recommend upgrading to the latest version immediately.</strong>\nThis release fixes a vulnerability in the cloud platform’s remote management that could lead to unauthorized access to affected devices and the installation of malware.</p>\n<h2>Improvements and Enhancements</h2>\n<ul>\n<li><strong>Security</strong>: Strengthened the security of the cloud-based remote management service.</li>\n<li><strong>Kernel</strong>: Incorporated the security patch for CVE-2026-98432 and CVE-2026-99288.</li>\n<li><strong>Tor</strong>: Updated to version 0.4.9.15.</li>\n<li><strong>CA certificates</strong>: Updated the CA certificate bundle to version 20260816 and added “emSign ECC Root CA - G3” to the blocklist.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "e5800-4.10.3_release2-1108-1122-1795357121.zip",
+          "url": "https://fw.gl-inet.com/firmware/e5800/release/e5800-4.10.3_release2-1108-1122-1795357121.zip",
+          "sha256": "399cc7719962d27b4470801d38cce352be30e57dafcfd65ae79b392a63dabbf8",
+          "size": 371571452,
+          "compiled": "2026-11-22 22:18:41"
+        }
+      ]
+    },
+    {
+      "model": "e5800",
+      "type": "ROUTER",
+      "version": "4.10.3",
+      "stage": "TESTING",
+      "channel": "testing",
+      "released": "2026-11-16 18:35:04",
+      "notes_html": "<h1>V4.10.2</h1>\n<h2>Overview</h2>\n<p>This release focuses on security hardening.</p>\n<h2>Optimizations &amp; Enhancements</h2>\n<ul>\n<li><strong>kernel</strong>: Merges the CVE-2026-98432 security patch.</li>\n</ul>\n<h2>Bug fix</h2>\n<ul>\n<li><strong>Port Forwarding</strong>: Fixed an issue where port forwarding rules could stop working after the network reconnected and the OpenVPN client was re-enabled.</li>\n<li><strong>eSIM</strong>: Fixed an issue where the IMEI obtained by eSIM providers did not correspond to the intended SIM slot.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "e5800-4.10.3_beta1-1106-1116-1794821481.zip",
+          "url": "https://fw.gl-inet.com/firmware/e5800/testing/e5800-4.10.3_beta1-1106-1116-1794821481.zip",
+          "sha256": "1b8f86f93dad4d8de6aee53bf5735fd0e07cce687af71f15b0792121ff939e9c",
+          "size": 371569545,
+          "compiled": "2026-11-16 17:31:21"
+        }
+      ]
+    },
+    {
+      "model": "e5800",
+      "type": "ROUTER",
+      "version": "4.10.2",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-11-16 09:23:58",
+      "notes_html": "<h1>V4.10.2</h1>\n<h2>Overview</h2>\n<p>This release fixes several issues and improves the firmware upgrade process, cellular connectivity, and touchscreen responsiveness.</p>\n<h2>Optimizations &amp; Bug Fixes</h2>\n<ul>\n<li>Fixed the issue where the cellular service crashed when using specific SIM cards, resulting in network connectivity failures.</li>\n<li>Fixed the issue where historical signal information occasionally overlapped after the cellular network was connected.</li>\n<li>Fixed the issue where the date was not fully displayed on the screen.</li>\n<li>Fixed the issue where Wi-Fi networks could not be detected in certain regions.</li>\n<li>Improved the firmware upgrade strategy and fixed the issue where firmware upgrades occasionally failed.</li>\n<li>Improved touchscreen responsiveness when the device was connected to a power adapter, reducing interaction lag.</li>\n<li>Improved the user experience when the cellular network mode changed.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "e5800-4.10.2_release2-1105-1102-1793596170.zip",
+          "url": "https://fw.gl-inet.com/firmware/e5800/release/e5800-4.10.2_release2-1105-1102-1793596170.zip",
+          "sha256": "8e35b9f61733af9f26a06eda7f7946e64238cfac8ef4d22571e0bcda1932350d",
+          "size": 371570051,
+          "compiled": "2026-11-02 13:09:30"
+        }
+      ]
+    },
+    {
+      "model": "e5800",
+      "type": "ROUTER",
+      "version": "4.10.0",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-09-01 10:00:05",
+      "notes_html": "<h1>V4.10.0</h1>\n<h2>Cautions</h2>\n<ul>\n<li><strong>Parental Controls</strong>: Due to a comprehensive feature redesign, existing configurations will not be preserved during this upgrade. Please back up your settings and reconfigure them after the update.</li>\n<li><strong>VPN Failover</strong>: With the introduction of multi-node selection and intra-tunnel failover, the legacy inter-tunnel failover feature has been removed. Upgrading with configuration retention will enable the Kill Switch by default across all tunnels. Please back up your settings before upgrading.</li>\n</ul>\n<h2>Overview</h2>\n<p>This release introduces core network intelligence capabilities like DPI and SQM, delivers an overhauled VPN and UI architecture, and rolls out key optimizations across systems, protocols, and touchscreens.</p>\n<h2>New Features</h2>\n<ul>\n<li><strong>DPI (Deep Packet Inspection)</strong>: Introduces deep packet inspection to enable granular data statistics, content filtering, and intelligent QoS.</li>\n<li><strong>SQM (Smart Queue Management)</strong>: Adds smart queue management to intelligently optimize network queues, reducing latency and jitter under heavy load.</li>\n<li><strong>GL.iNet Account</strong>: Introduces a centralized profile page, providing a unified dashboard to monitor and manage all associated account services.</li>\n<li><strong>ACL (Access Control List)</strong>: Introduces ACL rules to restrict network traffic based on protocol, source/destination IP, and port numbers.</li>\n</ul>\n<h2>Optimizations &amp; Enhancements</h2>\n<h3>VPN &amp; Security Protocols</h3>\n<ul>\n<li><strong>VPN Dashboard Redesign</strong>: Overhauls the entire VPN dashboard, core interactive workflows, and client profile controls. Adds batch selection and deletion capabilities for VPN clients.</li>\n<li><strong>VPN Multi-node &amp; Failover</strong>: Introduces multi-node selection for VPN tunnels with automatic node failover. Implements proactive IP and DNS conflict detection specifically for VPN cascading environments.</li>\n<li><strong>Expanded Protocol &amp; Providers</strong>: Integrates the AmneziaWG 2.0 obfuscation protocol. Adds PureVPN and Windscribe under WireGuard protocol, and includes a toggle to enable/disable specific profiles for WireGuard Server.</li>\n</ul>\n<h3>UI &amp; UX Redesign</h3>\n<ul>\n<li><strong>Wireless &amp; Cellular</strong>: Redesigns the Wireless UI and simplifies the Cellular dashboard layout to improve visual consistency and streamline network configuration.</li>\n<li><strong>Parental Controls</strong>: Streamlines the setup wizard, offering basic device management, internet schedules, and web content filtering.</li>\n<li><strong>Ethernet Port</strong>: Optimizes the display of the Ethernet Port page for clearer status presentation and easier management.</li>\n</ul>\n<h3>System &amp; Network Services</h3>\n<ul>\n<li><strong>AstroWarp</strong>: Redesigns the interface to achieve device pairing via an access code without account binding or complex configurations.</li>\n<li><strong>Encrypted DNS</strong>: Enhances encrypted DNS with DoH, DoT, and DoQ support, expands DNS provider options, and enables manual server configuration.</li>\n<li><strong>Tailscale</strong>: Upgrades Tailscale to v1.92.5 and adds support for running the router as a Tailscale exit node with an IP masquerading option.</li>\n<li><strong>System &amp; Clients</strong>: Adds a cancel option for in-progress firmware downloads, implements automatic offline client cleanup, and supports custom Hostnames for Address Reservation.</li>\n<li><strong>Network Adjustments</strong>: Automatically activates IPv6 connection status tracking in Multi-WAN when IPv6 is enabled. Upgrades port forwarding to support automatic one-to-one mapping of port ranges.</li>\n<li><strong>Subnet</strong>: Refines subnet management to streamline the centralized configuration of main and guest network parameters.</li>\n<li><strong>Component Upgrades</strong>: Upgrades AdGuard Home to v0.107.73.</li>\n</ul>\n<h3>Touchscreen Experience</h3>\n<ul>\n<li><strong>Touchscreen UI</strong>: Overhauls the Touchscreen experience with manual firmware update checks, optimizes network prompts, refines VPN controls, cellular layout simplifications, and Guest Wi-Fi management (add/remove networks).</li>\n</ul>\n<h2>Bug Fixes &amp; Security</h2>\n<ul>\n<li><strong>Security Patches</strong>: Updates <code>dnsmasq</code> to v2.92 to incorporate upstream security fixes; applies the CVE-2026-47703 patch for AdGuard Home.</li>\n<li><strong>Cellular TTL</strong>: Fixed an issue where the Cellular TTL settings failed to take effect after an upgrade with configuration retention enabled.</li>\n<li><strong>Cellular Stability</strong>: Fixed an issue where a timer timeout could cause UE to initiate detach, resulting in cellular network disconnection.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "e5800-4.10.0_release5-1092-0825-1787643675.zip",
+          "url": "https://fw.gl-inet.com/firmware/e5800/release/e5800-4.10.0_release5-1092-0825-1787643675.zip",
+          "sha256": "3a6b69579000ac81c3dafcf327816b1bb7bacb4c3238ba87962c0df779cf040c",
+          "size": 369933545,
+          "compiled": "2026-08-25 15:41:15"
+        }
+      ]
+    },
+    {
+      "model": "e5800",
+      "type": "ROUTER",
+      "version": "4.8.5",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-06-03 18:10:15",
+      "notes_html": "<h1>V4.8.5</h1>\n<h2>Overview</h2>\n<p>This version fixes some issues to improve the user experience.</p>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed an issue where dial-up failed due to slow network registrations on certain ISP networks.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "e5800-4.8.5_release2-996-0603-1780458650.zip",
+          "url": "https://fw.gl-inet.com/firmware/e5800/release/e5800-4.8.5_release2-996-0603-1780458650.zip",
+          "sha256": "39f34023fa02c0deff50665f27f5c5e6f931cce339fab24c12844946ca064404",
+          "size": 354580557,
+          "compiled": "2026-06-03 11:50:50"
+        }
+      ]
+    },
+    {
+      "model": "e5800",
+      "type": "ROUTER",
+      "version": "4.8.4",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-05-29 17:10:56",
+      "notes_html": "<h1>V4.8.4</h1>\n<h2>Overview</h2>\n<p>This version fixes some issues and includes optimizations to improve the user experience.</p>\n<h2>Optimization</h2>\n<ul>\n<li>Optimized the automatic reconnection mechanism for repeater in AC+AP or mesh scenarios to speed up reconnection.</li>\n<li>Adjusted the battery temperature detection to improve battery level display.</li>\n<li>Optimized the display of locked carrier names.</li>\n<li>Optimized the country code information in the database.</li>\n<li>Optimized the data usage statistics feature.</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed an issue where disabling the repeater occasionally failed when continuously disabling it on the touchscreen.</li>\n<li>Fixed an issue where the OTA upgrade popup was missing on the touchscreen home page in AP mode and Extender mode.</li>\n<li>Fixed an issue where SMS functionality became unavailable after repeatedly switching network types and SIM cards.</li>\n<li>Fixed an issue where manually configured APN was not correctly displayed on the SIM card details page when using a MobileX SIM card.</li>\n<li>Fixed an issue where the Mudi 7 could not scan nearby Wi-Fi networks when the surrounding Wi-Fi had a special OUI type (0050f2).</li>\n<li>Fixed the issue of unstable cellular network caused by incomplete support for segment characteristics of partial base stations in Europe.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "e5800-4.8.4_release1-995-0524-1779617974.zip",
+          "url": "https://fw.gl-inet.com/firmware/e5800/release/e5800-4.8.4_release1-995-0524-1779617974.zip",
+          "sha256": "d9254b85f0d00f058c95c8b842e383f97f28f7ba9fb9b2b2012f1a8e21766001",
+          "size": 354582187,
+          "compiled": "2026-05-24 18:19:34"
+        }
+      ]
+    },
+    {
+      "model": "e5800",
+      "type": "ROUTER",
+      "version": "4.8.3",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-04-20 10:04:16",
+      "notes_html": "<h1>V4.8.3</h1>\n<h2>Overview</h2>\n<p>This version mainly fixes abnormal internet dialing issues for specific carriers.</p>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed an issue where abnormal dialing with Verizon carrier.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "e5800-4.8.3_release1-981-0416-1776348791.zip",
+          "url": "https://fw.gl-inet.com/firmware/e5800/release/e5800-4.8.3_release1-981-0416-1776348791.zip",
+          "sha256": "dc1656bac0ae11c7fd9c7278882e94915bf62506506d037bedc491a402c8cf44",
+          "size": 349086928,
+          "compiled": "2026-04-16 22:13:11"
+        }
+      ]
+    },
+    {
+      "model": "e5800",
+      "type": "ROUTER",
+      "version": "4.8.2",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-04-09 15:11:28",
+      "notes_html": "<h1>V4.8.2</h1>\n<h2>Overview</h2>\n<p>This version fixes some issues to improve the user experience.</p>\n<h2>Optimization</h2>\n<ul>\n<li>Optimized high-temperature battery charging to speed up charging in certain temperature ranges.</li>\n<li>Optimized repeater status display on touchscreen.</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed an issue where locking the NR base station on SIM2 would fail when two SIM cards from different carriers were inserted.</li>\n<li>Fixed an issue where unlocking would fail on eSIM after switching from SIM2 with a successful NR base station locking.</li>\n<li>Fixed an issue where some PD adapters could not charge.</li>\n<li>Fixed an issue where the top status bar on the touchscreen would not display properly after a failed online upgrade via the touchscreen.</li>\n<li>Fixed an issue where downstream devices of Mudi 7 failed to obtain an IP address when Mudi 7 was connecting to certain MTK chips Wi-Fi networks in Extender mode.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "e5800-4.8.2_release1-979-0327-1774617934.zip",
+          "url": "https://fw.gl-inet.com/firmware/e5800/release/e5800-4.8.2_release1-979-0327-1774617934.zip",
+          "sha256": "0196e88ff9024f5a0177a638a22917685055e0c70bdeb6368ee43a00b5f2c124",
+          "size": 349088793,
+          "compiled": "2026-03-27 21:25:34"
+        }
+      ]
+    },
+    {
+      "model": "e5800",
+      "type": "ROUTER",
+      "version": "4.8.1",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-03-16 11:00:44",
+      "notes_html": "<h1>V4.8.1</h1>\n<h2>Overview</h2>\n<p>This version introduces a new feature and fixes some issues to improve the user experience.</p>\n<h2>New Features</h2>\n<ul>\n<li>Added online update support for the touchscreen.</li>\n</ul>\n<h2>Optimization</h2>\n<ul>\n<li>Optimize battery level recognition and charging after hot-swapping the battery at low battery level.</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed an issue where verification was still required after successful portal authentication.</li>\n<li>Fixed an issue where OpenVPN failed to connect after a power cycle when connected in TAP‑S2S mode.</li>\n<li>Fixed an issue where SMS messages in Greek and Italian were displayed as garbled characters.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "e5800-4.8.1_release3-974-0310-1773127049.zip",
+          "url": "https://fw.gl-inet.com/firmware/e5800/release/e5800-4.8.1_release3-974-0310-1773127049.zip",
+          "sha256": "8e6e9d477333d95e9a631169cee875b33f81c4dca76904a84a6d16c53e5e50af",
+          "size": 349077144,
+          "compiled": "2026-03-10 15:17:29"
+        }
+      ]
+    }
+  ]
+}

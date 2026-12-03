@@ -1,0 +1,121 @@
+{
+  "code": "mt5000",
+  "name": "GL-MT5000 Brume 3",
+  "type": "ROUTER",
+  "versions": [
+    {
+      "model": "mt5000",
+      "type": "ROUTER",
+      "version": "4.9.2",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-11-25 01:14:53",
+      "notes_html": "<h1>V4.9.2</h1>\n<ul>\n<li>Fixed vulnerability VDB-submit-1113491 and enhanced the security protection of NAS identity authentication.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "mt5000-4.9.2_release1-1056-1124-1795502040.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt5000/release/mt5000-4.9.2_release1-1056-1124-1795502040.bin",
+          "sha256": "57804a8dd9bb81a9d0e302a4bf2abaf2501efb001fa071ef13af161c80b6a543",
+          "size": 71465795,
+          "compiled": "2026-11-24 14:34:00"
+        }
+      ]
+    },
+    {
+      "model": "mt5000",
+      "type": "ROUTER",
+      "version": "4.9.1",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-11-23 02:28:20",
+      "notes_html": "<h1>V4.9.1</h1>\n<h2>Overview</h2>\n<p><strong>To keep your device secure, we strongly recommend upgrading to the latest version immediately.</strong>\nThis release fixes a vulnerability in the cloud platform’s remote management that could lead to unauthorized access to affected devices and the installation of malware.</p>\n<h2>Improvements and Enhancements</h2>\n<ul>\n<li><strong>Security</strong>: Strengthened the security of the cloud-based remote management service.</li>\n<li><strong>Kernel</strong>: Incorporated the security patch for CVE-2026-98432 and CVE-2026-99288.</li>\n<li><strong>Tor</strong>: Updated to version 0.4.9.15.</li>\n<li><strong>CA certificates</strong>: Updated the CA certificate bundle to version 20260816 and added 'emSign ECC Root CA - G3' to the blocklist.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "mt5000-4.9.1_release1-1055-1122-1795362305.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt5000/release/mt5000-4.9.1_release1-1055-1122-1795362305.bin",
+          "sha256": "a4eb5d0ee92f3de3c45ee15d0c1cb640afb8062352170820bae0cb61fbd62208",
+          "size": 71466830,
+          "compiled": "2026-11-22 23:45:05"
+        }
+      ]
+    },
+    {
+      "model": "mt5000",
+      "type": "ROUTER",
+      "version": "4.9.0",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-07-23 09:36:52",
+      "notes_html": "<h1>V4.9.0</h1>\n<h2>Cautions</h2>\n<ul>\n<li>Due to a comprehensive redesign of the Parental Control feature in V4.9.0, existing configurations for this feature will not be preserved during the upgrade. You will need to reconfigure your settings after the update. Please back up your settings first.</li>\n<li>With the introduction of multi-select configuration and intra-tunnel failover for VPN tunnels in V4.9.0, the inter-tunnel failover feature has been removed. When upgrading with configuration retention, the Kill Switch will be enabled by default in all tunnels. Please back up your settings first.</li>\n</ul>\n<h2>Overview</h2>\n<p>This version introduces several new features and enhancements that improve the interface interaction for the overall user experience.</p>\n<h2>New Features</h2>\n<ul>\n<li>Added multi-node selection for VPN tunnels, with automatic failover in case of node failure.</li>\n<li>Added support for PureVPN and Windscribe services under the WireGuard protocol.</li>\n<li>Added an option to enable or disable specific profile configurations in WireGuard Server.</li>\n<li>Added Cellular Profile management and online APN database updates.</li>\n<li>Added ACL (Access Control List) functionality to control network traffic based on rules such as protocol, source IP address, destination IP address, and port number.</li>\n<li>Added support for running the router as a Tailscale exit node and an IP masquerade option.</li>\n<li>Added an option to disable automatic detection and cancel in-progress firmware download.</li>\n<li>Added an automatic cleanup function for offline clients on the Client page.</li>\n<li>Added support for the AmneziaWG 2.0 obfuscation protocol.</li>\n<li>Address Reservation now supports setting a custom Hostname.</li>\n</ul>\n<h2>Optimization</h2>\n<ul>\n<li>Redesigned the VPN functionality, optimizing core interaction flows and visual design for a more intuitive interface and smoother operation.</li>\n<li>Optimized the Cellular interface by integrating cellular features, improving the user experience.</li>\n<li>Optimized encrypted DNS functionality, supporting DoH, DoT, and DoQ encryption methods, along with more DNS provider options, and added the ability to manually configure encrypted DNS servers.</li>\n<li>Improved the Parental Control feature by streamlining the setup process, supporting basic device management, internet time control, and content filtering.</li>\n<li>Upgraded Tailscale to version 1.92.5.</li>\n<li>Upgraded AdGuard Home to version 0.107.73.</li>\n<li>VPN Client now supports batch selection and deletion of configurations.</li>\n<li>Improved the Port Forwarding feature to automatically perform one-to-one mapping for external and internal port ranges.</li>\n<li>When IPv6 is enabled, IPv6 connection status tracking in Multi-WAN is activated automatically.</li>\n<li>Update the dnsmasq component to version 2.92, incorporating upstream CVE fixes.</li>\n<li>Merge the AdGuardHome CVE-2026-47703 fix patch.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "mt5000-4.9.0_release1-1053-0708-1783477013.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt5000/release/mt5000-4.9.0_release1-1053-0708-1783477013.bin",
+          "sha256": "e69e440c2715122793e2a4229d1acab3fbcfd193532e9167cd2f4d57bfbfe2d9",
+          "size": 70579020,
+          "compiled": "2026-07-08 10:16:53"
+        }
+      ]
+    },
+    {
+      "model": "mt5000",
+      "type": "ROUTER",
+      "version": "4.8.6",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-04-24 17:38:45",
+      "notes_html": "<h1>V4.8.6</h1>\n<h2>Overview</h2>\n<ul>\n<li>This version mainly fixed some known bugs.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "mt5000-4.8.6_release2-883-0422-1776826783.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt5000/release/mt5000-4.8.6_release2-883-0422-1776826783.bin",
+          "sha256": "001503668d83a939627f6bd92614fff417251f9f517e011d14abe2fb0a307417",
+          "size": 64082622,
+          "compiled": "2026-04-22 10:59:43"
+        }
+      ]
+    },
+    {
+      "model": "mt5000",
+      "type": "ROUTER",
+      "version": "4.8.5",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-04-20 11:16:20",
+      "notes_html": "<h1>V4.8.5</h1>\n<h2>Overview</h2>\n<p>This version mainly fixed some bugs and optimizes the DPI function.</p>\n<h2>Optimization</h2>\n<ul>\n<li>Optimized the enabling logic of DPI function</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed an issue with SQM rate unit conversion.</li>\n<li>Fixed an issue where enabling DPI-related features could cause Tailscale's dnsmasq to malfunction.</li>\n<li>Fixed an issue where the IPV6_NAT network throughput may be abnormally when LAN1 was set to WAN mode.</li>\n<li>Fixed an issue where abnormal priority of iptables rules caused SYN-ACK packet loss when PPPoE protocol in WAN.</li>\n<li>Fixed an issue where DDNS failed to report the WAN IP.</li>\n<li>Fixed an issue where mark on the VPN server caused VPN clients to fail to connect.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "mt5000-4.8.5_release2-882-0409-1775709288.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt5000/release/mt5000-4.8.5_release2-882-0409-1775709288.bin",
+          "sha256": "646b3864c213caa1969ae9b5beaf86af3203ab0eda5a166ff3f71375ca86eb5e",
+          "size": 64083680,
+          "compiled": "2026-04-09 12:34:48"
+        }
+      ]
+    },
+    {
+      "model": "mt5000",
+      "type": "ROUTER",
+      "version": "4.8.4",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-01-13 17:37:15",
+      "notes_html": "<h1>V4.8.4</h1>\n<h2>Overview</h2>\n<p>This is the init firmware.</p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "mt5000-4.8.4_release1-870-0108-1767865645.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt5000/release/mt5000-4.8.4_release1-870-0108-1767865645.bin",
+          "sha256": "76dcac651bc8aa5db85905db620bb6360695ca7f79d3e0af47e1fbd23b851a3e",
+          "size": 61932181,
+          "compiled": "2026-01-08 17:47:25"
+        }
+      ]
+    }
+  ]
+}

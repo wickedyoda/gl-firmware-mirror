@@ -1,0 +1,121 @@
+{
+  "code": "mifi",
+  "name": "GL-MiFi",
+  "type": "ROUTER",
+  "versions": [
+    {
+      "model": "mifi",
+      "type": "ROUTER",
+      "version": "3.105",
+      "stage": "TOR",
+      "channel": "tor",
+      "released": "2025-07-02 14:12:39",
+      "notes_html": "<h2>Optimization</h2>\n<p>Optimized real-time traffic statistics and reduce CPU load<br>\nOptimized MQTT<br>\nOptimized 4G to WiFi speed (MIFI,X750,E750)<br>\nOptimized the number of X1200 5G client connections<br></p>\n<h2>Language</h2>\n<p>Supported Russian<br>\nFixed the problem of incomplete and inaccurate translation of some languages<br></p>\n<h2>UI</h2>\n<p>Added VPN status indicator icon to the navigation page<br>\nAdded quick navigation to Wireguard client commercial configuration<br>\nRemoved the import method with JSON format in Wireguard client<br></p>\n<h2>Important bug fix</h2>\n<p>Fixed the problem that AdGuardHome cannot be upgraded<br>\nFixed MV1000 memory leak problem<br>\nFixed tethering problem with iOS14 system<br>\nFixed the problem that port 53 is exposed to the WAN after opening Override DNS Settings for All Clients<br>\nFixed the problem that the client of the router cannot access the address of the Wireguard server when using Wireguard client<br>\nFixed the problem that the Wireguard client AllowedIPs parameter does not take effect<br>\nFixed the problem that Mullvad WireGuard needs to manually modify the MTU to 1380<br>\nFixed the X1200 dual-module IP exchange problem<br>\nFixed the problem that some websites cannot be opened after using VPN policy (AR750S, X1200)<br>\nFixed other known issues<br></p>\n<h2>New features</h2>\n<p>Supported traffic statistics in bridge mode<br>\nSupported OpenVPN bridge<br>\nSupported NextDNS personal ID<br>\nFile sharing supported closing LAN sharing and supports shared folder selection<br>\nOpenVPN server supported CHACHA20-POLY1305 encryption<br>\nOpenVPN server supported Authentication option setting<br>\nWireguard server supported local network access switch<br>\nThe modem supported QCM protocol, SMS forwarding, adding Auth, Proto, TTL, and other configuration options (MIFI, X750, E750, X1200)<br>\nSupported MCU setting (E750)<br>\nSupported AdGuardHome (S1300)<br></p>\n<h2>Software upgrade</h2>\n<p>Openssl upgraded to 1.1.1d<br>\nOpenvpn upgraded to 2.5.0<br></p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-mifi-tor-3.105.bin",
+          "url": "https://fw.gl-inet.com/firmware/mifi/tor/openwrt-mifi-tor-3.105.bin",
+          "sha256": "91f79463e87bb121976d1ea91185e424bfa23c66be100899dfa9d5796b470740",
+          "size": 14483460,
+          "compiled": "2025-07-02 14:12:39"
+        }
+      ]
+    },
+    {
+      "model": "mifi",
+      "type": "ROUTER",
+      "version": "3.0",
+      "stage": "CLEAN",
+      "channel": "clean",
+      "released": "2025-07-02 14:12:38",
+      "notes_html": "",
+      "partner": null,
+      "files": [
+        {
+          "name": "gl-mifi-3.0-1011_clean.bin",
+          "url": "https://fw.gl-inet.com/firmware/mifi/clean/gl-mifi-3.0-1011_clean.bin",
+          "sha256": "431b2e24f01fa1de9472770257ea0cf4f3c73d4b440308345e35f18c0ab97fff",
+          "size": 3932164,
+          "compiled": "2025-07-02 14:12:38"
+        }
+      ]
+    },
+    {
+      "model": "mifi",
+      "type": "ROUTER",
+      "version": "3.217",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2023-05-08 10:48:30",
+      "notes_html": "<h2>System</h2>\n<ol>\n<li>Based on openwrt 19.07.8  (MIFI,X750,E750,XE300,XE300)<br></li>\n<li>Based on QSDK11 (AP1300)<br></li>\n</ol>\n<h2>Important bugfix</h2>\n<ol>\n<li>Fix account error for SMTP settings.<br></li>\n</ol>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-mifi-3.217-0508-1683514110.bin",
+          "url": "https://fw.gl-inet.com/firmware/mifi/v1/openwrt-mifi-3.217-0508-1683514110.bin",
+          "sha256": "d51a72d2263189e3d088e0f322e37d0bd256b8de8163a606a8fbf1d6ff4f94cb",
+          "size": 12714296,
+          "compiled": "2023-05-08 10:48:30"
+        }
+      ]
+    },
+    {
+      "model": "mifi",
+      "type": "ROUTER",
+      "version": "3.216",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2023-03-21 17:41:56",
+      "notes_html": "<h2>Security</h2>\n<ol>\n<li>Fixed shell injection vulnerabilities.<br></li>\n</ol>\n<h2>New features</h2>\n<ol>\n<li>Support upgrade to sdk4.x.<br></li>\n</ol>\n<h2>Important bugfix</h2>\n<ol>\n<li>Fixed SF1200/SFT1200 VPN data leaks.<br></li>\n<li>Fixed MT300N-V2 switch does not reset after the network is restarted.<br></li>\n<li>Fixed X750 wireless initialization exception.<br></li>\n<li>Fixed B2200 WiFi mac error.<br></li>\n<li>Fixed B2200 MESH clients display error.<br></li>\n<li>Fixed B2200 MESH link instability.<br></li>\n<li>Fixed B2200 MESH status LED display error.<br></li>\n<li>Fixed B2200 MESH network failure after the upgrade.<br></li>\n<li>Fixed B2200 MESH sub-router web error message.<br></li>\n<li>Fixed AX1800 USB output is powered off because the manual modem reset.<br></li>\n<li>Fixed Wireguard client reconnect failure in some scenarios.<br></li>\n<li>Fixed Error occurs when the wireguare client name contains spaces.<br></li>\n</ol>\n<h2>System</h2>\n<ol>\n<li>Based on openwrt 19.07.8  (AR150,MIFI,AR300M,USB150,N300,AR750,AR750S,X750,E750,XE300,MT1300,MT300N-V2,MV1000)<br></li>\n<li>Based on QSDK11 (B1300,S1300,AP1300,B2200,AX1800)<br></li>\n<li>Based on Siflower SDK (SF1200,SFT1200)<br></li>\n</ol>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-mifi-3.216-0321-1679391716.bin",
+          "url": "https://fw.gl-inet.com/firmware/mifi/v1/openwrt-mifi-3.216-0321-1679391716.bin",
+          "sha256": "7e203fd78071b428b88744be0adda371afd9d862dae7882606b5ee3c0fdfa9bc",
+          "size": 12714296,
+          "compiled": "2023-03-21 17:41:56"
+        }
+      ]
+    },
+    {
+      "model": "mifi",
+      "type": "ROUTER",
+      "version": "3.215",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2022-09-21 11:56:52",
+      "notes_html": "<h2>New feature</h2>\n<ol>\n<li>SF1200/SFT1200 WIFI supports WPA3 Personal Security.<br></li>\n<li>Modem add Verizon,Visible support.<br></li>\n<li>Modem add QFirehose tools.<br></li>\n<li>Modem add SIM puk detection.<br></li>\n<li>Guest wifi supports IPv6.<br></li>\n</ol>\n<h2>Optimize</h2>\n<ol>\n<li>Optimized the handling mode of Modem Reset.<br></li>\n<li>Optimize AT instructions:AT+COPS=?.<br></li>\n</ol>\n<h2>Important bugfix</h2>\n<ol>\n<li>Fixed MT1300 using MAC Clone causing wifi to not work properly.<br></li>\n<li>Fixed MT1300 cannot relay Fritzbox's wifi.<br></li>\n<li>Fixed MT1300 HNAT causes VPN data leakage.<br></li>\n<li>Fixed MT300N-V2 unable to change wifi password when using MAC Clone.<br></li>\n<li>Fixed MT300N-V2 cannot relay special characters SSID.<br></li>\n<li>Fixed MT300N-V2 data leak caused by switch bridge during startup.<br></li>\n<li>Fixed MT300N-V2 removes WPA3 because it is not yet supported.<br></li>\n<li>Fixed TxPower batch modification in GoodCloud not working.<br></li>\n<li>Fixed the control logic conflict of traffic statistics switch between router and Goodcloud. <br></li>\n<li>Fixed WireGuard manual edit allowedip parsing error.<br></li>\n<li>Fixed the WireGuard server whose IP address is DDNS cannot be automatically reconnected after the IP address changes.<br></li>\n<li>Fixed override DNS causes internet access failure in extender mode.<br></li>\n</ol>\n<h2>System</h2>\n<ol>\n<li>Based on openwrt 19.07.8  (AR150,MIFI,AR300M,USB150,N300,AR750,AR750S,X750,E750,XE300,MT1300,MT300N-V2,MV1000)<br></li>\n<li>Based on QSDK11 (B1300,S1300,AP1300,B2200)<br></li>\n<li>Based on Siflower SDK (SF1200,SFT1200)<br></li>\n</ol>\n<h2>Security</h2>\n<ol>\n<li>Synchronously repair OpenWrt 19.07.10 CVE.(AR150,MIFI,AR300M,USB150,N300,AR750,AR750S,X750,E750,XE300,MT1300,MT300N-V2,MV1000).<br></li>\n</ol>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-mifi-3.215-0921-1663732612.bin",
+          "url": "https://fw.gl-inet.com/firmware/mifi/v1/openwrt-mifi-3.215-0921-1663732612.bin",
+          "sha256": "3e6fe49ca485d7ec7f1f9a00d11c9ba90a6efcdc0ee596b7aecb759d88f2d906",
+          "size": 12714296,
+          "compiled": "2022-09-21 11:56:52"
+        }
+      ]
+    },
+    {
+      "model": "mifi",
+      "type": "ROUTER",
+      "version": "3.105",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2020-12-07 15:37:52",
+      "notes_html": "<h2>Optimization</h2>\n<p>Optimized real-time traffic statistics and reduce CPU load<br>\nOptimized MQTT<br>\nOptimized 4G to WiFi speed (MIFI,X750,E750)<br>\nOptimized the number of X1200 5G client connections<br></p>\n<h2>Language</h2>\n<p>Supported Russian<br>\nFixed the problem of incomplete and inaccurate translation of some languages<br></p>\n<h2>UI</h2>\n<p>Added VPN status indicator icon to the navigation page<br>\nAdded quick navigation to Wireguard client commercial configuration<br>\nRemoved the import method with JSON format in Wireguard client<br></p>\n<h2>Important bug fix</h2>\n<p>Fixed the problem that AdGuardHome cannot be upgraded<br>\nFixed MV1000 memory leak problem<br>\nFixed tethering problem with iOS14 system<br>\nFixed the problem that port 53 is exposed to the WAN after opening Override DNS Settings for All Clients<br>\nFixed the problem that the client of the router cannot access the address of the Wireguard server when using Wireguard client<br>\nFixed the problem that the Wireguard client AllowedIPs parameter does not take effect<br>\nFixed the problem that Mullvad WireGuard needs to manually modify the MTU to 1380<br>\nFixed the X1200 dual-module IP exchange problem<br>\nFixed the problem that some websites cannot be opened after using VPN policy (AR750S, X1200)<br>\nFixed other known issues<br></p>\n<h2>New features</h2>\n<p>Supported traffic statistics in bridge mode<br>\nSupported OpenVPN bridge<br>\nSupported NextDNS personal ID<br>\nFile sharing supported closing LAN sharing and supports shared folder selection<br>\nOpenVPN server supported CHACHA20-POLY1305 encryption<br>\nOpenVPN server supported Authentication option setting<br>\nWireguard server supported local network access switch<br>\nThe modem supported QCM protocol, SMS forwarding, adding Auth, Proto, TTL, and other configuration options (MIFI, X750, E750, X1200)<br>\nSupported MCU setting (E750)<br>\nSupported AdGuardHome (S1300)<br></p>\n<h2>Software upgrade</h2>\n<p>Openssl upgraded to 1.1.1d<br>\nOpenvpn upgraded to 2.5.0<br></p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-mifi-3.105-1207-1607326672.bin",
+          "url": "https://fw.gl-inet.com/firmware/mifi/v1/openwrt-mifi-3.105-1207-1607326672.bin",
+          "sha256": "b9b8ee8c16834a30159271e60663037baefbb7f9860f8c55bc6a6018bf3d6e96",
+          "size": 13238276,
+          "compiled": "2020-12-07 15:37:52"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "code": "xe300",
+  "name": "GL-XE300 Puli",
+  "type": "ROUTER",
+  "versions": [
+    {
+      "model": "xe300",
+      "type": "ROUTER",
+      "version": "4.3.31",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-11-24 05:11:14",
+      "notes_html": "<h1>V4.3.31</h1>\n<ul>\n<li>Fixed vulnerability vdb-submit-1112986 and hardened rtty security.</li>\n<li>Fixed vulnerability vdb-submit-1112997 by adding configuration and parameter validation to prevent shell injection attacks.</li>\n<li>Applied Linux kernel security patches for CVE-2026-98432 and CVE-2026-99288.</li>\n<li>Updated the CA certificate bundle to version 20260816 and removed trust for the emSign ECC Root CA - G3 root certificate.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "xe300-4.3.31_release1-438-1124-1795454690.img",
+          "url": "https://fw.gl-inet.com/firmware/xe300/release4/xe300-4.3.31_release1-438-1124-1795454690.img",
+          "sha256": "7174f9069c63eb8c326a5799f00f7215361ef5474a521354e47f53eb74cba840",
+          "size": 20316160,
+          "compiled": "2026-11-24 01:24:50"
+        },
+        {
+          "name": "xe300-4.3.31_release1-438-1124-1795454690.tar",
+          "url": "https://fw.gl-inet.com/firmware/xe300/release4/xe300-4.3.31_release1-438-1124-1795454690.tar",
+          "sha256": "e08bef78992b0f5ec0b508406e220293739ae8e3a95d5fe166b6cddad08bf2c9",
+          "size": 17890281,
+          "compiled": "2026-11-24 01:24:50"
+        }
+      ]
+    },
+    {
+      "model": "xe300",
+      "type": "ROUTER",
+      "version": "4.3.30",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-10-28 15:32:22",
+      "notes_html": "<h1>V4.3.30</h1>\n<h2>Version Overview</h2>\n<p>This release improves the router's first-time startup process, and fixes some security vulnerabilities.</p>\n<h2>Optimizations &amp; Enhancements</h2>\n<p>Initialization Flow: Updated the first-time configuration interface by adding Wi-Fi settings alongside the existing admin password setup.</p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "xe300-4.3.30_release2-1-1026-1792999676.img",
+          "url": "https://fw.gl-inet.com/firmware/xe300/release4/xe300-4.3.30_release2-1-1026-1792999676.img",
+          "sha256": "4e20bf1125a95f6c3314b98927b7ef6cdb83025b790e9db6f4006c5901a9c0dc",
+          "size": 20316160,
+          "compiled": "2026-10-26 15:27:56"
+        },
+        {
+          "name": "xe300-4.3.30_release2-1-1026-1792999676.tar",
+          "url": "https://fw.gl-inet.com/firmware/xe300/release4/xe300-4.3.30_release2-1-1026-1792999676.tar",
+          "sha256": "cfa10bf328fb7c016060ad290295bd2105c1d50cfce3e03a659a876605f3e13a",
+          "size": 17910661,
+          "compiled": "2026-10-26 15:27:56"
+        }
+      ]
+    },
+    {
+      "model": "xe300",
+      "type": "ROUTER",
+      "version": "4.8.4",
+      "stage": "TESTING",
+      "channel": "testing",
+      "released": "2026-06-03 09:56:23",
+      "notes_html": "<h1>V4.8.4</h1>\n<h2>Overview</h2>\n<p>This version introduces several new features and enhancements that improve the interface interaction for the overall user experience.\nThis is a beta firmware, which has only undergone basic testing. Please use with caution and contact support@gl-inet.com if you encounter any problems.</p>\n<h2>New Features</h2>\n<ul>\n<li>Added VPN multi-instance to support enabling multiple VPN clients simultaneously.</li>\n<li>Added VPN composite policy for traffic diversion based on multiple criteria, including source interface, source MAC address, and destination domain/IP.</li>\n<li>Added an option to enable or disable VPN internet access on the Clients page, which is effective only for MAC-based VPN policies.</li>\n<li>Added the isolation feature between the Guest Network and the Upstream network.</li>\n<li>Added HTTPS support for RTTY.</li>\n<li>Added a one-click option to send logs to technical support.</li>\n<li>Added IPv6 support for VPN.</li>\n</ul>\n<h2>Optimization</h2>\n<ul>\n<li>Refactored the Cellular function for improved performance and user interface, supporting more parameter configurations and status displays.</li>\n<li>Redesigned the UI style, improved the Web Admin Panel topology, and introduced new controls to support the presentation of complex services.</li>\n<li>Optimized the guidance of VPN functionality to simplify usage.</li>\n<li>Optimized VPN configuration to support IPv6.</li>\n<li>Optimized the export of client configuration files for the VPN Server, allowing users to manually enter the server address in the configuration file.</li>\n<li>Optimized the Clients page, supporting quick setting of reserved IP addresses.</li>\n<li>Optimized the Log display to support filtering by Log level, module, and keywords, as well as exporting more debugging information.</li>\n<li>Optimized the GoodCloud platform's device binding functionality.</li>\n<li>Optimized the display of VPN Server page status information.</li>\n<li>Optimized the Repeater auto-switching logic.</li>\n<li>Improved the ease of use of the AstroWarp functionality.</li>\n<li>Upgraded OpenVPN to version 2.6.12.</li>\n<li>Upgraded Dnscrypt-proxy to version 2.1.5.</li>\n<li>Upgraded Stubby to version 0.4.3.</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed security vulnerability CVE-2025-44018</li>\n<li>Fixed the SIM card data usage statistics issue</li>\n<li>2026-06-02: Update the dnsmasq component to version 2.92, incorporating upstream CVE fixes.</li>\n<li>2026-06-02: Fixed the time zone synchronization issue and the default SSID error issue.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "xe300-4.8.4_beta1-1006-0602-1780375747.img",
+          "url": "https://fw.gl-inet.com/firmware/xe300/testing/xe300-4.8.4_beta1-1006-0602-1780375747.img",
+          "sha256": "bf28937d253a26e52bbbb2d5119e12493b4a737704e7158778801cbb01dc5ed0",
+          "size": 24776933,
+          "compiled": "2026-06-02 12:49:07"
+        },
+        {
+          "name": "xe300-4.8.4_beta1-1006-0602-1780375747.tar",
+          "url": "https://fw.gl-inet.com/firmware/xe300/testing/xe300-4.8.4_beta1-1006-0602-1780375747.tar",
+          "sha256": "a5836eef3e343ec1cd0ff342abf6d8f26729d3eddae100ec0f371218bc51946c",
+          "size": 22266085,
+          "compiled": "2026-06-02 12:49:07"
+        }
+      ]
+    },
+    {
+      "model": "xe300",
+      "type": "ROUTER",
+      "version": "4.8.3",
+      "stage": "TESTING",
+      "channel": "testing",
+      "released": "2026-03-26 09:50:36",
+      "notes_html": "<h1>V4.8.3</h1>\n<h2>Overview</h2>\n<p>This version introduces several new features and enhancements that improve the interface interaction for the overall user experience.</p>\n<h2>New Features</h2>\n<ul>\n<li>Added VPN multi-instance to support enabling multiple VPN clients simultaneously.</li>\n<li>Added VPN composite policy for traffic diversion based on multiple criteria, including source interface, source MAC address, and destination domain/IP.</li>\n<li>Added an option to enable or disable VPN internet access on the Clients page, which is effective only for MAC-based VPN policies.</li>\n<li>Added the isolation feature between the Guest Network and the Upstream network.</li>\n<li>Added HTTPS support for RTTY.</li>\n<li>Added a one-click option to send logs to technical support.</li>\n<li>Added IPv6 support for VPN.</li>\n</ul>\n<h2>Optimization</h2>\n<ul>\n<li>Refactored the Cellular function for improved performance and user interface, supporting more parameter configurations and status displays.</li>\n<li>Redesigned the UI style, improved the Web Admin Panel topology, and introduced new controls to support the presentation of complex services.</li>\n<li>Optimized the guidance of VPN functionality to simplify usage.</li>\n<li>Optimized VPN configuration to support IPv6.</li>\n<li>Optimized the export of client configuration files for the VPN Server, allowing users to manually enter the server address in the configuration file.</li>\n<li>Optimized the Clients page, supporting quick setting of reserved IP addresses.</li>\n<li>Optimized the Log display to support filtering by Log level, module, and keywords, as well as exporting more debugging information.</li>\n<li>Optimized the GoodCloud platform's device binding functionality.</li>\n<li>Optimized the display of VPN Server page status information.</li>\n<li>Optimized the Repeater auto-switching logic.</li>\n<li>Improved the ease of use of the AstroWarp functionality.</li>\n<li>Upgraded OpenVPN to version 2.6.12.</li>\n<li>Upgraded Dnscrypt-proxy to version 2.1.5.</li>\n<li>Upgraded Stubby to version 0.4.3.</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed security vulnerability CVE-2025-44018</li>\n<li>Fixed the SIM card data usage statistics issue</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "xe300-4.8.3_beta1-984-0324-1774336760.img",
+          "url": "https://fw.gl-inet.com/firmware/xe300/testing/xe300-4.8.3_beta1-984-0324-1774336760.img",
+          "sha256": "1ece8446e491e810e52b455cf70172c7840a40ff9461f9ed3eb4961d04d59441",
+          "size": 21106253,
+          "compiled": "2026-03-24 15:19:20"
+        },
+        {
+          "name": "xe300-4.8.3_beta1-984-0324-1774336760.tar",
+          "url": "https://fw.gl-inet.com/firmware/xe300/testing/xe300-4.8.3_beta1-984-0324-1774336760.tar",
+          "sha256": "648aa6e690049e26e77cc5b809ae96dc3e832b665badc885b4d2b3ab27b64ecf",
+          "size": 18650701,
+          "compiled": "2026-03-24 15:19:20"
+        }
+      ]
+    },
+    {
+      "model": "xe300",
+      "type": "ROUTER",
+      "version": "4.7.15",
+      "stage": "TESTING",
+      "channel": "testing",
+      "released": "2025-07-28 09:54:31",
+      "notes_html": "<h1>V4.7.15</h1>\n<h2>Overview</h2>\n<p>This version includes adjustments to enhance device security.</p>\n<h2>New Features</h2>\n<ul>\n<li>Added a global SSH toggle.</li>\n</ul>\n<h2>Optimization</h2>\n<ul>\n<li>Added a user privacy policy statement to the initialization wizard page.</li>\n<li>Added a security warning when WiFi security is set to OPEN.</li>\n<li>Optimized the network abnormal traffic protection mechanism, adding flood protection for ICMP and other protocols.</li>\n<li>LuCI functionality is no longer pre-installed; users can install LuCI with one click on the advanced settings page.</li>\n<li>Optimized Nginx log management, adding login and configuration change logs. Logs are automatically synchronized to Flash upon reboot.</li>\n<li>Repairing cellular traffic statistics is ineffective</li>\n<li>Fix that the modem cannot register for 4G network connection</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-xe300-4.7.15-0728-1753668779.img",
+          "url": "https://fw.gl-inet.com/firmware/xe300/testing/openwrt-xe300-4.7.15-0728-1753668779.img",
+          "sha256": "f46f1fe0a1a6f1e00d1a42db58d5bf7ec0850865109c68dbf376f5376940ca1e",
+          "size": 22021512,
+          "compiled": "2025-07-28 09:54:31"
+        },
+        {
+          "name": "openwrt-xe300-4.7.15-0728-1753668779.tar",
+          "url": "https://fw.gl-inet.com/firmware/xe300/testing/openwrt-xe300-4.7.15-0728-1753668779.tar",
+          "sha256": "5aea051625b9ddef6c2c1c7abc634154df108a6587cf109b7d3091bee39690b5",
+          "size": 19600776,
+          "compiled": "2025-07-28 09:54:31"
+        }
+      ]
+    },
+    {
+      "model": "xe300",
+      "type": "ROUTER",
+      "version": "4.3.27",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2025-05-14 20:17:56",
+      "notes_html": "<h1>V4.3.27</h1>\n<h2>Overview</h2>\n<p>This version mainly fixed some known bugs.</p>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed the issue where the transmit power was abnormal in certain situations.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-xe300-4.3.27-0514-1747225111.img",
+          "url": "https://fw.gl-inet.com/firmware/xe300/release4/openwrt-xe300-4.3.27-0514-1747225111.img",
+          "sha256": "9671b723708e5dc0331612082dc8d5471b863b9e3b7bb882f6c8206b5dc88b10",
+          "size": 18219008,
+          "compiled": "2025-05-14 20:17:56"
+        },
+        {
+          "name": "openwrt-xe300-4.3.27-0514-1747225111.tar",
+          "url": "https://fw.gl-inet.com/firmware/xe300/release4/openwrt-xe300-4.3.27-0514-1747225111.tar",
+          "sha256": "54062a62138d13a977fc2aaa8c694b655da5193e4dfaeeb6ceb953f4e30ae4ad",
+          "size": 15893251,
+          "compiled": "2025-05-14 20:17:56"
+        }
+      ]
+    },
+    {
+      "model": "xe300",
+      "type": "ROUTER",
+      "version": "4.3.25",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2025-03-31 21:01:36",
+      "notes_html": "<h1>V4.3.25</h1>\n<h2>Overview</h2>\n<p>This version fixes some security vulnerabilities.</p>\n<h2>Synchronize Updated Models</h2>\n<p>Opal (GL-SFT1200), Beryl (GL-MT1300), Slate (GL-AR750S), Creta (GL-AR750), Shadow (GL-AR300M), Shadow (GL-AR300M16), Mango (GL-MT300N-V2), Mudi (GL-E750), Spitz (GL-X750), Puli (GL-XE300), Convexa-B (GL-B1300).</p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-xe300-4.0-release10325-0331-1743426136.img",
+          "url": "https://fw.gl-inet.com/firmware/xe300/release4/openwrt-xe300-4.0-release10325-0331-1743426136.img",
+          "sha256": "4b9ec5d347a3e455ff99e93905d361af4f6fd653379eaf167ddeb6faee24d586",
+          "size": 18219008,
+          "compiled": "2025-03-31 21:01:36"
+        },
+        {
+          "name": "openwrt-xe300-4.0-release10325-0331-1743426136.tar",
+          "url": "https://fw.gl-inet.com/firmware/xe300/release4/openwrt-xe300-4.0-release10325-0331-1743426136.tar",
+          "sha256": "2ac15c37238ec68c7bfadc65a4cd63ad019a03378911a644135c32beec37c436",
+          "size": 15883167,
+          "compiled": "2025-03-31 21:01:36"
+        }
+      ]
+    },
+    {
+      "model": "xe300",
+      "type": "ROUTER",
+      "version": "4.3.18",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-08-23 12:53:54",
+      "notes_html": "<h1>V4.3.18</h1>\n<h2>Overview</h2>\n<p>This version fixes some security vulnerabilities.</p>\n<h2>Supported models</h2>\n<p>Slate (GL-AR750S), Creta (GL-AR750), Mudi (GL-E750), Shadow (GL-AR300M), Shadow (GL-AR300M16), Mango (GL-MT300N-V2), Puli (GL-XE300), Convexa-B (GL-B1300), Cirrus (GL-AP1300).</p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-xe300-4.0-release10318-0823-1724388935.img",
+          "url": "https://fw.gl-inet.com/firmware/xe300/release4/openwrt-xe300-4.0-release10318-0823-1724388935.img",
+          "sha256": "49383b1937229c4f35b1c5e7048cc50851b6163ff14118f54c7285225d20e045",
+          "size": 18219008,
+          "compiled": "2024-08-23 12:53:54"
+        },
+        {
+          "name": "openwrt-xe300-4.0-release10318-0823-1724388935.tar",
+          "url": "https://fw.gl-inet.com/firmware/xe300/release4/openwrt-xe300-4.0-release10318-0823-1724388935.tar",
+          "sha256": "007f1c1fc6e44484814f64346515b104876768c4d64a3920b66aea1c9068f854",
+          "size": 15883110,
+          "compiled": "2024-08-23 12:53:54"
+        }
+      ]
+    },
+    {
+      "model": "xe300",
+      "type": "ROUTER",
+      "version": "4.3.17",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-06-20 10:42:00",
+      "notes_html": "<h1>V4.3.17</h1>\n<h2>Overview</h2>\n<p>This version fixes some security vulnerabilities and other bugs.</p>\n<h2>Supported models</h2>\n<p>Opal (GL-SFT1200), Beryl (GL-MT1300), Slate (GL-AR750S), Creta (GL-AR750), Shadow (GL-AR300M), Shadow (GL-AR300M16), Mango (GL-MT300N-V2), Mudi (GL-E750), Spitz (GL-X750), Puli (GL-XE300), Convexa-B (GL-B1300), Cirrus (GL-AP1300), Convexa-S (GL-S1300).</p>\n<h2>Bug fixes</h2>\n<ul>\n<li>Fixed the issue that the Web may show an error message when modifying the Maximum Number of Users or DHCP Gateway in the LAN page.</li>\n<li>Fixed the issue that some disconnected Wi-Fi clients still show online in the client list.</li>\n<li>Fixed the issue that the color of the online upgrade dialog is abnormal under the dark theme.</li>\n<li>Fixed the issue that GL-SFT1200 can not be upgraded online.</li>\n<li>Fixed the issue that the client device cannot access the Internet IPv6 address in Static IPv6 mode of GL-SFT1200.</li>\n<li>Fixed some interface text errors.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-xe300-4.0-release30317-0620-1718851419.img",
+          "url": "https://fw.gl-inet.com/firmware/xe300/release4/openwrt-xe300-4.0-release30317-0620-1718851419.img",
+          "sha256": "5ceaeed9d8e0f6820423f90144879ef630bf37159b2b21f52e859ea17536248e",
+          "size": 18219008,
+          "compiled": "2024-06-20 10:42:00"
+        },
+        {
+          "name": "openwrt-xe300-4.0-release30317-0620-1718851419.tar",
+          "url": "https://fw.gl-inet.com/firmware/xe300/release4/openwrt-xe300-4.0-release30317-0620-1718851419.tar",
+          "sha256": "f8e1bab04119679a13bb2bbd21020937a9a93cfc722758d049cf9e34c7ae4b9b",
+          "size": 15883760,
+          "compiled": "2024-06-20 10:42:00"
+        }
+      ]
+    },
+    {
+      "model": "xe300",
+      "type": "ROUTER",
+      "version": "4.3.16",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-02-27 18:53:43",
+      "notes_html": "<h1>V4.3.16</h1>\n<h2>Overview</h2>\n<p>Available for Puli (GL-XE300), this release version added support for SIM card APN, fixed bugs and vulnerabilities, and provided optimizations.</p>\n<h2>New features</h2>\n<ul>\n<li>Added a list of supported SIM card APNs (American, bics, bicsapnn).</li>\n</ul>\n<h2>Bug fixes</h2>\n<ul>\n<li>Fixed an issue where a network error would appear and firmware verification would continue to run after an incorrect .img firmware file was uploaded during local upgrade.</li>\n<li>Fixed an issue where LAN-side PCs and wireless terminals were assigned the prefix ddxx instead of fdxx when using IPv6 NAT6 mode.</li>\n<li>Fixed an issue where clearing the traffic statistics would reset the speed to zero in Clients.</li>\n<li>Fixed an issue where Chinese and special characters were not supported in the Description field on the IP MAC binding page.</li>\n<li>Fixed an issue in the Log page of the admin panel where the Cloud Log was empty but the exported log file had content.</li>\n<li>Fixed an issue where the connection must be disconnected first when a different mobile OS (Android or Apple) was used for the USB tethering feature to function properly.</li>\n<li>Fixed an issue where the PAP/CHAP authentication failed when the modem was dialed using the QMI protocol.</li>\n<li>Fixed an issue where the SMS sending and forwarding function did not work.</li>\n<li>Fixed an issue where an error message saying Response timed out. Please check the network environment or restart the device. would display when switching to the new IP address on the admin panel after changing the LAN IP address.</li>\n<li>Fixed an issue where the hard restart button in the modem management of the admin panel was displayed abnormally.</li>\n<li>Fixed an issue where the modem status was not correct after opening or refreshing the admin panel.</li>\n<li>Fixed an issue where the admin panel would display an error saying Response timed out. Please check the network environment or restart the device. when opening or refreshing the admin panel.</li>\n<li>Fixed an issue where the probability of ethernet on the admin panel was not displayed properly and showed garbled characters when switching ethernet to DHCP or static.</li>\n</ul>\n<h2>Vulnerability fixes</h2>\n<ul>\n<li>Fixed an issue where the user didn't need to sign in to the admin panel before downloading the generated log file.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-xe300-4.0-release30316-0227-1709031323.img",
+          "url": "https://fw.gl-inet.com/firmware/xe300/release4/openwrt-xe300-4.0-release30316-0227-1709031323.img",
+          "sha256": "b14d3e15309bc81496847dadaa591684f7aeb2635160569781680589f2e2160f",
+          "size": 18612224,
+          "compiled": "2024-02-27 18:53:43"
+        },
+        {
+          "name": "openwrt-xe300-4.0-release30316-0227-1709031323.tar",
+          "url": "https://fw.gl-inet.com/firmware/xe300/release4/openwrt-xe300-4.0-release30316-0227-1709031323.tar",
+          "sha256": "3af11d52ba7e972546b5551c942116d4f262bdc65f7e23c012314013b17621be",
+          "size": 16297467,
+          "compiled": "2024-02-27 18:53:43"
+        }
+      ]
+    },
+    {
+      "model": "xe300",
+      "type": "ROUTER",
+      "version": "4.3.7",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2023-12-22 16:28:41",
+      "notes_html": "<h1>V4.3.7</h1>\n<h2>Cautions</h2>\n<ul>\n<li>Your settings can <strong>NOT</strong> be kept when upgrading to this version from 3.x. Please backup your settings first.</li>\n<li>This version of firmware does <strong>NOT</strong> include the following features:\n<ul>\n<li>File Sharing</li>\n<li>Captive Portal</li>\n<li>Automatic Upgrade</li>\n<li>RS485</li>\n<li>GPS</li>\n<li>Mesh</li>\n</ul>\n</li>\n<li>This admin panel does <strong>NOT</strong> include the following languages:\n<ul>\n<li>French</li>\n<li>Korean</li>\n<li>Russian</li>\n</ul>\n</li>\n<li>Limited by CPU performance and storage space, this version of firmware also does <strong>NOT</strong> include Network Storage fature. (Allow users to install via plug-in after exroot)</li>\n</ul>\n<h2>OpenWrt Upgrade</h2>\n<ul>\n<li>Built based on OpenWrt 22.03.4 (AR300,AR750,AR750S,X300B,X750,XE300,MT300N-V2,MT1300,E750,MV1000).</li>\n<li>Built based on OpenWrt 21.02.2 (B1300).</li>\n<li>Built based on OpenWrt 18.06 (SFT1200).</li>\n</ul>\n<h2>New Features</h2>\n<ul>\n<li>Added Scheduled Tasks feature.</li>\n<li>Added Overview page to display system loading and set LED.</li>\n<li>Added Multi-WAN feature, allowing users to switch between failover and load balancing modes.</li>\n<li>Added Drop-in Gateway feature.</li>\n</ul>\n<h2>Optimization</h2>\n<ul>\n<li>Refactored and optimized System Architecture.</li>\n<li>Redesigned interface UI.</li>\n<li>Optimized sidebar structure.</li>\n<li>Refactored and optimized repeater feature.</li>\n<li>Refactored and optimized VPN features.</li>\n<li>Refactored and optimized clients feature.</li>\n<li>Optimized Cellular Settings feature.</li>\n<li>Optimized DNS feature.</li>\n<li>Optimized MAC Clone feature, which has been renamed to MAC address.</li>\n<li>Optimized IPv6 feature with the addition of Native mode.</li>\n<li>Optimized Guest Wi-Fi with the addition of SSID Visibility option.</li>\n<li>Optimized DDNS Test.</li>\n<li>Optimized connections with GoodCloud.</li>\n<li>Optimized VPN configuration file generation and parsing speed.</li>\n</ul>\n<h2>Bug fix</h2>\n<ul>\n<li>Fixed the TTL settings not taking effect when fw4 is used.</li>\n<li>Fixed VPN DNS leak.</li>\n</ul>\n<h2>Vulnerability fix</h2>\n<ul>\n<li>Fixed a vulnerability that allowed arbitrary files to be created or modified through the API. (CVE-2023-47464)</li>\n<li>Fixed an unauthorized remote code inclusion vulnerability in the webDAV file server. (CVE-2023-47463)</li>\n<li>Fixed a bypassing vulnerability where Nginx authentication could be bypassed through a Lua string pattern matching vulnerability. (CVE-2023-50919)</li>\n<li>Fixed an issue where users could bypass authentication or access control measures by assigning the same session ID each time they restarted. (CVE-2023-50920)</li>\n<li>Fixed an issue where accessing the add_user interface in the system module could allow root access. (CVE-2023-50921)</li>\n<li>Fixed a vulnerability that allowed arbitrary shell commands to be executed through carefully crafted package names. (CVE-2023-46454)</li>\n<li>Fixed a path traversal vulnerability in the OpenVPN client file upload, which could lead to arbitrary file writes. (CVE-2023-46455, CVE-2023-46456)</li>\n<li>Fixed a vulnerability that allowed an attacker who stole the AdminToken cookie to upload a crontab-formatted file to a specific directory and wait for it to execute, executing arbitrary code in the process. (CVE-2023-50922)</li>\n<li>Fixed an injection vulnerability in the gl_system_log and gl_crash_log interfaces of the logread module, which could allow arbitrary shell commands to be executed via JSON parameters, posing a significant security threat. (CVE-2023-50445)</li>\n<li>Fixed an injection vulnerability in the upgrade_online interface of the upgrade module, which could allow arbitrary shell commands to be executed through JSON parameters, representing a significant security risk. (CVE-2023-50445)</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-xe300-4.0-release70307-1222-1703233794.img",
+          "url": "https://fw.gl-inet.com/firmware/xe300/release4/openwrt-xe300-4.0-release70307-1222-1703233794.img",
+          "sha256": "8241a9c308122e7a615ed593fb9919321ee0a866e0e6c5af7a7f229518051f5f",
+          "size": 19140695,
+          "compiled": "2023-12-22 16:28:41"
+        },
+        {
+          "name": "openwrt-xe300-4.0-release70307-1222-1703233794.tar",
+          "url": "https://fw.gl-inet.com/firmware/xe300/release4/openwrt-xe300-4.0-release70307-1222-1703233794.tar",
+          "sha256": "e4a6e145a336bd45f60fff7ef7d7200bd01c34e11230f997d8165cfb85026524",
+          "size": 16726103,
+          "compiled": "2023-12-22 16:28:41"
+        }
+      ]
+    },
+    {
+      "model": "xe300",
+      "type": "ROUTER",
+      "version": "3.217",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2023-05-08 10:45:09",
+      "notes_html": "<h2>System</h2>\n<ol>\n<li>Based on openwrt 19.07.8  (MIFI,X750,E750,XE300,XE300)<br></li>\n<li>Based on QSDK11 (AP1300)<br></li>\n</ol>\n<h2>Important bugfix</h2>\n<ol>\n<li>Fix account error for SMTP settings.<br></li>\n</ol>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-xe300-3.217-0508-1683513909.img",
+          "url": "https://fw.gl-inet.com/firmware/xe300/release/openwrt-xe300-3.217-0508-1683513909.img",
+          "sha256": "d2c206845e629f211a1b0df331ed6b2b8bc8b1b52522c39720597f8d487878fa",
+          "size": 15991114,
+          "compiled": "2023-05-08 10:45:09"
+        },
+        {
+          "name": "openwrt-xe300-3.217-0508-1683513909.tar",
+          "url": "https://fw.gl-inet.com/firmware/xe300/release/openwrt-xe300-3.217-0508-1683513909.tar",
+          "sha256": "d5cfa70d2f3cfa4718009fad29188fe04163b3fdc579a803ecc76737ac3b2f8b",
+          "size": 13046090,
+          "compiled": "2023-05-08 10:45:09"
+        }
+      ]
+    },
+    {
+      "model": "xe300",
+      "type": "ROUTER",
+      "version": "3.216",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2023-03-21 17:38:49",
+      "notes_html": "<h2>Important bugfix</h2>\n<ol>\n<li>Fixed SF1200/SFT1200 VPN data leaks.<br></li>\n<li>Fixed MT300N-V2 switch does not reset after the network is restarted.<br></li>\n<li>Fixed X750 wireless initialization exception.<br></li>\n<li>Fixed B2200 WiFi mac error.<br></li>\n<li>Fixed B2200 MESH clients display error.<br></li>\n<li>Fixed B2200 MESH link instability.<br></li>\n<li>Fixed B2200 MESH status LED display error.<br></li>\n<li>Fixed B2200 MESH network failure after the upgrade.<br></li>\n<li>Fixed B2200 MESH sub-router web error message.<br></li>\n<li>Fixed AX1800 USB output is powered off because the manual modem reset.<br></li>\n<li>Fixed Wireguard client reconnect failure in some scenarios.<br></li>\n<li>Fixed Error occurs when the wireguare client name contains spaces.<br></li>\n</ol>\n<h2>System</h2>\n<ol>\n<li>Based on openwrt 19.07.8  (AR150,MIFI,AR300M,USB150,N300,AR750,AR750S,X750,E750,XE300,MT1300,MT300N-V2,MV1000)<br></li>\n<li>Based on QSDK11 (B1300,S1300,AP1300,B2200,AX1800)<br></li>\n<li>Based on Siflower SDK (SF1200,SFT1200)<br></li>\n</ol>\n<h2>Security</h2>\n<ol>\n<li>Fixed shell injection vulnerabilities.<br></li>\n</ol>\n<h2>New features</h2>\n<ol>\n<li>Support upgrade to sdk4.x.<br></li>\n</ol>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-xe300-3.216-0321-1679391529.img",
+          "url": "https://fw.gl-inet.com/firmware/xe300/release/openwrt-xe300-3.216-0321-1679391529.img",
+          "sha256": "187660a9cf1d960c97054f7f67c4e4bd9bcb38196895ff7a55232af408402865",
+          "size": 15991114,
+          "compiled": "2023-03-21 17:38:49"
+        },
+        {
+          "name": "openwrt-xe300-3.216-0321-1679391529.tar",
+          "url": "https://fw.gl-inet.com/firmware/xe300/release/openwrt-xe300-3.216-0321-1679391529.tar",
+          "sha256": "80bcd19865c2b6c7346062d9bd7d4f6ce5806ab394c9eddb4eeb4fedd29661d0",
+          "size": 13046090,
+          "compiled": "2023-03-21 17:38:49"
+        }
+      ]
+    },
+    {
+      "model": "xe300",
+      "type": "ROUTER",
+      "version": "3.215",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2022-09-21 11:53:22",
+      "notes_html": "<h2>Optimize</h2>\n<ol>\n<li>Optimized the handling mode of Modem Reset.<br></li>\n<li>Optimize AT instructions:AT+COPS=?.<br></li>\n</ol>\n<h2>Important bugfix</h2>\n<ol>\n<li>Fixed MT1300 using MAC Clone causing wifi to not work properly.<br></li>\n<li>Fixed MT1300 cannot relay Fritzbox's wifi.<br></li>\n<li>Fixed MT1300 HNAT causes VPN data leakage.<br></li>\n<li>Fixed MT300N-V2 unable to change wifi password when using MAC Clone.<br></li>\n<li>Fixed MT300N-V2 cannot relay special characters SSID.<br></li>\n<li>Fixed MT300N-V2 data leak caused by switch bridge during startup.<br></li>\n<li>Fixed MT300N-V2 removes WPA3 because it is not yet supported.<br></li>\n<li>Fixed TxPower batch modification in GoodCloud not working.<br></li>\n<li>Fixed the control logic conflict of traffic statistics switch between router and Goodcloud. <br></li>\n<li>Fixed WireGuard manual edit allowedip parsing error.<br></li>\n<li>Fixed the WireGuard server whose IP address is DDNS cannot be automatically reconnected after the IP address changes.<br></li>\n<li>Fixed override DNS causes internet access failure in extender mode.<br></li>\n</ol>\n<h2>System</h2>\n<ol>\n<li>Based on openwrt 19.07.8  (AR150,MIFI,AR300M,USB150,N300,AR750,AR750S,X750,E750,XE300,MT1300,MT300N-V2,MV1000)<br></li>\n<li>Based on QSDK11 (B1300,S1300,AP1300,B2200)<br></li>\n<li>Based on Siflower SDK (SF1200,SFT1200)<br></li>\n</ol>\n<h2>Security</h2>\n<ol>\n<li>Synchronously repair OpenWrt 19.07.10 CVE.(AR150,MIFI,AR300M,USB150,N300,AR750,AR750S,X750,E750,XE300,MT1300,MT300N-V2,MV1000).<br></li>\n</ol>\n<h2>New feature</h2>\n<ol>\n<li>SF1200/SFT1200 WIFI supports WPA3 Personal Security.<br></li>\n<li>Modem add Verizon,Visible support.<br></li>\n<li>Modem add QFirehose tools.<br></li>\n<li>Modem add SIM puk detection.<br></li>\n<li>Guest wifi supports IPv6.<br></li>\n</ol>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-xe300-3.215-0921-1663732402.img",
+          "url": "https://fw.gl-inet.com/firmware/xe300/release/openwrt-xe300-3.215-0921-1663732402.img",
+          "sha256": "c4a859b9570489ffcb4217e7b2aff5ef32f44e092ef72a67a7de9cf42deb1c7a",
+          "size": 15991114,
+          "compiled": "2022-09-21 11:53:22"
+        },
+        {
+          "name": "openwrt-xe300-3.215-0921-1663732402.tar",
+          "url": "https://fw.gl-inet.com/firmware/xe300/release/openwrt-xe300-3.215-0921-1663732402.tar",
+          "sha256": "de5b2d39d27b0e8ef8530119cf9a11a88dbcdfec43766c36c26a3ef5d2d6b1f3",
+          "size": 13076810,
+          "compiled": "2022-09-21 11:53:22"
+        }
+      ]
+    }
+  ]
+}

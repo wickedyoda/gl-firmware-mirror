@@ -1,0 +1,83 @@
+{
+  "code": "s10",
+  "name": "GL-S10",
+  "type": "IOT",
+  "versions": [
+    {
+      "model": "s10",
+      "type": "IOT",
+      "version": "2.3.1",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2025-07-02 14:12:35",
+      "notes_html": "",
+      "partner": null,
+      "files": [
+        {
+          "name": "gl-s10-2.3.1.bin",
+          "url": "https://fw.gl-inet.com/firmware/s10/standard/gl-s10-2.3.1.bin",
+          "sha256": "1c365e1ce55d079c122da82cfa3c1d4cf87b4611f07703a08f4a28847ca5a83c",
+          "size": 1258288,
+          "compiled": "2025-07-02 14:12:35"
+        }
+      ]
+    },
+    {
+      "model": "s10",
+      "type": "IOT",
+      "version": "2.0.8",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2025-07-02 14:12:35",
+      "notes_html": "",
+      "partner": null,
+      "files": [
+        {
+          "name": "gl-s10-2.0.8.bin",
+          "url": "https://fw.gl-inet.com/firmware/s10/standard/gl-s10-2.0.8.bin",
+          "sha256": "444d13fa0d1f8ba1976a1cd2ebd4c4e9b18abacb3630ddaa1f2382fecaa93553",
+          "size": 1302192,
+          "compiled": "2025-07-02 14:12:35"
+        }
+      ]
+    },
+    {
+      "model": "s10",
+      "type": "IOT",
+      "version": "3.0.3",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2025-07-02 14:12:34",
+      "notes_html": "",
+      "partner": null,
+      "files": [
+        {
+          "name": "gl-s10-3.0.3.bin",
+          "url": "https://fw.gl-inet.com/firmware/s10/standard/gl-s10-3.0.3.bin",
+          "sha256": "9e18ccca28e7fb266986d7592afc967099ffbdede5d8904f077d2e6457f81d1c",
+          "size": 1349872,
+          "compiled": "2025-07-02 14:12:34"
+        }
+      ]
+    },
+    {
+      "model": "s10",
+      "type": "IOT",
+      "version": "2.1.2",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2025-07-02 14:12:33",
+      "notes_html": "",
+      "partner": null,
+      "files": [
+        {
+          "name": "gl-s10-2.1.2.bin",
+          "url": "https://fw.gl-inet.com/firmware/s10/standard/gl-s10-2.1.2.bin",
+          "sha256": "e802824cf2092d8210ef448645b373a7c47350ab0417f603f391528b2844ae4a",
+          "size": 1295968,
+          "compiled": "2025-07-02 14:12:33"
+        }
+      ]
+    }
+  ]
+}

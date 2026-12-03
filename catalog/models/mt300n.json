@@ -1,0 +1,159 @@
+{
+  "code": "mt300n",
+  "name": "GL-MT300N",
+  "type": "ROUTER",
+  "versions": [
+    {
+      "model": "mt300n",
+      "type": "ROUTER",
+      "version": "3.100",
+      "stage": "TESTING",
+      "channel": "testing",
+      "released": "2025-07-02 14:12:33",
+      "notes_html": "",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-mt300n-3.100-1217.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt300n/testing/openwrt-mt300n-3.100-1217.bin",
+          "sha256": "a220eeeb8071bd021d1def409385429e9c489140ee804d2b4d344e018ebda875",
+          "size": 13369518,
+          "compiled": "2025-07-02 14:12:33"
+        }
+      ]
+    },
+    {
+      "model": "mt300n",
+      "type": "ROUTER",
+      "version": "2.264",
+      "stage": "CLEAN",
+      "channel": "clean",
+      "released": "2025-07-02 14:12:32",
+      "notes_html": "",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-gl-mt300n-clean-2.264.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt300n/clean/openwrt-gl-mt300n-clean-2.264.bin",
+          "sha256": "975400ff2bbabaa954d59889fb354081b0ab3ebff4f2a2f93918e44514fd6715",
+          "size": 3670020,
+          "compiled": "2025-07-02 14:12:32"
+        }
+      ]
+    },
+    {
+      "model": "mt300n",
+      "type": "ROUTER",
+      "version": "3.004",
+      "stage": "CLEAN",
+      "channel": "clean",
+      "released": "2025-07-02 14:12:31",
+      "notes_html": "",
+      "partner": null,
+      "files": [
+        {
+          "name": "gl-mt300n-3.004-1011_clean.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt300n/clean/gl-mt300n-3.004-1011_clean.bin",
+          "sha256": "82d8466685be32cfcf3ced9b87ea3c713f9924f387244b40bef9cbcf800b0cc3",
+          "size": 4194478,
+          "compiled": "2025-07-02 14:12:31"
+        }
+      ]
+    },
+    {
+      "model": "mt300n",
+      "type": "ROUTER",
+      "version": "1.0",
+      "stage": "TOR",
+      "channel": "tor",
+      "released": "2025-07-02 14:12:31",
+      "notes_html": "",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-gl-mt300n-tor-luci-1.0.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt300n/tor/openwrt-gl-mt300n-tor-luci-1.0.bin",
+          "sha256": "1c517b25062640f73dbf3553a00b3cd190b21d2f8e6d6373deffa9ce8368a001",
+          "size": 5767172,
+          "compiled": "2025-07-02 14:12:31"
+        }
+      ]
+    },
+    {
+      "model": "mt300n",
+      "type": "ROUTER",
+      "version": "2.265",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2025-07-02 14:12:30",
+      "notes_html": "",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-mt300n-2.265.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt300n/v1/openwrt-mt300n-2.265.bin",
+          "sha256": "c97724654d9a3a60081bb4db40399d5a406661945cb3de48e10b496984667f4b",
+          "size": 9437188,
+          "compiled": "2025-07-02 14:12:30"
+        }
+      ]
+    },
+    {
+      "model": "mt300n",
+      "type": "ROUTER",
+      "version": "1.4",
+      "stage": "TOR",
+      "channel": "tor",
+      "released": "2025-07-02 14:12:30",
+      "notes_html": "",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-mt300n-tor-1.4.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt300n/tor/openwrt-mt300n-tor-1.4.bin",
+          "sha256": "adb52a943d0110bbd086d4aaa4e9364d9f885e39f183c1ff7e6f010b36f6dc91",
+          "size": 8126468,
+          "compiled": "2025-07-02 14:12:30"
+        }
+      ]
+    },
+    {
+      "model": "mt300n",
+      "type": "ROUTER",
+      "version": "1.0",
+      "stage": "CLEAN",
+      "channel": "clean",
+      "released": "2025-07-02 14:12:30",
+      "notes_html": "",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-gl-mt300n-clean-1.0.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt300n/clean/openwrt-gl-mt300n-clean-1.0.bin",
+          "sha256": "f42ac73dbe9ece6d459bed0c4d168b2b2a3887c7d049842ee3322de09779518d",
+          "size": 3670020,
+          "compiled": "2025-07-02 14:12:30"
+        }
+      ]
+    },
+    {
+      "model": "mt300n",
+      "type": "ROUTER",
+      "version": "2.264",
+      "stage": "TOR",
+      "channel": "tor",
+      "released": "2025-07-02 13:12:32",
+      "notes_html": "",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-mt300n-tor-2.264.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt300n/tor/openwrt-mt300n-tor-2.264.bin",
+          "sha256": "e7051b39f44f8d04dc2f8894e9211112bcda351f1ab2e6e4260be1c08bb409a9",
+          "size": 8388612,
+          "compiled": "2025-07-02 13:12:32"
+        }
+      ]
+    }
+  ]
+}

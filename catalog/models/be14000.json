@@ -1,0 +1,121 @@
+{
+  "code": "be14000",
+  "name": "GL-BE14000 Flint 4",
+  "type": "ROUTER",
+  "versions": [
+    {
+      "model": "be14000",
+      "type": "ROUTER",
+      "version": "4.9.4",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-11-25 01:09:05",
+      "notes_html": "<h1>V4.9.4</h1>\n<ul>\n<li>Fixed vulnerability VDB-submit-1113491 and enhanced the security protection of NAS identity authentication.</li>\n<li>Incorporated the security patch CVE-2026-99288.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "be14000-4.9.4_release1-1065-1124-1795530401.bin",
+          "url": "https://fw.gl-inet.com/firmware/be14000/release/be14000-4.9.4_release1-1065-1124-1795530401.bin",
+          "sha256": "e0009b80a9a7a43fa269909cbd5e9205a80607fac9d0185eece16c8d82ef4f96",
+          "size": 105156278,
+          "compiled": "2026-11-24 22:26:41"
+        }
+      ]
+    },
+    {
+      "model": "be14000",
+      "type": "ROUTER",
+      "version": "4.9.3",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-11-23 03:44:18",
+      "notes_html": "<h1>V4.9.3</h1>\n<h2>Overview</h2>\n<p><strong>To keep your device secure, we strongly recommend upgrading to the latest version immediately!</strong></p>\n<p>This release fixes a vulnerability in the cloud platform’s remote management that could lead to unauthorized access to affected devices and the installation of malware</p>\n<h2>Improvements and Enhancements</h2>\n<ul>\n<li><strong>Security</strong>: Strengthened the security of the cloud-based remote management service.</li>\n<li><strong>Tor</strong>: Updated to version 0.4.9.15.</li>\n<li><strong>CA certificates</strong>: Updated the CA certificate bundle to version 20260816 and added 'emSign ECC Root CA - G3' to the blocklist.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "be14000-4.9.3_release2-1063-1122-1795358840.bin",
+          "url": "https://fw.gl-inet.com/firmware/be14000/release/be14000-4.9.3_release2-1063-1122-1795358840.bin",
+          "sha256": "b5f3342b7e53c33e08f390bfc13d7e25e291e8f6a694b2f81549fa7bcc5105d1",
+          "size": 105157102,
+          "compiled": "2026-11-22 22:47:20"
+        }
+      ]
+    },
+    {
+      "model": "be14000",
+      "type": "ROUTER",
+      "version": "4.11.0",
+      "stage": "TESTING",
+      "channel": "testing",
+      "released": "2026-10-29 14:15:11",
+      "notes_html": "<h1>V4.11.0</h1>\n<h2>Version Overview</h2>\n<p>This release introduces new Mesh, GL.iNet Account, network monitoring, and security features, along with major enhancements to DNS, VPN, SQM, QoS, and traffic statistics. The OpenWrt version has also been updated to 25.12.</p>\n<h2>New Features</h2>\n<ul>\n<li><strong>OpenWrt Version</strong>: Updated OpenWrt to version 25.12.</li>\n<li><strong>Network Quality Monitoring</strong>: Added the GL.iNet scoring system, providing key metrics such as latency, jitter, and packet loss. It also supports real-time speed display, active speed tests, and Bufferbloat grading.</li>\n<li><strong>Security Scan</strong>: Added comprehensive audits for Wi-Fi security, WAN exposure, application security, and firmware update status. Provides a security score, risk list, and one-click fixes.</li>\n<li><strong>UPnP</strong>: Added global UPnP control, including enable/disable controls, permission policy configuration, automatic mapping list display, and manual mapping deletion.</li>\n<li><strong>Mesh</strong>: Added EasyMesh-compliant networking, supporting local Mesh node-based networking.</li>\n<li><strong>GL.iNet Account</strong>: Added a centralized profile page for viewing and managing GL.iNet account services in one place.</li>\n</ul>\n<h2>Improvements and Enhancements</h2>\n<ul>\n<li><strong>DNS</strong>: Introduced a centralized DNS control panel for unified configuration of WAN, VPN, manual, and encrypted DNS, with a clear indication of the currently active DNS status.</li>\n<li><strong>VPN</strong>: Expanded VPN capabilities with MFA (Multi-Factor Authentication) support for Surfshark and Windscribe. Integrated X-VPN and added support for the AmneziaWG 2.0 obfuscation protocol.</li>\n<li><strong>SQM</strong>: Improved performance in multi-WAN, guest network, IoT, and VLAN scenarios. When interfaces change, rules automatically synchronize queues and AutoRate instances.</li>\n<li><strong>QoS</strong>: Unified the configuration entry point, introduced mutually exclusive policy modes, and optimized UDP small-packet prioritization for Gaming Mode.</li>\n<li><strong>Traffic Statistics</strong>: Upgraded the traffic visualization experience with client filtering, bar chart analysis, and pie chart analysis.</li>\n<li><strong>GoodCloud</strong>: Simplified the account binding process and added an option to clear cloud account data during factory reset.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "be14000-4.11.0_beta6-1118-1029-1793240152.bin",
+          "url": "https://fw.gl-inet.com/firmware/be14000/testing/be14000-4.11.0_beta6-1118-1029-1793240152.bin",
+          "sha256": "2f5cbc56d2f6e0d5d403b46f025d872ba067abbf452304d1658fd3313cd4faca",
+          "size": 127932802,
+          "compiled": "2026-10-29 10:15:52"
+        }
+      ]
+    },
+    {
+      "model": "be14000",
+      "type": "ROUTER",
+      "version": "4.9.2",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-09-28 09:26:42",
+      "notes_html": "<h1>V4.9.2</h1>\n<h2>Overview</h2>\n<p>This release adds support for SFP+ DAC modules and fixes several issues to improve the user experience.</p>\n<h2>New Features</h2>\n<ul>\n<li><strong>SFP+ DAC Module</strong>: Added support for SFP+ DAC modules.</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li><strong>Wi-Fi</strong>: Fixed compatibility issues with some IoT devices and improved Wi-Fi stability.</li>\n<li><strong>Ethernet Port</strong>: Fixed several compatibility issues.</li>\n<li><strong>AdGuard Home</strong>: Fixed an issue where the AdGuard Home Custom DNS feature did not work properly.</li>\n<li><strong>Tethering</strong>: Fixed an issue where iPhone 17 tethering connections could fail.</li>\n<li><strong>System</strong>: Fixed an issue where the system Load Average was displayed incorrectly.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "be14000-4.9.2_release1-1061-0918-1789723420.bin",
+          "url": "https://fw.gl-inet.com/firmware/be14000/release/be14000-4.9.2_release1-1061-0918-1789723420.bin",
+          "sha256": "cbd0b49e5be6a2b06d2fe2d26fc4318bc2115da378c70b214326c1aee3c4fb22",
+          "size": 104245789,
+          "compiled": "2026-09-18 17:23:40"
+        }
+      ]
+    },
+    {
+      "model": "be14000",
+      "type": "ROUTER",
+      "version": "4.9.1",
+      "stage": "CLEAN",
+      "channel": "clean",
+      "released": "2026-09-16 14:54:30",
+      "notes_html": "<h1>V4.9.1</h1>\n<h2>Overview</h2>\n<p>This release provides a clean OpenWrt firmware image.</p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "be14000-4.9.1_release1-gpl-0915-1789474553.bin",
+          "url": "https://fw.gl-inet.com/firmware/be14000/clean/be14000-4.9.1_release1-gpl-0915-1789474553.bin",
+          "sha256": "a828f3a041de56227c7761ab453c9dfcf87c3556458338eb97bc1aa54174a788",
+          "size": 27915582,
+          "compiled": "2026-09-15 20:15:53"
+        }
+      ]
+    },
+    {
+      "model": "be14000",
+      "type": "ROUTER",
+      "version": "4.9.1",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-08-08 16:34:24",
+      "notes_html": "<h1>V4.9.1</h1>\n<h2>Overview</h2>\n<p>This is the initial firmware.</p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "be14000-4.9.1_release2-1053-0722-1784729880.bin",
+          "url": "https://fw.gl-inet.com/firmware/be14000/release/be14000-4.9.1_release2-1053-0722-1784729880.bin",
+          "sha256": "77d314e7bbeaa92b0fc5272be18e630550b062e88b7f5a91a76af2fd1965e460",
+          "size": 104213954,
+          "compiled": "2026-07-22 22:18:00"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+# Cloudflare Worker + R2 deployment for the firmware mirror.
+#
+#   npm install -g wrangler
+#   wrangler login
+#   wrangler r2 bucket create gl-firmware
+#   ./scripts/build_site.py --base-url https://gl-fw.example.com
+#   cd worker && wrangler deploy
+#
+# Then point a DNS record (or a custom domain in the dashboard) at the Worker.
+
+name = "gl-firmware-mirror"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+
+# Static site produced by scripts/build_site.py
+[assets]
+directory = "../dist"
+binding = "ASSETS"
+
+# Firmware blobs. Object keys keep the upstream path, e.g.
+#   firmware/a1300/release/openwrt-a1300-4.7.2-....img
+#   kvm/rm1/release/glkvm-RM1-1.10.3-....img
+[[r2_buckets]]
+binding = "MIRROR"
+bucket_name = "gl-firmware"
+
+[observability]
+enabled = true

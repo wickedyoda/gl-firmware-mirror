@@ -1,0 +1,494 @@
+{
+  "code": "axt1800",
+  "name": "GL-AXT1800 Slate AX",
+  "type": "ROUTER",
+  "versions": [
+    {
+      "model": "axt1800",
+      "type": "ROUTER",
+      "version": "4.8.5",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-11-25 01:01:40",
+      "notes_html": "<h1>V4.8.5</h1>\n<ul>\n<li>Fixed vulnerability VDB-submit-1113491 and enhanced the security protection of NAS identity authentication。</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "axt1800-4.8.5_release1-821-1124-1795512978.img",
+          "url": "https://fw.gl-inet.com/firmware/axt1800/release/axt1800-4.8.5_release1-821-1124-1795512978.img",
+          "sha256": "865dab5ffa2c974f64ccf951f32b34dab50d461cdda340221e954d1edf90242d",
+          "size": 68683551,
+          "compiled": "2026-11-24 17:36:18"
+        },
+        {
+          "name": "axt1800-4.8.5_release1-821-1124-1795512978.tar",
+          "url": "https://fw.gl-inet.com/firmware/axt1800/release/axt1800-4.8.5_release1-821-1124-1795512978.tar",
+          "sha256": "b5f1bb45dfec83c9c726d914c3ca91a8917a4be46d4fbdfa9a625e3f477abc1e",
+          "size": 66130753,
+          "compiled": "2026-11-24 17:36:18"
+        }
+      ]
+    },
+    {
+      "model": "axt1800",
+      "type": "ROUTER",
+      "version": "4.8.4",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-11-23 05:17:12",
+      "notes_html": "<h1>V4.8.4</h1>\n<h2>Overview</h2>\n<p><strong>To keep your device secure, we strongly recommend upgrading to the latest version immediately.</strong>\nThis release fixes a vulnerability in the cloud platform’s remote management that could lead to unauthorized access to affected devices and the installation of malware.</p>\n<h2>Improvements and Enhancements</h2>\n<ul>\n<li><strong>Security</strong>: Strengthened the security of the cloud-based remote management service.</li>\n<li><strong>Kernel</strong>: Incorporated the security patch for CVE-2026-98432 and CVE-2026-99288.</li>\n<li><strong>Tor</strong>: Updated to version 0.4.9.15.</li>\n<li><strong>CA certificates</strong>: Updated the CA certificate bundle to version 20260816 and added 'emSign ECC Root CA - G3' to the blocklist.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "axt1800-4.8.4_release2-820-1123-1795372937.img",
+          "url": "https://fw.gl-inet.com/firmware/axt1800/release/axt1800-4.8.4_release2-820-1123-1795372937.img",
+          "sha256": "be35f301dfc5bec79543c7921a5fe3161789b94131550b1d08c9fae7be6ac67e",
+          "size": 68683551,
+          "compiled": "2026-11-23 02:42:17"
+        },
+        {
+          "name": "axt1800-4.8.4_release2-820-1123-1795372937.tar",
+          "url": "https://fw.gl-inet.com/firmware/axt1800/release/axt1800-4.8.4_release2-820-1123-1795372937.tar",
+          "sha256": "141aee703e10504549ea8ea9046fd3149ca00ba52e33ba50693873a46079bee4",
+          "size": 66131786,
+          "compiled": "2026-11-23 02:42:17"
+        }
+      ]
+    },
+    {
+      "model": "axt1800",
+      "type": "ROUTER",
+      "version": "4.9.0",
+      "stage": "SNAPSHOT",
+      "channel": "snapshot",
+      "released": "2026-11-05 04:11:26",
+      "notes_html": "<h2>Overview</h2>\n<p>This snapshot firmware is built automatically each day. Use it with caution.</p>\n<h2>New Features</h2>\n<ul>\n<li>2026-11-04: Added Auto, MAC, and LAN port targets for IP passthrough.</li>\n<li>2026-11-03: Added a reminder window.</li>\n<li>2026-11-02: Added GoodPAS switch status synchronization.</li>\n<li>2026-11-02: Added IPRB management, speed tests, and Wi-Fi synchronization.</li>\n<li>2026-11-01: Added cloud notifications when new clients are discovered.</li>\n<li>2026-10-29: Added bandwidth and center channel reporting.</li>\n<li>2026-10-29: Removed unnecessary logging.</li>\n<li>2026-10-27: Disabled the br-vlan bridge in non-router mode.</li>\n<li>2026-10-27: Enabled logging in Smart Connect.</li>\n<li>2026-10-27: Disabled custom subnets after a 4-second reset.</li>\n<li>2026-10-27: Corrected RSSI handling and preserved settings during downgrades.</li>\n<li>2026-10-27: Added compatibility with version 4.8 and preserved the option to keep settings during upgrades.</li>\n<li>2026-10-26: Updated 5 GHz Wi-Fi settings.</li>\n<li>2026-10-26: Added VLAN binding for custom SSIDs.</li>\n<li>2026-10-26: Added mDNS device discovery.</li>\n<li>2026-10-24: Disabled all non-main Wi-Fi connections after a 4-second reset.</li>\n<li>2026-10-24: Adjusted reverse proxy boundaries.</li>\n<li>2026-10-23: Moved the Auto setting from global to local configuration.</li>\n<li>2026-10-23: Added active high-frequency recovery and portal reverse proxy support.</li>\n<li>2026-10-22: Added multiple SSIDs and Smart Connect support.</li>\n<li>2026-10-21: Updated the wallpaper.</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>2026-11-03: Reduced DNS policy lookup latency for large lists.</li>\n<li>2026-11-03: Fixed the client page title display.</li>\n<li>2026-11-02: Added ARP prewarming for cellular interfaces.</li>\n<li>2026-11-02: Fixed missing IP addresses in IP passthrough mode.</li>\n<li>2026-11-02: Improved multilingual screen layouts and text overflow handling.</li>\n<li>2026-11-02: Fixed handling of addresses without CIDR prefixes in VPN conflict checks.</li>\n<li>2026-11-02: Fixed missing subordinate devices in the client list in WDS mode.</li>\n<li>2026-11-02: Fixed incorrect IMEI numbers.</li>\n<li>2026-11-02: Fixed display errors on the More page.</li>\n<li>2026-11-02: Fixed IP passthrough display errors.</li>\n<li>2026-11-02: Cleared stale peer connection tracking entries when client communication is disabled.</li>\n<li>2026-11-02: Aligned NCM connection and teardown profiles and normalized Huawei authentication parameters.</li>\n<li>2026-11-02: Added an airplane mode option to the More page.</li>\n<li>2026-11-01: Fixed mismatches between the displayed APN and the APN in use.</li>\n<li>2026-11-01: Fixed the incomplete lock screen display in Style2 Week.</li>\n<li>2026-10-30: Preserved the selected language preview during initialization.</li>\n<li>2026-10-30: Fixed Wi-Fi SSIDs and passwords resetting to defaults during upgrades that preserve settings.</li>\n<li>2026-10-29: Fixed ICMPv6 hop limit handling.</li>\n<li>2026-10-29: Fixed IP address acquisition failures after switching WDS modes.</li>\n<li>2026-10-29: Added a sync command to the LuCI installation script.</li>\n<li>2026-10-28: Synchronized cloud peer updates.</li>\n<li>2026-10-27: Prevented WebDAV file access after a share is removed.</li>\n<li>2026-10-27: Fixed LAN port detection on br-lan.</li>\n<li>2026-10-27: Added model detection.</li>\n<li>2026-10-24: Updated the PIA server list API to v6.</li>\n<li>2026-10-23: Fixed stale WWAN bindings.</li>\n<li>2026-10-22: Prevented directive injection through subnetv6.</li>\n<li>2026-10-22: Kept the loading animation running during language refreshes.</li>\n<li>2026-10-21: Updated client interfaces using bridge ARP packets.</li>\n<li>2026-10-21: Fixed multilingual display issues in the Exceeded Password Attempt Limit pop-up.</li>\n<li>2026-10-21: Fixed Korean characters appearing as asterisks in other languages and incorrect scrolling to the selected language.</li>\n<li>2026-10-21: Fixed unexpected Korean text on the Wi-Fi details page and home page.</li>\n<li>2026-10-21: Added the required 99_fix-repeater-phy script for dongles.</li>\n<li>2026-10-21: Fixed transmit power configuration logic.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "axt1800-4.9.0-1094-1105-1793823015.bin",
+          "url": "https://fw.gl-inet.com/firmware/axt1800/snapshot/axt1800-4.9.0-1094-1105-1793823015.bin",
+          "sha256": "ac3eb12a5f0d6a2241b1733c7af7a859d995eee02824735537b73cce6f327c52",
+          "size": 77562201,
+          "compiled": "2026-11-05 04:10:15"
+        }
+      ]
+    },
+    {
+      "model": "axt1800",
+      "type": "ROUTER",
+      "version": "4.8.3",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-04-22 09:14:46",
+      "notes_html": "<h1>V4.8.3</h1>\n<h2>Overview</h2>\n<p>This version mainly fixed some known bugs and security vulnerabilities.</p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "axt1800-4.8.3_release1-815-0413-1776065915.img",
+          "url": "https://fw.gl-inet.com/firmware/axt1800/release/axt1800-4.8.3_release1-815-0413-1776065915.img",
+          "sha256": "72061649da98b5b6f6f0600dee7cdaaf575ee3527b4e0e5ef83396f2d064ba4b",
+          "size": 67634975,
+          "compiled": "2026-04-13 15:38:35"
+        },
+        {
+          "name": "axt1800-4.8.3_release1-815-0413-1776065915.tar",
+          "url": "https://fw.gl-inet.com/firmware/axt1800/release/axt1800-4.8.3_release1-815-0413-1776065915.tar",
+          "sha256": "fdb284e1ac9886b7183b7a3bf1b2604603f757f41709d21949c0c4983e16ec5a",
+          "size": 65229555,
+          "compiled": "2026-04-13 15:38:35"
+        }
+      ]
+    },
+    {
+      "model": "axt1800",
+      "type": "ROUTER",
+      "version": "4.8.2",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2025-09-04 16:59:46",
+      "notes_html": "<h1>V4.8.2</h1>\n<h2>Cautions</h2>\n<p>The OpenWRT version has been upgraded. Please do NOT keep settings when downgrading to an earlier version. Please backup your settings first.</p>\n<h2>Overview</h2>\n<p>This version introduces several new features and enhancements that improve the interface interaction for the overall user experience.</p>\n<h2>New Features</h2>\n<ul>\n<li>Added VPN multi-instance to support enabling multiple VPN clients simultaneously.</li>\n<li>Added VPN composite policy for traffic diversion based on multiple criteria, including source interface, source MAC address, and destination domain/IP.</li>\n<li>Added an option to enable or disable VPN internet access on the Clients page, which is effective only for MAC-based VPN policies.</li>\n<li>Added the isolation feature between the Guest Network and the Upstream network.</li>\n<li>Added HTTPS support for RTTY.</li>\n<li>Added a one-click option to send logs to technical support.</li>\n<li>Added IPv6 support for VPN.</li>\n</ul>\n<h2>Optimization</h2>\n<ul>\n<li>Refactored the Cellular function for improved performance and user interface, supporting more parameter configurations and status displays.</li>\n<li>Redesigned the UI style, improved the Web Admin Panel topology, and introduced new controls to support the presentation of complex services.</li>\n<li>Optimized toggle switch functionality to support Repeater, Wi-Fi and LED light control.</li>\n<li>Optimized the guidance of VPN functionality to simplify usage.</li>\n<li>Optimized VPN configuration to support IPv6.</li>\n<li>Optimized the export of client configuration files for the VPN Server, allowing users to manually enter the server address in the configuration file.</li>\n<li>Optimized the Clients page, supporting quick setting of reserved IP addresses.</li>\n<li>Optimized the Log display to support filtering by Log level, module, and keywords, as well as exporting more debugging information.</li>\n<li>Optimized the GoodCloud platform's device binding functionality.</li>\n<li>Optimized the display of VPN Server page status information.</li>\n<li>Optimized the Repeater auto-switching logic.</li>\n<li>Improved the ease of use of the AstroWarp functionality.</li>\n<li>Upgraded OpenVPN to version 2.6.12.</li>\n<li>Upgraded Dnscrypt-proxy to version 2.1.5.</li>\n<li>Upgraded Stubby to version 0.4.3.</li>\n<li>Upgraded Zerotier to version 1.14.1.</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed security vulnerability CVE-2025-44018</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "axt1800-4.8.2-0904-1756977846.img",
+          "url": "https://fw.gl-inet.com/firmware/axt1800/release/axt1800-4.8.2-0904-1756977846.img",
+          "sha256": "d597fa4182878f47502a5601d89e04213e55b1e9ce461abc381ab70641cf3382",
+          "size": 67634975,
+          "compiled": "2025-09-04 16:59:46"
+        },
+        {
+          "name": "axt1800-4.8.2-0904-1756977846.tar",
+          "url": "https://fw.gl-inet.com/firmware/axt1800/release/axt1800-4.8.2-0904-1756977846.tar",
+          "sha256": "972ab381e1e6af52474656b1063a248c010cc9b4e7f7e800be97386bc79ce661",
+          "size": 65232864,
+          "compiled": "2025-09-04 16:59:46"
+        }
+      ]
+    },
+    {
+      "model": "axt1800",
+      "type": "ROUTER",
+      "version": "4.6.11",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-12-15 23:26:32",
+      "notes_html": "<h1>V4.6.11</h1>\n<h2>Overview</h2>\n<p>This version mainly fixes some known bugs.</p>\n<h2>Synchronized Updated Model</h2>\n<p>Slate AX (GL-AXT1800).</p>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed the issue of abnormal transmit power in some cases.</li>\n<li>Fixed the problem of abnormal display of channel list in some cases.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-axt1800-4.6.11-1216-1734278520.img",
+          "url": "https://fw.gl-inet.com/firmware/axt1800/release/openwrt-axt1800-4.6.11-1216-1734278520.img",
+          "sha256": "3e11363256d90f2916236ff3d0d3cec65555589b6a07711950a4d67e43c90461",
+          "size": 49022751,
+          "compiled": "2024-12-15 23:26:32"
+        },
+        {
+          "name": "openwrt-axt1800-4.6.11-1216-1734278520.tar",
+          "url": "https://fw.gl-inet.com/firmware/axt1800/release/openwrt-axt1800-4.6.11-1216-1734278520.tar",
+          "sha256": "fc9bf38d930e7281287b89525dda4c790be093e7adaba3b44316ed2e73150b98",
+          "size": 47063920,
+          "compiled": "2024-12-15 23:26:32"
+        }
+      ]
+    },
+    {
+      "model": "axt1800",
+      "type": "ROUTER",
+      "version": "4.6.8",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-10-17 21:13:00",
+      "notes_html": "<h1>V4.6.8</h1>\n<h2>Overview</h2>\n<p>This version mainly focuses on fixing a few known bugs.</p>\n<h2>Synchronized Updated Models</h2>\n<p>Flint (GL-AX1800), Slate AX (GL-AXT1800), Beryl AX (GL-MT3000), Brume 2 (GL-MT2500)/(GL-MT2500A), Flint 2 (GL-MT6000).</p>\n<h2>Improvement</h2>\n<ul>\n<li>Upgrade AdGuard Home version to v0.107.52.</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed the issue where, after enabling the VPN client and using Global Proxy, enabling AdGuard Home to handle client requests resulted in only localhots 127.0.0.1 appearing in the client list on the settings page.</li>\n<li>Fixed the issue that TCP port can be probed when WireGuard Server is enabled.</li>\n<li>Fixed the issue where the 5G wireless disappeared after the device relayed an upstream device with a 5G channel set to 20M dfs.</li>\n<li>Fixed the issue that resulted in unusual log messages.</li>\n<li>Fixed the issue where the router's own DNS requests always went through the dnsmasq proxy after switching DNS settings on the page.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-axt1800-4.6.8-1017-1729172935.img",
+          "url": "https://fw.gl-inet.com/firmware/axt1800/release/openwrt-axt1800-4.6.8-1017-1729172935.img",
+          "sha256": "faef007cf2a9742908fd6b4f4f0294c023e7f4caad44918322b9e5a8ef51eed5",
+          "size": 48891679,
+          "compiled": "2024-10-17 21:13:00"
+        },
+        {
+          "name": "openwrt-axt1800-4.6.8-1017-1729172935.tar",
+          "url": "https://fw.gl-inet.com/firmware/axt1800/release/openwrt-axt1800-4.6.8-1017-1729172935.tar",
+          "sha256": "eb11db2e26490e70ec3a9908a11880b104f043a28f84c9973039a85713ca7eae",
+          "size": 46900718,
+          "compiled": "2024-10-17 21:13:00"
+        }
+      ]
+    },
+    {
+      "model": "axt1800",
+      "type": "ROUTER",
+      "version": "4.6.4",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-09-05 08:22:50",
+      "notes_html": "<h1>V4.6.4</h1>\n<h2>Overview</h2>\n<p>This version mainly focuses on fixing a few known bugs and fixes some security vulnerabilities to enhance the user experience.</p>\n<h2>Supported Models</h2>\n<p>GL-AX1800, GL-AXT1800, GL-MT2500/GL-MT2500A, GL-MT3000, GL-MT6000.</p>\n<h2>Improvement</h2>\n<ul>\n<li>Updated WiFi driver(MT3000).</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed an issue with DNS leaks when upgrading from version 4.5.x reserved configurations to 4.6.x with VPN connected.</li>\n<li>Fixed the issue that when the 5G main network is not a DFS channel, the 5G main network page will be opened again with a prompt of about 3s for DFS channel availability detection.</li>\n<li>Fixed a relay scan timeout issue when the WiFi was configured with DFS channels.</li>\n<li>Fixed the issue where the relay icon did not turn gray when disconnecting the relay connection while the internet connection mode was set to relay and wired.</li>\n<li>Fixed the issue where language packs were not retained after upgrading with preserved configuration.</li>\n<li>Fixed the issue where PC WebDAV access would show no data, after enabling WebDAV, inserting a USB drive, and rebooting.</li>\n<li>Fixed the issue where RTTY-WEB remote access encountered relay scan errors and failed to relay.</li>\n<li>Fixed a crash of the device's WiFi driver when connecting with a D-Link DWA-192 AC1900 network adapter to 2.4G WiFi.</li>\n<li>Corrected an issue where adding and applying any custom rule in parental control had no effect on Google Chrome.</li>\n<li>Fixed an issue where trunks were configured with static IPs, and the trunks showed up as connected even though the trunks were disconnected.</li>\n<li>Fixed the issue of DNS leakage when VPN Client and DNS encryption are enabled.</li>\n<li>Corrected a problem where switching internet connection modes did not update the IP address in DDNS resolution.</li>\n<li>Fixed an issue where videos and images on the USB drive could not be accessed after inserting a USB drive, enabling DLNA, and soft resetting the device.</li>\n<li>Resolved a DNS leak issue when switching VPN policy from global proxy to IP/domain-based mode.</li>\n<li>Fixed the issue that the client's hostname was reported to the relay's superior after the relay set a random MAC.</li>\n<li>Fixed the issue that the WAN port does not show IPv6 address when connecting to a VPN client and then enabling IPv6.</li>\n<li>Addressed a program crash caused by relay scanning when no other APs were nearby.</li>\n<li>Corrected a crash caused by wireless scanning of SSIDs containing carriage return characters.</li>\n<li>Fixed the issue where accessing the device management page using an IPv6 address displayed incorrect MAC cloning information for Ethernet and relay.</li>\n<li>Fixed the issue where the WebDAV function did not work properly when using an account or password with a length of 64-bit characters.</li>\n<li>Fixed the issue that after pulling Mullvad VPN configuration, when the corresponding Public Key is deleted from the Mullvad website and the configuration is pulled again, the IP address in the pulled configuration changes to 'The'.</li>\n<li>Resolved the issue of relay scanning crashing when IBSS exists in the surrounding area.</li>\n<li>Fixed the issue where firewall rules would occasionally disappear after rebooting the device following a connection to wgclient.</li>\n<li>Fixed the issue where dip switch is bound to wireguard client, the device turns on ovpn client, and restarting the device causes vpn policy to fail.</li>\n<li>Fixed the issue where the killswitch failed to work when the DNS service was proxied by the AdGuard program or an encrypted DNS program, and the VPN was in a connected state.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-axt1800-4.6.4-0905-1725497901.img",
+          "url": "https://fw.gl-inet.com/firmware/axt1800/release/openwrt-axt1800-4.6.4-0905-1725497901.img",
+          "sha256": "dde4f680ad56c911f1abce6abfbb04c6adcc7d084521875f7f5a9d2dc45c23c5",
+          "size": 49022751,
+          "compiled": "2024-09-05 08:22:50"
+        },
+        {
+          "name": "openwrt-axt1800-4.6.4-0905-1725497901.tar",
+          "url": "https://fw.gl-inet.com/firmware/axt1800/release/openwrt-axt1800-4.6.4-0905-1725497901.tar",
+          "sha256": "f5912ed8f1add984cc1a6226f43fd52402821216ee36536313ae61f798a6e810",
+          "size": 47077372,
+          "compiled": "2024-09-05 08:22:50"
+        }
+      ]
+    },
+    {
+      "model": "axt1800",
+      "type": "ROUTER",
+      "version": "4.6.2",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-07-09 20:18:22",
+      "notes_html": "<h1>V4.6.2</h1>\n<h2>Overview</h2>\n<p>This version mainly provides the following improvements:</p>\n<ul>\n<li>Improved the user experience with the repeater feature. Resolved an issue where most hotspots using Captive Portal could not be repeated.</li>\n<li>Improved the display of IPv6 addresses, and added support for customization of the interface language packs.</li>\n</ul>\n<h2>Supported models</h2>\n<p>Flint (GL-AX1800), Slate AX (GL-AXT1800), Beryl AX (GL-MT3000), Brume 2 (GL-MT2500)/(GL-MT2500A), Flint 2 (GL-MT6000).</p>\n<h2>New features</h2>\n<ul>\n<li>Added the Login Mode for Public Hotspots and the Camouflage Mode. This resolved an issue where most hotspots using Captive Portal could not be repeated.</li>\n<li>Added the option to use a randomized BSSID to prevent devices from being traced by BSSID.</li>\n<li>Added the UI language pack management feature. This allows adding additional language packs and subscribing to language pack updates.</li>\n<li>Added an option to choose whether the VPN interface uses manually configured DNS. This allows using the VPN's DNS servers, if Encrypted DNS or AdGuard Home is enabled.</li>\n<li>Added support for port range forwarding and port forwarding rule prioritization options.</li>\n<li>Added TTL, HL, and MTU options for each interface.</li>\n<li>Added support for connecting to Wi-Fi via QR code.</li>\n</ul>\n<h2>Improvements</h2>\n<ul>\n<li>Optimized the repeater feature to enhance performance and user experience. Added support for configuring MAC address for SSIDs individually.</li>\n<li>Optimized the display of IPv6 address on the Internet page and the Client page.</li>\n<li>Optimized the MAC address setting logic to support cloning or setting random MAC addresses for each interface.</li>\n<li>Optimized the status display on the Tethering interface to make a clear distinction between 'disabled' and 'enabled but no device'.</li>\n<li>Optimized the port forwarding feature. It now has its own page within the admin panel and  can function simultaneously as DMZ. The port opening (previously on the Firewall page) has been moved to the Security page.</li>\n<li>Optimized the logic of jumping after LAN IP is modified so that users do not need to sign in again.</li>\n<li>Optimized the logic of guest network enabling. If guest Wi-Fi is disabled, guest network will also be disabled.</li>\n<li>Optimized the logic of toggle switches. When rebooting a device, the enabling status of corresponding services (such as VPN) will be set according to the status of the toggle switch.</li>\n<li>Removed the length restriction on mobile phone number in SMS sending and forwarding.</li>\n<li>Removed the option 'Force 20MHz Bandwidth For 2.4G' from the Repeater settings.</li>\n<li>Upgraded AdGuard Home to version 0.107.46.</li>\n</ul>\n<h2>Bug fixes</h2>\n<ul>\n<li>Fixed an issue where reserved IP addresses were incorrectly sorted by IP if the IP address range was large.</li>\n<li>Fixed instances where abnormal issues would occur during firmware grade when “keep settings” was selected during IPv6 mode.</li>\n<li>Fixed an issue where the reset feature would not work when Tailscale was enabled.</li>\n<li>Fixed an issue where parental controls would not properly resolve domain names using capital letters (e.g., WWW.GOOGLE.COM).</li>\n<li>Fixed an issue where manually configured routes would not work in some cases when the VPN client was in custom routing proxy mode.</li>\n<li>Fixed an issue where the cellular interface would incorrectly determine the internet status of the IPv6 protocol.</li>\n<li>Fixed an issue where the manual DNS server address in the DNS interface would be invalid after disabling AdGuard Home.</li>\n<li>Fixed an issue where the imported WireGuard profiles with multi-line AllowedIPs entries were parsed incorrectly.</li>\n<li>Fixed an issue where re-uploading an OpenVPN profile ZIP file with an additional certificate file would not overwrite the old certificate file upload the first time. (This caused some configurations provided by the VPN service providers to not update properly when manually uploaded again.)</li>\n<li>Fixed an issue where the router would not recognize USB cellular modems using the M2 EM05G model.</li>\n<li>Fixed an issue that prevented the VPN from properly following the interface connection status for failover to function when using policy-based proxy mode.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-axt1800-4.6.2-0709-1720529672.img",
+          "url": "https://fw.gl-inet.com/firmware/axt1800/release/openwrt-axt1800-4.6.2-0709-1720529672.img",
+          "sha256": "0102f878608f31e908071bc8335e754b1c70190f50d9449a2a0eb822acb9ff0a",
+          "size": 48891679,
+          "compiled": "2024-07-09 20:18:22"
+        },
+        {
+          "name": "openwrt-axt1800-4.6.2-0709-1720529672.tar",
+          "url": "https://fw.gl-inet.com/firmware/axt1800/release/openwrt-axt1800-4.6.2-0709-1720529672.tar",
+          "sha256": "a3766797f96c0982bb0f9673be02f9cac640524d2e737019bf6c7865d7c37d9a",
+          "size": 46965331,
+          "compiled": "2024-07-09 20:18:22"
+        }
+      ]
+    },
+    {
+      "model": "axt1800",
+      "type": "ROUTER",
+      "version": "4.5.16",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-03-21 23:03:45",
+      "notes_html": "<h1>V4.5.16</h1>\n<h2>Overview</h2>\n<p>This firmware release provides fixes to some bugs and security vulnerabilities.</p>\n<h2>Supported Models</h2>\n<p>GL-A1300 Slate Plus, GL-AX1800 Flint, GL-AXT1800 Slate AX, GL-MT3000 Beryl AX, GL-MT2500/GL-MT2500A Brume 2</p>\n<h2>Improvements</h2>\n<ul>\n<li>Optimized the client IP assignment policy in TAP-S2S mode when the device subnets of OpenVPN Client and OpenVPN Server were the same.</li>\n<li>Upgraded Tailscale to version 1.58.2.</li>\n</ul>\n<h2>Bug fixes</h2>\n<ul>\n<li>Fixed an issue where multiple parsed AllowedIPs were incorrect when parsing the uploaded WireGuard client configuration files.</li>\n<li>Fixed an IP conflict issue that occured when adding a client profile to WireGuard after modifying the PeerIP of the WireGuard server configuration via SSH.</li>\n<li>Fixed an issue where the router’s Tailscale service data would be forwarded through a VPN tunnel when the VPN Client global mode was enabled.</li>\n<li>Fixed an issue where inbound data from non-VPN interfaces would not trigger port forwarding rules when VPN was enabled.</li>\n<li>Fixed an issue where some devices from the TAP-S2S OpenVPN client would not display properly on the client page.</li>\n<li>Fixed an issue where the OpenVPN server certificate may be lost after rebooting the device.</li>\n<li>Fixed an issue where the address’s description field was lost after upgrading to firmware v4.5.0 from v4.4.x when the user chose to keep router settings.</li>\n<li>Fixed an issue where selecting manual mode on the MAC address page and entering the factory default MAC address on the ethernet page would result in an unsuccessful configuration even after connecting to the repeater successfully at first.</li>\n<li>Fixed an issue where the network speed limit feature was still activated after enabling network speed limit, enabling network acceleration, and rebooting the device.</li>\n<li>Fixed some known vulnerabilities.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-axt1800-4.5.16-0321-1711033518.img",
+          "url": "https://fw.gl-inet.com/firmware/axt1800/release/openwrt-axt1800-4.5.16-0321-1711033518.img",
+          "sha256": "c516a96fd52d744d64c5dc3f8d58eb3d91a419ae78bf2ed7282690c742507232",
+          "size": 50857759,
+          "compiled": "2024-03-21 23:03:45"
+        },
+        {
+          "name": "openwrt-axt1800-4.5.16-0321-1711033518.tar",
+          "url": "https://fw.gl-inet.com/firmware/axt1800/release/openwrt-axt1800-4.5.16-0321-1711033518.tar",
+          "sha256": "96d2631ec6f271949c1ac179ff972fb5f77c0e0b2a2f910709134114d7d2fdcf",
+          "size": 48816496,
+          "compiled": "2024-03-21 23:03:45"
+        }
+      ]
+    },
+    {
+      "model": "axt1800",
+      "type": "ROUTER",
+      "version": "4.5.0",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-01-23 21:13:10",
+      "notes_html": "<h1>V4.5.0</h1>\n<h2>Overview</h2>\n<p>This release version mainly enhances network security and fixes known issues with network status detection, providing users with the option to manually add languages in the language community and the option to pre-emptively experience the new version. It is compatible with Full Cone NAT and SIP ALG features found in other routers.\nOptimization, bug fixing, and vulnerability repair for more vendors are shown below.</p>\n<p>This release is available for the following models:<br />\nGL-A1300 Slate Plus<br />\nGL-AX1800 Flint<br />\nGL-AXT1800 Slate AX<br />\nGL-MT3000 Beryl AX<br />\nGL-MT2500/GL-MT2500A Brume 2<br />\nGL-X300B Collie</p>\n<h2>New features</h2>\n<ul>\n<li>Reconstructed mwan3 and renamed it as kmwan. Optimized failover and load balancing, as well as network status in various scenarios.</li>\n<li>Added the Security configuration page.</li>\n<li>Added grayscale testing design. Added RC version subscription and upgrade.</li>\n<li>Added the communityization of language packs to support manual addition.</li>\n<li>Added support for IPoE, and support for configuring VLAN ID during DHCP and static dialing.</li>\n<li>Added Full Cone NAT function.</li>\n<li>Added the SIP ALG option.</li>\n<li>Added new temperature protection setting for MTK Wi-Fi.</li>\n</ul>\n<h2>Improvements</h2>\n<ul>\n<li>Optimized the side route UI interaction and add the option to turn off the DHCP server itself.</li>\n<li>Optimized the restart process of the relay program.</li>\n<li>[Only for GL-X300B Collie] Optimized the functionality of RS485, the UI, and localization.</li>\n<li>Optimized the Tailscale mechanism.</li>\n<li>Updated language files and pull translation scripts.</li>\n</ul>\n<h2>Bug fixes</h2>\n<ul>\n<li>Fixed an issue where the interface jumped due to the incorrect change in the client's online time.</li>\n<li>Fixed an issue with the TTL settings not taking effect.</li>\n<li>Fixed an issue where scanning always indicated that it was in DFS when all interfaces were disabled.</li>\n<li>Fixed an issue of failing to enable Wi-Fi for the first time after upgrading.</li>\n<li>Fixed an issue of failing to connect to the AP due to a failure to parse IE_HT_CAP.</li>\n</ul>\n<h2>Vulnerability fixes</h2>\n<ul>\n<li>Fixed a vulnerability that allowed arbitrary upload files to be created or modified through the API. (CVE-2023-47464)</li>\n<li>Fixed an unauthorized remote code inclusion vulnerability in the webDAV file server. (CVE-2023-47463)</li>\n<li>Fixed an issue of bypassing Nginx authentication through a Lua string pattern matching vulnerability. (CVE-2023-50919)</li>\n<li>Fixed an issue where users bypassed authentication or access control measures by assigning the same session ID each time they restarted. (CVE-2023-50920)</li>\n<li>Fixed an issue where calling the add_user interface in the system module could allow root access. (CVE-2023-50921)</li>\n<li>Fixed a vulnerability that allowed arbitrary shell commands to be executed through carefully crafted package names. (CVE-2023-46454)</li>\n<li>Fixed a path traversal vulnerability in the OpenVPN client file upload, which could lead to arbitrary file writes. (CVE-2023-46455, CVE-2023-46456)</li>\n<li>Fixed a vulnerability that allowed an attacker who stole the AdminToken cookie to upload a crontab-formatted file to a specific directory and wait for it to execute, thereby executing arbitrary code. (CVE-2023-50922)</li>\n<li>Fixed an injection vulnerability in the gl_system_log and gl_crash_log interface in the logread module, which allows arbitrary shell commands to be executed via JSON parameters. (CVE-2023-50445)</li>\n<li>Fixed an injection vulnerability in the upgrade_online interface of the upgrade module, which allowed arbitrary shell commands to be executed through JSON parameters. (CVE-2023-50445)</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-axt1800-4.5.0-0123-1706015685.img",
+          "url": "https://fw.gl-inet.com/firmware/axt1800/release/openwrt-axt1800-4.5.0-0123-1706015685.img",
+          "sha256": "99eba427a33b1200fa9c479c8a4584af4d0b08f24363d8efbb29d66160a52ff2",
+          "size": 49415967,
+          "compiled": "2024-01-23 21:13:10"
+        },
+        {
+          "name": "openwrt-axt1800-4.5.0-0123-1706015685.tar",
+          "url": "https://fw.gl-inet.com/firmware/axt1800/release/openwrt-axt1800-4.5.0-0123-1706015685.tar",
+          "sha256": "dd59b3e6b4e8e5b5bdf56266152ea847433bb11a60dbced77c68780610b37105",
+          "size": 47507619,
+          "compiled": "2024-01-23 21:13:10"
+        }
+      ]
+    },
+    {
+      "model": "axt1800",
+      "type": "ROUTER",
+      "version": "4.4.6",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2023-09-08 15:22:24",
+      "notes_html": "<h1>V4.4.6 - Sep 8,2023</h1>\n<h2>VPN</h2>\n<ul>\n<li>Fixed the problem that the OpenVPN client cannot access the Internet after dialing up, either by rebooting the router or by restarting the feature.</li>\n</ul>\n<h2>WireGuard</h2>\n<ul>\n<li>Fixed the problem that WireGuard client gets error 'Error: inet6 prefix is expected rather than' when connecting to server.</li>\n<li>Fixed the problem that the WireGuard client of the device under test does not disconnect after the WireGuard server of the device accompanying the test is shut down, and keeps showing the connection status.</li>\n</ul>\n<h2>Repeater</h2>\n<ul>\n<li>Fixed the problem that the wireless network connection is abnormal after the router repeater DFS channel.</li>\n</ul>\n<h2>Tailscale</h2>\n<ul>\n<li>Fixed the problem that when using PPPoE dialup, the Internet cannot be accessed when tailscale is enabled.</li>\n<li>Fixed the problem that the Good Cloud platform fails to connect when Tailscale is enabled.</li>\n</ul>\n<h2>Clients</h2>\n<ul>\n<li>Fixed the problem that the black/white list function is not compatible with the old version of blacklist.</li>\n</ul>\n<h2>Upgrade</h2>\n<ul>\n<li>Fixed the problem that online upgrade reports error '-4,fetch firmware name fail: network unreachable'.</li>\n</ul>\n<h2>DDNS</h2>\n<ul>\n<li>Fixed the problem that all TCP ports are opened when DDNS is enabled to allow http/https access in reserved configurations.</li>\n</ul>\n<h2>LAN</h2>\n<ul>\n<li>Fixed the problem that br-lan occasionally hangs when changing LAN IP.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-axt1800-4.4.6-0908-1694157838.img",
+          "url": "https://fw.gl-inet.com/firmware/axt1800/release/openwrt-axt1800-4.4.6-0908-1694157838.img",
+          "sha256": "57c909834036f24260da9264e075f02cbcd1892338b0272db9bebc8117ad2b52",
+          "size": 61736735,
+          "compiled": "2023-09-08 15:22:24"
+        },
+        {
+          "name": "openwrt-axt1800-4.4.6-0908-1694157838.tar",
+          "url": "https://fw.gl-inet.com/firmware/axt1800/release/openwrt-axt1800-4.4.6-0908-1694157838.tar",
+          "sha256": "32e32e90a68003b722d23b6955cb2a678445d188f47a5de926860e3e3f080487",
+          "size": 59404146,
+          "compiled": "2023-09-08 15:22:24"
+        }
+      ]
+    },
+    {
+      "model": "axt1800",
+      "type": "ROUTER",
+      "version": "4.2.3",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2023-07-06 16:07:33",
+      "notes_html": "<h2>Bug Fixes</h2>\n<p>Fixed the problem that after the MT3000 relays the 160M Hz hotspot, the AP becomes 20M.<br>\nFixed the problem that the AX/AXT1800 cannot access the AP itself after relaying the DFS 140 channel.<br>\nFixed the problem that parental control cannot block blacklist websites in newer browsers.<br>\nFixed the externder working mode, the superior cannot ping the subordinate.<br>\nFixed the problem that openvpn port forwarding fails after the reserved configuration is upgraded.<br>\nFix the problem that mqtt cannot report SSID.<br>\nFixed the problem that ddns occasional interface return error.<br>\nFixed The relay cannot connect to Huawei TC7102 160MHz 5GWiFi.<br>\nFix single sim card slot does not return dual sim card slot information.<br>\nFixed the problem that after the adguardhome function is turned on on the A1300 and the adguardhome is turned off, the visitor has no network.<br>\nFixed the problem that Openvpn Server and wireguard Server shut down remote access to the LAN subnet, but the Openvpn and wireguard clients can still access the IP address of the PC on the LAN side of the server.<br>\nFixed the AP bridge mode, the bridge is not successful. The address assigned by the superior cannot be obtained.<br>\nSupport-EM160R-EM060K-EM120K-RM520N-modem.<br>\nFixed the problem that A1300 cannot recognize USB3.0 external modem.<br>\nFixed the problem of abnormal equipment caused by the time zone or 160M bandwidth issued by the GoodCloud.<br>\nCorrect the display problem of the LED light in the unconnected network mode.<br>\nFixed the problem of unsuccessful dialing using external modem, QMI and QCM protocol dialing.<br>\nRoll back MTK SDK from v7.6.7.0 to v7.6.6.1.<br></p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-axt1800-4.2.3-0706-1688630948.img",
+          "url": "https://fw.gl-inet.com/firmware/axt1800/release/openwrt-axt1800-4.2.3-0706-1688630948.img",
+          "sha256": "a2793d1fe268fd7baf41a40099a05b299c5e0ea7127ce84ad3c400eb84242ec6",
+          "size": 61736735,
+          "compiled": "2023-07-06 16:07:33"
+        },
+        {
+          "name": "openwrt-axt1800-4.2.3-0706-1688630948.tar",
+          "url": "https://fw.gl-inet.com/firmware/axt1800/release/openwrt-axt1800-4.2.3-0706-1688630948.tar",
+          "sha256": "4911ff9688ba170cb8f3d6d0d16d869bae857581820fbf9bcbb9c5ba02119569",
+          "size": 59373801,
+          "compiled": "2023-07-06 16:07:33"
+        }
+      ]
+    },
+    {
+      "model": "axt1800",
+      "type": "ROUTER",
+      "version": "4.2.1",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2023-04-14 22:33:55",
+      "notes_html": "<h2>Optimizations</h2>\n<p>Disabled nginx access logs.<br>\nOptimized the MWAN3 online detection threshold.<br>\nOptimized the synchronization of configuration files in abnormal situations.<br>\nOptimized the repeater scan time of GL-MT3000.<br></p>\n<h2>Software Upgrade</h2>\n<p>Upgraded AdguardHome to V0.107.26.<br></p>\n<h2>Bug Fixes</h2>\n<p>Fixed a problem where the WiFi configuration page showed unavailable channel options.<br>\nFixed a problem where NordVPN could not resolve DNS after keeping settings upgrade.<br>\nFixed a problem where GL-MT3000 failed to recognize USB3.0 modem.<br>\nFixed a problem where the IPV6 rate limiting does not take effect.<br>\nFixed a problem where GL-MT3000 failed to repeat to iPhone 13 and TP-LINK ACR700.<br>\nFixed a memory leak problem in GL-MT3000 when using QCM protocol.<br>\nFixed a probabilistic issue where GL-MT3000 could not apply OpenVPN username and password.<br>\nFixed switch button not taking effect when parental control is enabled on GL-A1300.<br>\nFixed a BUG where clients could not access the internet after failover.<br></p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-axt1800-4.2.1-0414-1681482936.img",
+          "url": "https://fw.gl-inet.com/firmware/axt1800/release/openwrt-axt1800-4.2.1-0414-1681482936.img",
+          "sha256": "11a2cceb95fc5530608ed9c58426cc07fce318ce2c34ab9cb9c84c334d0dc4eb",
+          "size": 61736735,
+          "compiled": "2023-04-14 22:33:55"
+        },
+        {
+          "name": "openwrt-axt1800-4.2.1-0414-1681482936.tar",
+          "url": "https://fw.gl-inet.com/firmware/axt1800/release/openwrt-axt1800-4.2.1-0414-1681482936.tar",
+          "sha256": "4d50428028b63b35dbc039d0069c56a57ec8747380e9ae9cc4cd57bfa874c7a4",
+          "size": 59373123,
+          "compiled": "2023-04-14 22:33:55"
+        }
+      ]
+    },
+    {
+      "model": "axt1800",
+      "type": "ROUTER",
+      "version": "4.2.0",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2023-03-10 00:52:51",
+      "notes_html": "<h2>Language</h2>\n<p>Added German language.<br></p>\n<h2>New feature</h2>\n<p>Added Parental Control feature.<br>\nAdded Zerotier feature.<br>\nAdded Tailscale feature.<br>\nAdded Clear Traffic Statistics button for in client page.<br>\nAdded DHCP Gateway option for LAN.<br>\nAdded SSID Visibility option for guest Wi-Fi.<br>\nAdded support for GoodCloud alerts when new clients join.<br>\nAdded support for comments for domain and IP profiles in VPN policy.<br></p>\n<h2>Optimization</h2>\n<p>Improved IPv6 LAN Mode options. Separates the native and passthrough modes.<br>\nImproved the results and hints of the DDNS test.<br>\nImproved drop-in gateway feature with DHCP-based solution to increase stability.<br>\nImproved LED lighting logic to ensure consistency with the UI.<br>\nImproved interaction for MAC address cloning.<br>\nImproved networking status alerts in Internet page.<br>\nImproved interface tracking settings description for Multi-WAN.<br>\nImproved login page with automatic focus to password input box.<br>\nImproved VPN client configuration file view with files sorted by name.<br>\nImproved the switch name in the VPN global options for whether the GL.iNet service uses VPN or not.<br>\nImproved the interaction of set read-only users to read-write users in network storage.<br>\nImproved ADGuard Home feature to support seeing which client the request is coming from.<br></p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-axt1800-4.2.0-0310-1678380848.img",
+          "url": "https://fw.gl-inet.com/firmware/axt1800/release/openwrt-axt1800-4.2.0-0310-1678380848.img",
+          "sha256": "0112ba93ff1be23ffb0783088d24c3e587e388e6fac3e05ed7374b113e788f98",
+          "size": 63178527,
+          "compiled": "2023-03-10 00:52:51"
+        },
+        {
+          "name": "openwrt-axt1800-4.2.0-0310-1678380848.tar",
+          "url": "https://fw.gl-inet.com/firmware/axt1800/release/openwrt-axt1800-4.2.0-0310-1678380848.tar",
+          "sha256": "425b33d921ccf12aa9160546c7823486346db2e833f52bef698bb5c2cf5ca327",
+          "size": 60827468,
+          "compiled": "2023-03-10 00:52:51"
+        }
+      ]
+    },
+    {
+      "model": "axt1800",
+      "type": "ROUTER",
+      "version": "4.1.0",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2022-11-16 16:39:51",
+      "notes_html": "<h2>Clients</h2>\n<p>Add device type and name modification feature<br>\nAdd device list sorting feature<br>\nOptimize the speed display to show the average speed of the last 3 minutes<br></p>\n<h2>Internet</h2>\n<p>Add VLAN ID setting entry in PPPoE mode<br>\nFix unplugging the cable in Static mode will reset the static IP Settings<br>\nAdd support for EM160R/EM060k/EM120K/RM520N modems<br></p>\n<h2>Network Storage</h2>\n<p>Add quick setup share feature<br>\nFix the WAN interface not getting the address due to network storage<br>\nAdd support for exFAT.<br></p>\n<h2>GoodCloud</h2>\n<p>Fix multiple MQTT processes appearing<br>\nFix router cannot refresh the binding information after GoodCloud is bound<br>\nFix RTTY cannot connect<br></p>\n<h2>Network</h2>\n<p>Add Multi-WAN feature<br>\nAdd IGMP Snooping feature<br>\nFix DDNS not working in Bridge/AP/Extender/WDS mode<br>\nFix the Extender mode does not work when Override DNS Settings for All Clients is enabled.<br>\nFix WDS mode not working when WAN port is used as LAN port<br>\nFix the WAN/LAN mode of WAN port can not be switched in MAC Clone status<br>\nFix Wi-Fi exception after modifying the LAN IP<br>\nFix for IPv6 settings being lost when upgrading firmware with kept settings<br></p>\n<h2>Nginx</h2>\n<p>Fix Nginx memory leak<br></p>\n<h2>Repeater</h2>\n<p>Fix issue to ensure that deleting saved Wi-Fis does not cause crash<br>\nFix for repeating Wi-Fi with WPA2 EAP will fail<br>\nAdd error message that repeating fails due to MAC Clone<br>\nFix repeater fails to connect with an incorrect password message after router reboot<br>\nFix repeater fails to connect to DFS wifi<br></p>\n<h2>System</h2>\n<p>Add Overview feature<br>\nAdd Scheduled Tasks feature<br>\nAdd reminder dialog for new version upgrade<br>\nAdd fan start-up temperature threshold setting<br>\nFix web logout exception after synchronization timezone<br></p>\n<h2>UI</h2>\n<p>Optimize the structure of the side feature menu bar<br>\nFix the occasional error message<br></p>\n<h2>VPN</h2>\n<p>Add Tor feature<br>\nOptimize the display of the proxy mode switch button to make it more eye-catching<br>\nAdded a wizard to setup VPN Client<br>\nAdd the start VPN button to the list of configuration files on the VPN Client page<br>\nAdd the restriction rule to prevent the upload of OpenVPN configuration files with different encryption methods to the same group<br>\nFix uploading larger zip files that would fail<br>\nAdd a limit on the number of configuration files within an upload zip file, not more than 1000 per zip file<br>\nFix the failure to add the same routing rule as the deleted one<br>\nAdd error message for failure to decompress uploaded files<br></p>\n<h2>Wireless</h2>\n<p>Fix occasional non-broadcast of Guest Wi-Fi after router reboot<br>\nFix incorrect display of Guest Wi-Fi in Bridge/AP/Extender/WDS mode<br>\nFix memory leaks<br>\nFix Guest Wi-Fi will fail when repeating<br></p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-axt1800-4.1.0-1116-1668588068.img",
+          "url": "https://fw.gl-inet.com/firmware/axt1800/release/openwrt-axt1800-4.1.0-1116-1668588068.img",
+          "sha256": "494e76609273913b9f9c811071dc6d5740911cbef4b0b998d457c53ddb081e55",
+          "size": 54003487,
+          "compiled": "2022-11-16 16:39:51"
+        },
+        {
+          "name": "openwrt-axt1800-4.1.0-1116-1668588068.tar",
+          "url": "https://fw.gl-inet.com/firmware/axt1800/release/openwrt-axt1800-4.1.0-1116-1668588068.tar",
+          "sha256": "d152cddffee821355613ba6a0db074d9b686f128e7ef6a5d65a1952e1942b655",
+          "size": 51961046,
+          "compiled": "2022-11-16 16:39:51"
+        }
+      ]
+    },
+    {
+      "model": "axt1800",
+      "type": "ROUTER",
+      "version": "4.0.3",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2022-08-31 18:34:48",
+      "notes_html": "<h2>Optimize:</h2>\n<p>Adjust the fan startup temperature to 75 °C<br></p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-axt1800-4.0.3-0831-1661942088.img",
+          "url": "https://fw.gl-inet.com/firmware/axt1800/release/openwrt-axt1800-4.0.3-0831-1661942088.img",
+          "sha256": "3a72d3db1743e78b002fb8f0228d8f41f0ded8ed310679f2eaee8717bf53ae4c",
+          "size": 51644191,
+          "compiled": "2022-08-31 18:34:48"
+        },
+        {
+          "name": "openwrt-axt1800-4.0.3-0831-1661942088.tar",
+          "url": "https://fw.gl-inet.com/firmware/axt1800/release/openwrt-axt1800-4.0.3-0831-1661942088.tar",
+          "sha256": "95371806941e6b6eecfc447db41414e741b70c217027ca129f752853ab9d4b32",
+          "size": 49592938,
+          "compiled": "2022-08-31 18:34:48"
+        }
+      ]
+    },
+    {
+      "model": "axt1800",
+      "type": "ROUTER",
+      "version": "4.0.2",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2022-08-17 11:55:48",
+      "notes_html": "<h2>System settings</h2>\n<ol>\n<li>Set the fan startup temperature to 85°C<br></li>\n</ol>\n<h2>BUG fix</h2>\n<ol>\n<li>Fix the problem that the VPN Dashboard breaks when using some profiles.<br></li>\n<li>Fix the problem  that the wireless power could not be modified in some cases.<br></li>\n<li>Fix the problem that the 5G channel cannot be set to 149-165.<br></li>\n<li>Rectify the error of collecting statistics about the size of network storage files.<br></li>\n<li>Fix the problem that glinet management page cannot be accessed after luci plug-in is installed.<br></li>\n<li>Fix unauthorized access via RTTY.<br></li>\n<li>Fix the problem that some SD cards cannot be identified.<br></li>\n<li>Fix the problem that DHCP cannot work when the name is set to empty in static IP binding.<br></li>\n<li>Fix the problem that MAC Clone does not support manual input.<br></li>\n<li>Fix the identification error of cert and key file paths when uploading OVPN configuration.<br></li>\n<li>Fix the problem that the 2.4G wifi cannot be set to 11b/g/n/ax mode.<br></li>\n<li>Fix duplicate SSID in repeater scan list.<br></li>\n<li>Fix the nginx file handle leak.<br></li>\n<li>Fix the problem that the device cannot access the internet when it is restored from bridge mode to routing mode by using the Reset button.<br></li>\n<li>Fix the problem that the WIFI crash when connected to 160M hotspot.<br></li>\n<li>Fix the problem that the DNS exception caused by the VPN policy.<br></li>\n</ol>\n<h2>New features</h2>\n<ol>\n<li>LUCI supports Chinese by default.<br></li>\n<li>Supports IPV6 DDNS.<br></li>\n<li>Support Drop-in gateway mode.<br></li>\n<li>WIFI supports non-AX mode.<br></li>\n</ol>\n<h2>Software Upgrade</h2>\n<ol>\n<li>Upgraded AdguardHome to V0.107.8<br></li>\n</ol>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-axt1800-4.0.2-0817-1660708548.img",
+          "url": "https://fw.gl-inet.com/firmware/axt1800/release/openwrt-axt1800-4.0.2-0817-1660708548.img",
+          "sha256": "3e169e427b28be60d0b2a135c8271323d51aef6006433478e67ab870d2ec2de0",
+          "size": 51644191,
+          "compiled": "2022-08-17 11:55:48"
+        },
+        {
+          "name": "openwrt-axt1800-4.0.2-0817-1660708548.tar",
+          "url": "https://fw.gl-inet.com/firmware/axt1800/release/openwrt-axt1800-4.0.2-0817-1660708548.tar",
+          "sha256": "3014d3aa07df67d349823dd5757643cf28bedb84986d5fa76ba0db7a81ce8183",
+          "size": 49604589,
+          "compiled": "2022-08-17 11:55:48"
+        }
+      ]
+    },
+    {
+      "model": "axt1800",
+      "type": "ROUTER",
+      "version": "4.0.0",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2022-06-03 19:16:38",
+      "notes_html": "",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-axt1800-4.0.0-0603-1654254998.img",
+          "url": "https://fw.gl-inet.com/firmware/axt1800/release/openwrt-axt1800-4.0.0-0603-1654254998.img",
+          "sha256": "d3e7f4cad4557f5ab9c110a7e249d8ecabab69f46f4f99ac18912a710163de2b",
+          "size": 50857759,
+          "compiled": "2022-06-03 19:16:38"
+        },
+        {
+          "name": "openwrt-axt1800-4.0.0-0603-1654254998.tar",
+          "url": "https://fw.gl-inet.com/firmware/axt1800/release/openwrt-axt1800-4.0.0-0603-1654254998.tar",
+          "sha256": "9643593d3d5d9f7c93589eee7391e8dfe053d303980470ce6572cb0e1b1dab0f",
+          "size": 48917407,
+          "compiled": "2022-06-03 19:16:38"
+        }
+      ]
+    }
+  ]
+}

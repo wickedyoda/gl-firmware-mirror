@@ -1,0 +1,45 @@
+{
+  "code": "s20ble",
+  "name": "GL-S20 (BLE Firmware)",
+  "type": "IOT",
+  "versions": [
+    {
+      "model": "s20ble",
+      "type": "IOT",
+      "version": "1.1.0",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2025-07-02 14:12:33",
+      "notes_html": "<h1>V1.1.0</h1>\n<h2>Overview</h2>\n<p>This version mainly adds the function of Bluetooth and reporting data, fixes the known network connection problem, provides the option of Bluetooth scanning and filtering repeatedly, and the function of reporting data in CBOR format.</p>\n<h2>New features</h2>\n<ul>\n<li>Add duplicate filter function.</li>\n<li>Add report CBOR data format.</li>\n<li>Add basic information function of reporting device.</li>\n<li>Add MQTT advanced configuration options</li>\n</ul>\n<p>##Bug fixes</p>\n<ul>\n<li>Fix stop wifi case problem when connecting wifi ap.</li>\n<li>Fix Trigger button delay problem.</li>\n<li>Fix led display problem.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "s20ble-1.1.0-1008.tar",
+          "url": "https://fw.gl-inet.com/firmware/s20ble/release/s20ble-1.1.0-1008.tar",
+          "sha256": "1409f23fb22ddbe639ae38c4c6d6643bb6e0f40a62435cb5c698128aa3740a73",
+          "size": 17582080,
+          "compiled": "2025-07-02 14:12:33"
+        }
+      ]
+    },
+    {
+      "model": "s20ble",
+      "type": "IOT",
+      "version": "1.0.0",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2025-07-02 14:12:31",
+      "notes_html": "<h1>V1.0.0-R3 - July 15,2024</h1>\n<h2>Features</h2>\n<ul>\n<li>\n<ol>\n<li>Basic network features\na. DHCP/static protocols\nb. IPv4/IPv6\nc. Failover feature</li>\n</ol>\n</li>\n</ul>\n<ol start=\"2\">\n<li>BLE features\na.Support scan Legacy advertising packets\nb.Support scan extended advertising packets\nc.Support scan periodic advertising packets</li>\n<li>System features\na. System overview\nb. Time zone/NTP server configuration\nc. Firmware upgrade\nd. Log\ne. Reboot\nf. System backup and restore\ng. Change admin password\nh. Reset the firmware</li>\n</ol>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "s20ble-1.0.0-0715.tar",
+          "url": "https://fw.gl-inet.com/firmware/s20ble/release/s20ble-1.0.0-0715.tar",
+          "sha256": "c65187640f23fb9836a85d6ae1155e96fff9fa3ef73d04e2f1ed15af5a2430d3",
+          "size": 17570304,
+          "compiled": "2025-07-02 14:12:31"
+        }
+      ]
+    }
+  ]
+}

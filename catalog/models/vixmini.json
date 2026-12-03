@@ -1,0 +1,64 @@
+{
+  "code": "vixmini",
+  "name": "VIXMINI",
+  "type": "ROUTER",
+  "versions": [
+    {
+      "model": "vixmini",
+      "type": "ROUTER",
+      "version": "3.027",
+      "stage": "TESTING",
+      "channel": "testing",
+      "released": "2025-07-02 14:12:41",
+      "notes_html": "",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-vixmini-3.027-0826.bin",
+          "url": "https://fw.gl-inet.com/firmware/vixmini/testing/openwrt-vixmini-3.027-0826.bin",
+          "sha256": "d2ecf3c0a5dd7ea2a3a988bc2c7b26f9ed50018cce0b7b5f49902fc945760aaf",
+          "size": 7078060,
+          "compiled": "2025-07-02 14:12:41"
+        }
+      ]
+    },
+    {
+      "model": "vixmini",
+      "type": "ROUTER",
+      "version": "3.003",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2025-07-02 14:12:40",
+      "notes_html": "",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-vixmini-3.003.bin",
+          "url": "https://fw.gl-inet.com/firmware/vixmini/release/openwrt-vixmini-3.003.bin",
+          "sha256": "27941b7765a1bee687e24408dd6a425d4c2aaa421c9a5a0d37c697abedad9afe",
+          "size": 6815916,
+          "compiled": "2025-07-02 14:12:40"
+        }
+      ]
+    },
+    {
+      "model": "vixmini",
+      "type": "ROUTER",
+      "version": "3.0",
+      "stage": "CLEAN",
+      "channel": "clean",
+      "released": "2025-07-02 14:12:40",
+      "notes_html": "",
+      "partner": null,
+      "files": [
+        {
+          "name": "vixmini-3.0-1011_clean.bin",
+          "url": "https://fw.gl-inet.com/firmware/vixmini/clean/vixmini-3.0-1011_clean.bin",
+          "sha256": "0a7b15cae36b163a3650e775cfc32e1ea753b7f2ac8bb3d473c770d5db5496ca",
+          "size": 3932332,
+          "compiled": "2025-07-02 14:12:40"
+        }
+      ]
+    }
+  ]
+}

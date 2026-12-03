@@ -1,0 +1,23 @@
+# Generated site and downloaded firmware — never commit these
+dist/
+files/
+*.part
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node / wrangler
+node_modules/
+.wrangler/
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store

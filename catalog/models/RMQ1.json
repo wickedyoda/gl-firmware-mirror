@@ -1,0 +1,104 @@
+{
+  "code": "RMQ1",
+  "name": "GL-RMQ1 Comet Q",
+  "type": "KVM",
+  "versions": [
+    {
+      "model": "RMQ1",
+      "type": "KVM",
+      "version": "1.10.1",
+      "stage": "TESTING",
+      "channel": "testing",
+      "released": "2026-11-26 10:18:13",
+      "notes_html": "<h2>New Features</h2>\n<ul>\n<li>Added Data Dashboard to monitor latency, jitter, and other real-time metrics.</li>\n<li>Added USB Device Manager for centralized management of USB emulation devices.</li>\n<li>Added a Settings Center with expanded customization options, including fullscreen toolbar preferences.</li>\n<li>Added a Caps Lock status indicator for the controlled device.</li>\n<li>Support connecting to hidden WiFi networks via on-screen GUI WiFi presets.</li>\n<li>Support remote control of OnePlus 9R phones.</li>\n<li>Added NetBird support.</li>\n<li>Added WireGuard driver and tools support.</li>\n</ul>\n<h2>Improvements</h2>\n<ul>\n<li>Enhance firmware upgrade security.</li>\n<li>Strengthened password policy (minimum 10 characters with at least two character types)to enhance security.</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed vulnerability vdb-submit-1112986 and hardened rtty security.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "SF-RMQ1-1.10.1-1124-1795517611.swu",
+          "url": "https://fw.gl-inet.com/kvm/rmq1/testing/SF-RMQ1-1.10.1-1124-1795517611.swu",
+          "sha256": "dc8af32700fc7d71201bd7bd3e086950cf3d4f206d3771dd603dc9c35785c92f",
+          "size": 137607168,
+          "compiled": "2026-11-24 18:53:31"
+        }
+      ]
+    },
+    {
+      "model": "RMQ1",
+      "type": "KVM",
+      "version": "1.8.7",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-11-24 08:47:43",
+      "notes_html": "<ul>\n<li>Fixed vulnerability vdb-submit-1112986 and hardened rtty security.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "glkvm-RMQ1-nand-1.8.7-1122-1795337617.axp",
+          "url": "https://fw.gl-inet.com/kvm/rmq1/release/glkvm-RMQ1-nand-1.8.7-1122-1795337617.axp",
+          "sha256": "59912dc806e8432c5d7831b8e710446ca386095572aa32b28ffed5758cb7e066",
+          "size": 119659448,
+          "compiled": "2026-11-22 16:53:37"
+        },
+        {
+          "name": "glkvm-RMQ1-nand-1.8.7-1122-1795337617.swu",
+          "url": "https://fw.gl-inet.com/kvm/rmq1/release/glkvm-RMQ1-nand-1.8.7-1122-1795337617.swu",
+          "sha256": "3ac361400b3a3af29df22ebff9c344a62d57722fcb21bafd5a427e1e48aeed3e",
+          "size": 134191104,
+          "compiled": "2026-11-22 16:53:37"
+        }
+      ]
+    },
+    {
+      "model": "RMQ1",
+      "type": "KVM",
+      "version": "1.8.5",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-09-18 12:13:58",
+      "notes_html": "<h2>Improvements</h2>\n<ul>\n<li>Optimize WebUI onboarding guidance</li>\n<li>Enhance firmware upgrade security</li>\n<li>Improve Wi-Fi connection stability</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fix failure to connect to Wi-Fi networks with SSID starting with DIRECT-</li>\n<li>Fix NTP time synchronization issue</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "glkvm-RMQ1-nand-1.8.5-0914-1789347320.axp",
+          "url": "https://fw.gl-inet.com/kvm/rmq1/release/glkvm-RMQ1-nand-1.8.5-0914-1789347320.axp",
+          "sha256": "7ae20f04919cb34823505c130bf607e2fff31c66109cc1711e36a5b54b360073",
+          "size": 120340081,
+          "compiled": "2026-09-14 08:55:20"
+        },
+        {
+          "name": "glkvm-RMQ1-nand-1.8.5-0914-1789347320.swu",
+          "url": "https://fw.gl-inet.com/kvm/rmq1/release/glkvm-RMQ1-nand-1.8.5-0914-1789347320.swu",
+          "sha256": "0be2c4e6b82faef17e1e64f910a04098d480ffee9c6d0df5247e25b61e4cfda1",
+          "size": 134976512,
+          "compiled": "2026-09-14 08:55:20"
+        }
+      ]
+    },
+    {
+      "model": "RMQ1",
+      "type": "KVM",
+      "version": "1.8.1",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-07-13 14:26:25",
+      "notes_html": "",
+      "partner": null,
+      "files": [
+        {
+          "name": "glkvm-RMQ1-nand-1.8.1-0704-1783136050.axp",
+          "url": "https://fw.gl-inet.com/kvm/rmq1/release/glkvm-RMQ1-nand-1.8.1-0704-1783136050.axp",
+          "sha256": "4668c7d5bfa4d29331b3fe4cf6a3d3346a4d5a18bbdb6048699e7ef3bca4b8da",
+          "size": 120311501,
+          "compiled": "2026-07-04 11:34:10"
+        },
+        {
+          "name": "glkvm-RMQ1-nand-1.8.1-0704-1783136050.swu",
+          "url": "https://fw.gl-inet.com/kvm/rmq1/release/glkvm-RMQ1-nand-1.8.1-0704-1783136050.swu",
+          "sha256": "2b33c32c164308a758f8e79cdc5e328278317831b878c1afdb682286a3fe3bd6",
+          "size": 134968320,
+          "compiled": "2026-07-04 11:34:10"
+        }
+      ]
+    }
+  ]
+}

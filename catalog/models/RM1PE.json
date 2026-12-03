@@ -1,0 +1,140 @@
+{
+  "code": "RM1PE",
+  "name": "GL-RM1PE Comet PoE",
+  "type": "KVM",
+  "versions": [
+    {
+      "model": "RM1PE",
+      "type": "KVM",
+      "version": "1.10.3",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-11-24 08:42:56",
+      "notes_html": "<ul>\n<li>Fixed vulnerability vdb-submit-1112986 and hardened rtty security.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "glkvm-RM1PE-1.10.3-1122-1795345153.img",
+          "url": "https://fw.gl-inet.com/kvm/rm1pe/release/glkvm-RM1PE-1.10.3-1122-1795345153.img",
+          "sha256": "9e462a3d6356a367f906000e79698e0d75baf0c3641e4ff8b4d3173f1e4f0980",
+          "size": 259447434,
+          "compiled": "2026-11-22 18:59:13"
+        }
+      ]
+    },
+    {
+      "model": "RM1PE",
+      "type": "KVM",
+      "version": "1.10.1",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-09-15 18:38:47",
+      "notes_html": "<h2>New Features</h2>\n<ul>\n<li>\n<p>Added two-way video support.</p>\n</li>\n<li>\n<p>Added WebRTC (Native) mode, powered by the Google WebRTC Library for improved streaming performance.</p>\n</li>\n<li>\n<p>Added Data Dashboard to monitor latency, jitter, and other real-time metrics.</p>\n</li>\n<li>\n<p>Added USB Device Manager for centralized management of USB emulation devices.</p>\n</li>\n<li>\n<p>Added a Settings Center with expanded customization options, including fullscreen toolbar preferences.</p>\n</li>\n</ul>\n<h2>Improvements</h2>\n<ul>\n<li>\n<p>Improved device startup speed.</p>\n</li>\n<li>\n<p>Strengthened password policy (minimum 10 characters with at least two character types)to enhance security</p>\n</li>\n<li>\n<p>Added HID support in WebRTC mode for lower keyboard and mouse latency over P2P connections.</p>\n</li>\n<li>\n<p>Added a Caps Lock status indicator for the controlled device.</p>\n</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>\n<p>Fixed microphone crackling reported by some users.</p>\n</li>\n<li>\n<p>Fixed an intermittent bug causing microphone unresponsiveness.</p>\n</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "glkvm-RM1PE-1.10.1-0914-1789367934.img",
+          "url": "https://fw.gl-inet.com/kvm/rm1pe/release/glkvm-RM1PE-1.10.1-0914-1789367934.img",
+          "sha256": "6271b69f0581b4a547ea5066038f298b525c670859a56a1e90bfcc10217bfd7a",
+          "size": 256473738,
+          "compiled": "2026-09-14 14:38:54"
+        }
+      ]
+    },
+    {
+      "model": "RM1PE",
+      "type": "KVM",
+      "version": "1.9.1",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-05-12 11:17:06",
+      "notes_html": "<h2>New Features</h2>\n<ul>\n<li>\n<p>Delay mode configuration: Users can customize the device's delay mode.</p>\n</li>\n<li>\n<p>Language support: Added Japanese language support.</p>\n</li>\n<li>\n<p>Function expansion: Added support for the third-party feature Netbird.</p>\n</li>\n<li>\n<p>Mouse operation optimization: Added an option to swap left and right mouse buttons.</p>\n</li>\n<li>\n<p>Beta Program: Users can now join the beta program to test upcoming firmware features.</p>\n</li>\n<li>\n<p>OCR function: Added automatic text recognition, limited to certain languages.</p>\n</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>ZeroTier connection: Fixed the issue where the device could not be accessed in certain cases when ZeroTier was enabled.</li>\n</ul>\n<h2>Optimizations</h2>\n<ul>\n<li>\n<p>Connection stability: Improved the issue where disconnections might occur during long-session access via the GLKVM app or glkvm.com.</p>\n</li>\n<li>\n<p>Timezone settings: Allow timezone configuration by city.</p>\n</li>\n<li>\n<p>Login security: Adjusted login token validity from permanent to 12 hours after remote session ends.</p>\n</li>\n<li>\n<p>Virtual device toggle: Device restart is no longer required when enabling or disabling virtual media and related functions; MSD is now disabled by default and requires manual activation.</p>\n</li>\n<li>\n<p>Log security: Added sensitive data masking for system logs.</p>\n</li>\n<li>\n<p>Screen corruption fix: Fixed an issue where screen corruption might occur when using the maximum bitrate with WebRTC FEC (Pion).</p>\n</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "glkvm-RM1PE-1.9.1-0511-1778462383.img",
+          "url": "https://fw.gl-inet.com/kvm/rm1pe/release/glkvm-RM1PE-1.9.1-0511-1778462383.img",
+          "sha256": "947d06b356998dc82588ee6a0c4eb29b643fe054a357b12cbb21a3e02b249a8c",
+          "size": 307581578,
+          "compiled": "2026-05-11 09:19:43"
+        }
+      ]
+    },
+    {
+      "model": "RM1PE",
+      "type": "KVM",
+      "version": "1.8.2",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-03-20 17:44:49",
+      "notes_html": "<h2>New Features</h2>\n<ul>\n<li>EDID Compatibility: Added two EDID configurations (1600x900 and 1080P@120Hz) to improve compatibility with display devices.</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li><p>Resolution Compatibility: For devices that do not support the 1680x1050 resolution, the system will automatically fall back to 1680x1048.</p></li>\n<li><p>Audio Quality: Fixed issues with poor microphone sound quality and intermittent speaker audio.</p></li>\n<li><p>Display Artifact: Resolved occasional minor screen artifacts when switching resolutions.</p></li>\n<li><p>Time Synchronization: Fixed a bug where NTP time synchronization failed to be triggered after Ethernet hot-plug.</p></li>\n<li><p>Startup Speed: Fixed slow service startup in offline environments, reducing boot time.</p></li>\n<li><p>Fixed network issues: Optimized the NIC autonegotiation mechanism to resolve the issue where the system could not automatically switch to 100 Mbps speed in specific environments, improving network stability.</p></li>\n</ul>\n<h2>Improvements</h2>\n<ul>\n<li><p>Reset Optimization: Cloud binding information will be removed after firmware reset.</p></li>\n<li><p>Adapter Compatibility: Improved compatibility for VGA‑to‑HDMI adapters.</p></li>\n<li><p>Image Quality: Optimized image processing logic in Smart mode to enhance user experience under poor network conditions.</p></li>\n<li><p>Enhanced access security: Serial port login now requires password authentication (defaults to the firmware password) to prevent unauthorized access and protect device security.</p></li>\n<li><p>Firmware signature verification: Added firmware signature to ensure firmware integrity and authenticity.</p></li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "glkvm-RM1PE-1.8.2-0320-1773990798.img",
+          "url": "https://fw.gl-inet.com/kvm/rm1pe/release/glkvm-RM1PE-1.8.2-0320-1773990798.img",
+          "sha256": "b1b6ef1a7683da4236277a2dbf96656065061a3c67a62e239c9286e8804302c3",
+          "size": 304200330,
+          "compiled": "2026-03-20 15:13:18"
+        }
+      ]
+    },
+    {
+      "model": "RM1PE",
+      "type": "KVM",
+      "version": "1.8.0",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-03-20 17:40:20",
+      "notes_html": "<h2>New Features</h2>\n<p><strong>Network Connectivity</strong>: Added support for Zerotier.</p>\n<p><strong>Security &amp; Management</strong>: Added support for modifying TLS certificates.</p>\n<p><strong>Protocol &amp; Video Quality</strong>:</p>\n<ul>\n<li>Added WebRTC FEC (Forward Error Correction) mode to enhance performance in poor network conditions.</li>\n<li>Added an option for lossless 20Mbps bitrate.</li>\n</ul>\n<p><strong>View &amp; Control</strong>:</p>\n<ul>\n<li>Added a view settings feature with three display modes, which users can adjust as needed.</li>\n<li>Added the key-holding function for keys on the virtual keyboard.</li>\n<li>Added keyboard compatibility for different operating systems, with support for swapping the Cmd and Ctrl keys.</li>\n<li>Added &ldquo;Key Release Immediately&rdquo; setting (Bad Link Mode), recommended for use in weak network conditions.</li>\n</ul>\n<p><strong>Configuration</strong>: Added a search function in the console for quickly finding configuration options.</p>\n<h2>Optimizations</h2>\n<p><strong>Transmission Performance</strong>:</p>\n<ul>\n<li>Optimized network stability and improved the smoothness of the video stream.</li>\n</ul>\n<p><strong>User Interaction</strong>:</p>\n<ul>\n<li>Optimized multiple UI display issues.</li>\n</ul>\n<p><strong>System &amp; Network</strong>:</p>\n<ul>\n<li>Upgraded Tailscale to version 1.92.5.</li>\n<li>Added support for configuring MSD Vendor and Microphone names in the device spoofing feature.</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed the issue where theme and language settings failed to synchronize across different access clients.</li>\n<li>Fixed an issue where MSD Vendor-related configurations did not take effect.</li>\n<li>Fixed an issue where the right Shift key on some keyboards would not respond when pressed.</li>\n<li>Fixed an issue where the device IP was not immediately updated on the cloud management page after an IP change.</li>\n<li>SSH connections are now prohibited before the system initialization is complete.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "glkvm-RM1PE-1.8.0-0126-1769398392.img",
+          "url": "https://fw.gl-inet.com/kvm/rm1pe/release/glkvm-RM1PE-1.8.0-0126-1769398392.img",
+          "sha256": "d6319938f0236ffead0b4b6718a00327617d4497a7d2233a06476bdef1bad07c",
+          "size": 315521674,
+          "compiled": "2026-01-26 11:33:12"
+        }
+      ]
+    },
+    {
+      "model": "RM1PE",
+      "type": "KVM",
+      "version": "1.7.1",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-03-20 17:39:04",
+      "notes_html": "<p>This release focuses on new features, bug fixes, and enhancements to improve system stability, security, and user experience.</p>\n<p><strong>New Features</strong></p>\n<ul>\n<li>Support for modifying the device hostname directly in the UI.</li>\n<li>Support for using external USB drives as expanded storage devices.</li>\n<li>Support for unmuting the microphone via a hotkey.</li>\n<li>Support for adapting to the cloud-based video wall functionality.</li>\n<li>Support for preserving SSH keys during system upgrades.</li>\n<li>Added the Smart Mode into Video Mode, enhancing the experience in weak network conditions.</li>\n<li>Support for binding to the Cloud service via a dynamic code</li>\n</ul>\n<p><strong>Optimizations &amp; Updates</strong></p>\n<ul>\n<li>Upgraded Tailscale to version 1.88.3.</li>\n<li>Enhanced password security policy to prevent brute-force attacks (e.g., IP ban after 10 consecutive failed attempts).</li>\n<li>Updated VID/PID to GL.iNet official VID/PID</li>\n<li>Optimized microphone noise issue</li>\n</ul>\n<p><strong>Bug Fixes</strong></p>\n<ul>\n<li>Resolved an issue where the MQTT client frequently reconnected, improving connection stability.</li>\n<li>Fixed a problem where the eth0 interface could not obtain an IPv6 RA address after enabling Tailscale.</li>\n<li>Fixed ntp issue</li>\n<li>Fixed other known issues</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "glkvm-RM1PE-1.7.1-1204-1764813641.img",
+          "url": "https://fw.gl-inet.com/kvm/rm1pe/release/glkvm-RM1PE-1.7.1-1204-1764813641.img",
+          "sha256": "e9a7c32ccb3bcaeaffab6539a6bccecaf2ad48862140c1c0edda04a938cf257d",
+          "size": 314153610,
+          "compiled": "2025-12-04 10:00:41"
+        }
+      ]
+    },
+    {
+      "model": "RM1PE",
+      "type": "KVM",
+      "version": "1.5.1",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-03-20 17:35:51",
+      "notes_html": "<p><strong>New Features</strong></p>\n<ul>\n<li><p>Added Exit Node functionality to the App Center Tailscale</p></li>\n<li><p>Supports static configuration</p></li>\n<li><p>Supports changing device time zone</p></li>\n<li><p>Added Direct H.264 transmission mode</p></li>\n<li><p>Device Identity can be changed</p></li>\n<li><p>Supports microphone audio transmission</p></li>\n<li><p>Supports KVM cloud remote access</p></li>\n</ul>\n<p><strong>Optimizations</strong></p>\n<ul>\n<li><p>Shows device model in version number</p></li>\n<li><p>Modified common shortcut keys</p></li>\n<li><p>Optimized UI effects of the pageBug</p></li>\n</ul>\n<p><strong>Fixes</strong></p>\n<ul>\n<li>Fixed known issues</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "glkvm-RM1PE-1.5.1-0813-1755072950.img",
+          "url": "https://fw.gl-inet.com/kvm/rm1pe/release/glkvm-RM1PE-1.5.1-0813-1755072950.img",
+          "sha256": "03306cb275fdfa819d2477d8a9b8da9b92be7ba2979c029919434a9a2d22248b",
+          "size": 283738762,
+          "compiled": "2025-08-13 16:15:50"
+        }
+      ]
+    }
+  ]
+}

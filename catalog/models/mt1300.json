@@ -1,0 +1,216 @@
+{
+  "code": "mt1300",
+  "name": "GL-MT1300 Beryl",
+  "type": "ROUTER",
+  "versions": [
+    {
+      "model": "mt1300",
+      "type": "ROUTER",
+      "version": "4.3.31",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-11-24 08:35:26",
+      "notes_html": "<h1>V4.3.31</h1>\n<ul>\n<li>Fixed vulnerability vdb-submit-1112986 and hardened rtty security.</li>\n<li>Fixed vulnerability vdb-submit-1112997 by adding configuration and parameter validation to prevent shell injection attacks.</li>\n<li>Applied Linux kernel security patches for CVE-2026-98432 and CVE-2026-99288.</li>\n<li>Updated the CA certificate bundle to version 20260816 and removed trust for the emSign ECC Root CA - G3 root certificate.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "mt1300-4.3.31_release1-455-1124-1795473886.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt1300/release4/mt1300-4.3.31_release1-455-1124-1795473886.bin",
+          "sha256": "fecfca38bfa5822f484ddf9bcd4cb5097a11263d4ed70ccb55c51210d91d6f32",
+          "size": 17040636,
+          "compiled": "2026-11-24 06:44:46"
+        }
+      ]
+    },
+    {
+      "model": "mt1300",
+      "type": "ROUTER",
+      "version": "4.3.26",
+      "stage": "TESTING",
+      "channel": "testing",
+      "released": "2026-05-29 18:22:51",
+      "notes_html": "<h1>V4.3.26</h1>\n<h2>Overview</h2>\n<p>This is a beta firmware, which has only undergone basic testing. Please use with caution and contact support@gl-inet.com if you encounter any problems.</p>\n<h2>Bug Fixes</h2>\n<ul>\n<li>2026-05-28: Update the dnsmasq component to version 2.92, incorporating upstream CVE fixes.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "mt1300-4.3.26_beta1-455-0528-1779943852.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt1300/testing/mt1300-4.3.26_beta1-455-0528-1779943852.bin",
+          "sha256": "0ac93280b2055d94e6703f845715e3f1d4d662a073f7a6420a66e56636072b2c",
+          "size": 17040512,
+          "compiled": "2026-05-28 12:50:52"
+        }
+      ]
+    },
+    {
+      "model": "mt1300",
+      "type": "ROUTER",
+      "version": "4.3.25",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2025-03-31 22:06:45",
+      "notes_html": "<h1>V4.3.25</h1>\n<h2>Overview</h2>\n<p>This version fixes some security vulnerabilities.</p>\n<h2>Synchronize Updated Models</h2>\n<p>Opal (GL-SFT1200), Beryl (GL-MT1300), Slate (GL-AR750S), Creta (GL-AR750), Shadow (GL-AR300M), Shadow (GL-AR300M16), Mango (GL-MT300N-V2), Mudi (GL-E750), Spitz (GL-X750), Puli (GL-XE300), Convexa-B (GL-B1300).</p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-mt1300-4.3.25-0331-1743430041.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt1300/release4/openwrt-mt1300-4.3.25-0331-1743430041.bin",
+          "sha256": "e906a213ed66027b8e801b9c621f7ce8c43f70098615c0278a8250cc3beeb82c",
+          "size": 17040545,
+          "compiled": "2025-03-31 22:06:45"
+        }
+      ]
+    },
+    {
+      "model": "mt1300",
+      "type": "ROUTER",
+      "version": "4.3.19",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-08-23 11:38:53",
+      "notes_html": "<h1>V4.3.19</h1>\n<h2>Overview</h2>\n<p>This version fixes some security vulnerabilities.</p>\n<h2>Supported models</h2>\n<p>Beryl (GL-MT1300), Spitz (GL-X750), Opal (GL-SFT1200).</p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-mt1300-4.3.19-0823-1724384445.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt1300/release4/openwrt-mt1300-4.3.19-0823-1724384445.bin",
+          "sha256": "258f29fb043f772c362e412e49ee59878c494b961e1100dfedb22e2a01a77251",
+          "size": 17040367,
+          "compiled": "2024-08-23 11:38:53"
+        }
+      ]
+    },
+    {
+      "model": "mt1300",
+      "type": "ROUTER",
+      "version": "4.3.18",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-08-03 10:31:03",
+      "notes_html": "<h1>V4.3.18</h1>\n<h2>Overview</h2>\n<p>This version introduces new SIM APN support, alongside various bug fixes and security enhancements.</p>\n<h2>Supported Models</h2>\n<p>Beryl(GL-MT1300), Spitz(GL-X750V2), Opal(GL-SFT1200).</p>\n<h2>New Features</h2>\n<ul>\n<li>Added APN support for Webbing SIM cards (wbdata)(GL-X750V2).</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed the issue where the device fails to connect to the network via QMI or QCM protocols when a telecom card is inserted and IPv6 is enabled.</li>\n<li>Fixed the issue of dnscrypt generating unnecessary logs on SFT1200 devices.</li>\n<li>Fixed the misidentification of LAN port speed on SFT1200 devices.</li>\n<li>Fixed the issue where the default luci page of SFT1200 only supports English configurations, excluding Chinese.</li>\n<li>Fixed the generation of unnecessary netclash logs during the startup process.</li>\n<li>Fixed dial-up failures on the modem during the dialing process when using QMI protocol, manually setting APN, and selecting PAP/CHAP authentication.</li>\n<li>Fixed the issue that under European (DE) country code, there will be a high band channel (149-161), and the channel display is wrong when 20MHz bandwidth is set.</li>\n<li>Fixed the problem of 2.4GHz channel display error after switching to Japan country code in luci page.</li>\n<li>Fixed the issue that when GL-MT1300 long press Reset for 4-7 seconds to switch routing mode, the br-lan interface is not working.</li>\n<li>Fixed the issue that the GL-X750V2 cannot ping IPV6 web site after switching IPV6 mode.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-mt1300-4.3.18-0803-1722652374.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt1300/release4/openwrt-mt1300-4.3.18-0803-1722652374.bin",
+          "sha256": "1a5b02ba907d33e8a3489dc69ed2b0cdd3ee0e2971b7d35fc7ddd887bf950486",
+          "size": 17041652,
+          "compiled": "2024-08-03 10:31:03"
+        }
+      ]
+    },
+    {
+      "model": "mt1300",
+      "type": "ROUTER",
+      "version": "4.3.17",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-06-07 03:45:57",
+      "notes_html": "<h1>V4.3.17</h1>\n<h2>Overview</h2>\n<p>This version fixes some security vulnerabilities and other bugs.</p>\n<h2>Supported models</h2>\n<p>Opal (GL-SFT1200), Beryl (GL-MT1300), Slate (GL-AR750S), Creta (GL-AR750), Shadow (GL-AR300M), Shadow (GL-AR300M16), Mango (GL-MT300N-V2), Mudi (GL-E750), Spitz (GL-X750), Puli (GL-XE300), Convexa-B (GL-B1300).</p>\n<h2>Bug fixes</h2>\n<ul>\n<li>Fixed the issue that the Web may show an error message when modifying the Maximum Number of Users or DHCP Gateway in the LAN page.</li>\n<li>Fixed the issue that some disconnected Wi-Fi clients still show online in the client list.</li>\n<li>Fixed the issue that the color of the online upgrade dialog is abnormal under the dark theme.</li>\n<li>Fixed the issue that GL-SFT1200 can not be upgraded online.</li>\n<li>Fixed the issue that the client device cannot access the Internet IPv6 address in Static IPv6 mode of GL-SFT1200.</li>\n<li>Fixed some interface text errors.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-mt1300-4.3.17-0607-1717703270.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt1300/release4/openwrt-mt1300-4.3.17-0607-1717703270.bin",
+          "sha256": "29a31700a5b20d30176edc6879c064c190358b273ced42b599888fda3b1851f4",
+          "size": 17041096,
+          "compiled": "2024-06-07 03:45:57"
+        }
+      ]
+    },
+    {
+      "model": "mt1300",
+      "type": "ROUTER",
+      "version": "4.3.11",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-03-20 22:11:51",
+      "notes_html": "<h1>V4.3.11</h1>\n<h2>Overview</h2>\n<p>This firmware release provides optimizations, bug fixes, and fixes for security vulnerabilities.</p>\n<h2>Supported Models</h2>\n<p>GL-AR300M,GL-AR300M16,GL-AR750,GL-AR750S,GL-B1300,GL-MT300N-V2,GL-MT1300,GL-SFT1200 and GL-X750</p>\n<h2>New features</h2>\n<ul>\n<li>Added language support for Korean.</li>\n<li>(Only available on GL-X750) Added some software packages: kmod-fs-vfat, kmod-fs-ntfs, kmod-fs-ext4, e2fsprogs.</li>\n</ul>\n<h2>Bug fixes</h2>\n<ul>\n<li>Fixed an issue with GL-MT300N-V2 where the dip switch and the UI display were reversed.</li>\n<li>Fixed an issue with GL-MT300N-V2 where wireless terminals could not obtain an address after successfully switching to the Extend and WDS modes.</li>\n<li>Fixed an issue where two routers acting as the VPN server and the VPN client respectively could not automatically reconnect after disconnection due to network volatility.</li>\n<li>Fixed an issue where client devices connected through an ethernet cable would not automatically reconnect after the LAN IP address was modified.</li>\n<li>Fixed a conflicted that occurred with GL-SFT1200 between PPPoE protocol with VLAN ID and hardware acceleration.</li>\n<li>Fixed an error that happened when a device using PPPoE protocol first switched to the Extender mode and then restored the Route mode.</li>\n<li>Fixed various known vulnerabilities.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-mt1300-4.3.11-0320-1710944013.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt1300/release4/openwrt-mt1300-4.3.11-0320-1710944013.bin",
+          "sha256": "01413237e627c65394431f5d22b7ddfa644768b4de15fe73604701fe9b4ccc05",
+          "size": 16779350,
+          "compiled": "2024-03-20 22:11:51"
+        }
+      ]
+    },
+    {
+      "model": "mt1300",
+      "type": "ROUTER",
+      "version": "4.3.10",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-02-02 15:09:55",
+      "notes_html": "<h1>V4.3.10</h1>\n<h2>Overview</h2>\n<p>This version mainly includes optimizations, bug fixes, and security vulnerability resolutions, as shown below.</p>\n<p>This release is available for the following models:<br />\nGL-AR300M Shadow<br />\nGL-AR300M16 Shadow<br />\nGL-AR750 Creta<br />\nGL-AR750S-EXT Slate<br />\nGL-B1300 Convexa-B<br />\nGL-MT300N-V2 Mango<br />\nGL-MT1300 Beryl</p>\n<h2>Bug fixes</h2>\n<ul>\n<li>Fixed deadlock issue in mwan3.</li>\n</ul>\n<h2>Vulnerability fixes</h2>\n<ul>\n<li>Fixed a vulnerability that allowed arbitrary upload files to be created or modified through the API. (CVE-2023-47464)</li>\n<li>Fixed an unauthorized remote code inclusion vulnerability in the webDAV file server. (CVE-2023-47463)</li>\n<li>Fixed an issue of bypassing Nginx authentication through a Lua string pattern matching vulnerability. (CVE-2023-50919)</li>\n<li>Fixed an issue where users bypassed authentication or access control measures by assigning the same session ID each time they restarted. (CVE-2023-50920)</li>\n<li>Fixed an issue where calling the add_user interface in the system module could allow root access. (CVE-2023-50921)</li>\n<li>Fixed a vulnerability that allowed arbitrary shell commands to be executed through carefully crafted package names. (CVE-2023-46454)</li>\n<li>Fixed a path traversal vulnerability in the OpenVPN client file upload, which could lead to arbitrary file writes. (CVE-2023-46455, CVE-2023-46456)</li>\n<li>Fixed a vulnerability that allowed an attacker who stole the AdminToken cookie to upload a crontab-formatted file to a specific directory and wait for it to execute, thereby executing arbitrary code. (CVE-2023-50922)</li>\n<li>Fixed an injection vulnerability in the gl_system_log and gl_crash_log interface in the logread module, which allows arbitrary shell commands to be executed via JSON parameters. (CVE-2023-50445)</li>\n<li>Fixed an injection vulnerability in the upgrade_online interface of the upgrade module, which allowed arbitrary shell commands to be executed through JSON parameters. (CVE-2023-50445)</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-mt1300-4.3.10-0202-1706857916.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt1300/release4/openwrt-mt1300-4.3.10-0202-1706857916.bin",
+          "sha256": "19a767337ea2483351c1c4d8f1ed6dbffac12026b96af418f4237ba159d53312",
+          "size": 17304316,
+          "compiled": "2024-02-02 15:09:55"
+        }
+      ]
+    },
+    {
+      "model": "mt1300",
+      "type": "ROUTER",
+      "version": "4.3.7",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2023-09-13 16:36:50",
+      "notes_html": "<h2>Cautions</h2>\n<ul>\n<li>Your settings can <strong>NOT</strong> be kept when upgrading to this version from 3.x. Please backup your settings first.</li>\n<li>This version firmware does <strong>NOT</strong> include the following features:\n<ul>\n<li>File Sharing</li>\n<li>Captive Portal</li>\n<li>Automatic Upgrade</li>\n<li>RS485</li>\n<li>GPS</li>\n<li>Mesh</li>\n</ul>\n</li>\n<li>This admin panel does <strong>NOT</strong> include the following languages:\n<ul>\n<li>French</li>\n<li>Korean</li>\n<li>Russian</li>\n</ul>\n</li>\n<li>Limited by CPU performance and storage space, this version firmware also does <strong>NOT</strong> include Network Storage fature. (Allow users to install via plug-in after exroot)</li>\n</ul>\n<h2>OpenWrt Upgrade</h2>\n<ul>\n<li>Built based on OpenWrt 22.03.4 (AR300,AR750,AR750S,X300B,X750,XE300,MT300N-V2,MT1300,E750).</li>\n<li>Built based on OpenWrt 21.02.2 (B1300).</li>\n<li>Built based on OpenWrt 18.06 (SFT1200).</li>\n</ul>\n<h2>New Features</h2>\n<ul>\n<li>Added Scheduled Tasks feature.</li>\n<li>Added Overview page to display system loading and set LED.</li>\n<li>Added Multi-WAN feature, allowing users to switch between failover and load balancing modes.</li>\n<li>Added Drop-in Gateway feature.</li>\n</ul>\n<h2>Optimization</h2>\n<ul>\n<li>Refactored and optimized System Architecture.</li>\n<li>Redesigned interface UI.</li>\n<li>Optimized sidebar structure.</li>\n<li>Refactored and optimized repeater feature.</li>\n<li>Refactored and optimized VPN features.</li>\n<li>Refactored and optimized clients feature.</li>\n<li>Optimized Cellular Settings feature.</li>\n<li>Optimized DNS faeture.</li>\n<li>Optimized MAC Clone feature, which has been renamed to MAC address.</li>\n<li>Optimized IPv6 feature with the addition of Native mode.</li>\n<li>Optimized Guest Wi-Fiwith the addition of SSID Visibility option.</li>\n<li>Optimized DDNS Test.</li>\n<li>Optimized connections with GoodCloud.</li>\n</ul>\n<h2>BUG fix</h2>\n<ul>\n<li>Fixed the TTL settings not taking effect when fw4 is used.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-mt1300-4.3.7-0913-1694594305.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt1300/release4/openwrt-mt1300-4.3.7-0913-1694594305.bin",
+          "sha256": "64009e6e05b703cae582157d218a35d5c4e5a77e03ac51d361d78bbd707fe77c",
+          "size": 17304136,
+          "compiled": "2023-09-13 16:36:50"
+        }
+      ]
+    },
+    {
+      "model": "mt1300",
+      "type": "ROUTER",
+      "version": "3.216",
+      "stage": "LEGACY",
+      "channel": "legacy",
+      "released": "2023-03-21 17:35:39",
+      "notes_html": "<h2>System</h2>\n<ol>\n<li>Based on openwrt 19.07.8  (AR150,MIFI,AR300M,USB150,N300,AR750,AR750S,X750,E750,XE300,MT1300,MT300N-V2,MV1000)<br></li>\n<li>Based on QSDK11 (B1300,S1300,AP1300,B2200,AX1800)<br></li>\n<li>Based on Siflower SDK (SF1200,SFT1200)<br></li>\n</ol>\n<h2>Security</h2>\n<ol>\n<li>Fixed shell injection vulnerabilities.<br></li>\n</ol>\n<h2>New features</h2>\n<ol>\n<li>Support upgrade to sdk4.x.<br></li>\n</ol>\n<h2>Important bugfix</h2>\n<ol>\n<li>Fixed SF1200/SFT1200 VPN data leaks.<br></li>\n<li>Fixed MT300N-V2 switch does not reset after the network is restarted.<br></li>\n<li>Fixed X750 wireless initialization exception.<br></li>\n<li>Fixed B2200 WiFi mac error.<br></li>\n<li>Fixed B2200 MESH clients display error.<br></li>\n<li>Fixed B2200 MESH link instability.<br></li>\n<li>Fixed B2200 MESH status LED display error.<br></li>\n<li>Fixed B2200 MESH network failure after the upgrade.<br></li>\n<li>Fixed B2200 MESH sub-router web error message.<br></li>\n<li>Fixed AX1800 USB output is powered off because the manual modem reset.<br></li>\n<li>Fixed Wireguard client reconnect failure in some scenarios.<br></li>\n<li>Fixed Error occurs when the wireguare client name contains spaces.<br></li>\n</ol>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-mt1300-3.216-0321-1679391339.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt1300/release/openwrt-mt1300-3.216-0321-1679391339.bin",
+          "sha256": "8e271b40be1e4983247bee0b5833ecc5fc35b12f43960952d392714628722a5d",
+          "size": 17301782,
+          "compiled": "2023-03-21 17:35:39"
+        }
+      ]
+    },
+    {
+      "model": "mt1300",
+      "type": "ROUTER",
+      "version": "3.215",
+      "stage": "LEGACY",
+      "channel": "legacy",
+      "released": "2022-09-21 11:50:10",
+      "notes_html": "<h2>New feature</h2>\n<ol>\n<li>SF1200/SFT1200 WIFI supports WPA3 Personal Security.<br></li>\n<li>Modem add Verizon,Visible support.<br></li>\n<li>Modem add QFirehose tools.<br></li>\n<li>Modem add SIM puk detection.<br></li>\n<li>Guest wifi supports IPv6.<br></li>\n</ol>\n<h2>Optimize</h2>\n<ol>\n<li>Optimized the handling mode of Modem Reset.<br></li>\n<li>Optimize AT instructions:AT+COPS=?.<br></li>\n</ol>\n<h2>Important bugfix</h2>\n<ol>\n<li>Fixed MT1300 using MAC Clone causing wifi to not work properly.<br></li>\n<li>Fixed MT1300 cannot relay Fritzbox's wifi.<br></li>\n<li>Fixed MT1300 HNAT causes VPN data leakage.<br></li>\n<li>Fixed MT300N-V2 unable to change wifi password when using MAC Clone.<br></li>\n<li>Fixed MT300N-V2 cannot relay special characters SSID.<br></li>\n<li>Fixed MT300N-V2 data leak caused by switch bridge during startup.<br></li>\n<li>Fixed MT300N-V2 removes WPA3 because it is not yet supported.<br></li>\n<li>Fixed TxPower batch modification in GoodCloud not working.<br></li>\n<li>Fixed the control logic conflict of traffic statistics switch between router and Goodcloud. <br></li>\n<li>Fixed WireGuard manual edit allowedip parsing error.<br></li>\n<li>Fixed the WireGuard server whose IP address is DDNS cannot be automatically reconnected after the IP address changes.<br></li>\n<li>Fixed override DNS causes internet access failure in extender mode.<br></li>\n</ol>\n<h2>System</h2>\n<ol>\n<li>Based on openwrt 19.07.8  (AR150,MIFI,AR300M,USB150,N300,AR750,AR750S,X750,E750,XE300,MT1300,MT300N-V2,MV1000)<br></li>\n<li>Based on QSDK11 (B1300,S1300,AP1300,B2200)<br></li>\n<li>Based on Siflower SDK (SF1200,SFT1200)<br></li>\n</ol>\n<h2>Security</h2>\n<ol>\n<li>Synchronously repair OpenWrt 19.07.10 CVE.(AR150,MIFI,AR300M,USB150,N300,AR750,AR750S,X750,E750,XE300,MT1300,MT300N-V2,MV1000).<br></li>\n</ol>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-mt1300-3.215-0921-1663732210.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt1300/release/openwrt-mt1300-3.215-0921-1663732210.bin",
+          "sha256": "efe2b43656dac66800f461c94c037958d73bd3c653102f22aadb881fad62ef19",
+          "size": 17301782,
+          "compiled": "2022-09-21 11:50:10"
+        }
+      ]
+    }
+  ]
+}

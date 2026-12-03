@@ -1,0 +1,423 @@
+{
+  "code": "a1300",
+  "name": "GL-A1300 Slate Plus",
+  "type": "ROUTER",
+  "versions": [
+    {
+      "model": "a1300",
+      "type": "ROUTER",
+      "version": "4.5.25",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-12-03 10:27:42",
+      "notes_html": "<h1>V4.5.25</h1>\n<ul>\n<li>Fixed vulnerability CVE-2026-26793 by adding configuration and parameter validation to prevent shell injection attacks.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "a1300-4.5.25_release1-393-1130-1796034977.img",
+          "url": "https://fw.gl-inet.com/firmware/a1300/release/a1300-4.5.25_release1-393-1130-1796034977.img",
+          "sha256": "14b354cee7482aebf583682f66f9119b4b46c509a768d77a3c0cdc72a4fc2d19",
+          "size": 48889856,
+          "compiled": "2026-11-30 18:36:17"
+        },
+        {
+          "name": "a1300-4.5.25_release1-393-1130-1796034977.tar",
+          "url": "https://fw.gl-inet.com/firmware/a1300/release/a1300-4.5.25_release1-393-1130-1796034977.tar",
+          "sha256": "e7370239d9267e4b79a511efc9cd5cef639184f02e4d471fa072bfed7d968497",
+          "size": 46889817,
+          "compiled": "2026-11-30 18:36:17"
+        }
+      ]
+    },
+    {
+      "model": "a1300",
+      "type": "ROUTER",
+      "version": "4.5.24",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-11-24 07:32:49",
+      "notes_html": "<h1>V4.5.24</h1>\n<ul>\n<li>Fixed vulnerability vdb-submit-1112986 and hardened rtty security.</li>\n<li>Fixed vulnerability vdb-submit-1112997 by adding configuration and parameter validation to prevent shell injection attacks.</li>\n<li>Applied Linux kernel security patches for CVE-2026-98432 and CVE-2026-99288.</li>\n<li>Updated the CA certificate bundle to version 20260816 and removed trust for the emSign ECC Root CA - G3 root certificate.</li>\n<li>Fixed vulnerability VDB-submit-1113491 and enhanced the security protection of NAS identity authentication</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "a1300-4.5.24_release1-392-1124-1795469927.img",
+          "url": "https://fw.gl-inet.com/firmware/a1300/release/a1300-4.5.24_release1-392-1124-1795469927.img",
+          "sha256": "d9d15125dc91da1760fe2ae4d8184d7c3ce083a40083d99ef576a6868fb2af1c",
+          "size": 48889856,
+          "compiled": "2026-11-24 05:38:47"
+        },
+        {
+          "name": "a1300-4.5.24_release1-392-1124-1795469927.tar",
+          "url": "https://fw.gl-inet.com/firmware/a1300/release/a1300-4.5.24_release1-392-1124-1795469927.tar",
+          "sha256": "b74bb6ad911a6f8c3f8e6416561382e7368044f4207806a0137947598fcaf7d7",
+          "size": 46890479,
+          "compiled": "2026-11-24 05:38:47"
+        }
+      ]
+    },
+    {
+      "model": "a1300",
+      "type": "ROUTER",
+      "version": "4.5.22",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2025-04-08 17:20:43",
+      "notes_html": "<h1>V4.5.22</h1>\n<h2>Overview</h2>\n<p>This version fixed some security vulnerabilities.</p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-a1300-4.5.22-0408-1744104085.img",
+          "url": "https://fw.gl-inet.com/firmware/a1300/release/openwrt-a1300-4.5.22-0408-1744104085.img",
+          "sha256": "08ce571259dc5cd993a8ffcaa2887f8a625997cd79525a8dec67c0e8aacd2dee",
+          "size": 47841280,
+          "compiled": "2025-04-08 17:20:43"
+        },
+        {
+          "name": "openwrt-a1300-4.5.22-0408-1744104085.tar",
+          "url": "https://fw.gl-inet.com/firmware/a1300/release/openwrt-a1300-4.5.22-0408-1744104085.tar",
+          "sha256": "ef25c2803d1b0e727748c3aeeb5c4aa950066fedfa18cb171ca3f4f0180cf5bd",
+          "size": 45865618,
+          "compiled": "2025-04-08 17:20:43"
+        }
+      ]
+    },
+    {
+      "model": "a1300",
+      "type": "ROUTER",
+      "version": "4.7.2",
+      "stage": "TESTING",
+      "channel": "testing",
+      "released": "2024-12-27 17:54:26",
+      "notes_html": "<h1>V4.7.2</h1>\n<h2>Overview</h2>\n<p>This version introduces several new features and enhancements that improve the interface interaction for overall user experience.</p>\n<h2>Support Models</h2>\n<p>Slate Plus (GL-A1300), Marble (GL-B3000), Collie (GL-X300B).</p>\n<h2>New Features</h2>\n<ul>\n<li>Added device initialization wizard, including administrator and WiFi password, networking, VPN and other core function settings.</li>\n<li>\n<ul>\n<li>Added the Cloud account login function, supporting device binding to the cloud from the firmware web page.</li>\n</ul>\n</li>\n<li>Added Domain Name List Subscription function, support VPN policy and parental control to subscribe to online domain name or IP list via URL.</li>\n<li>Added support for Control D DNS.</li>\n<li>Added the AP Isolation function.</li>\n<li>Added the Luci Access Restriction function.</li>\n<li>Added the Network Port Management page, supporting scheduled and restart of automatic Ethernet MAC updates, WAN/LAN port switching, and displaying network port negotiation rates.</li>\n<li>Added NordVPN, PIA, Surfshark, Hideme, IPVanish WireGuard VPN, and support AzireVPN registration function.</li>\n</ul>\n<h2>Optimization</h2>\n<ul>\n<li>Optimized the process for manually adding the WireGuard client configuration file and supporting automatic key generation.</li>\n<li>Optimized the process for configuring vendor profiles for VPN clients.</li>\n<li>Optimized Repeater random MAC setting, supporting scheduled and restart of automatic Repeater MAC updates.</li>\n<li>Optimized the flow of Multi-WAN load network status detection.</li>\n<li>Optimized OpenVPN Client functionality to allow modification of configuration file names.</li>\n<li>Optimized page names in the web Administration Panel so that the router is host name appears in the browser tab.</li>\n<li>Optimized page interactions such as interface error messages and inputable drop-down list designs.</li>\n<li>Upgraded AdGuard Home to version 0.107.52.</li>\n<li>Upgraded Tor to version 0.4.8.9.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-a1300-4.7.2-1227-1735296046.img",
+          "url": "https://fw.gl-inet.com/firmware/a1300/testing/openwrt-a1300-4.7.2-1227-1735296046.img",
+          "sha256": "b4f1e3db79ecad9f4e8480e9ff560cd419a0c74cbe33bee57fc9faab201245ce",
+          "size": 46923776,
+          "compiled": "2024-12-27 17:54:26"
+        },
+        {
+          "name": "openwrt-a1300-4.7.2-1227-1735296046.tar",
+          "url": "https://fw.gl-inet.com/firmware/a1300/testing/openwrt-a1300-4.7.2-1227-1735296046.tar",
+          "sha256": "a40ec11f63a3648dfcbaf5c440695470d955adee828657c4a7ac558d82223274",
+          "size": 44966574,
+          "compiled": "2024-12-27 17:54:26"
+        }
+      ]
+    },
+    {
+      "model": "a1300",
+      "type": "ROUTER",
+      "version": "4.5.19",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-08-26 21:59:49",
+      "notes_html": "<h1>V4.5.19</h1>\n<h2>Overview</h2>\n<p>This version fixes some security vulnerabilities.</p>\n<h2>Supported Models</h2>\n<p>GL-X300B Collie, GL-A1300 Slate Plus, GL-B3000 Marble.</p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-a1300-4.5.19-0826-1724680910.img",
+          "url": "https://fw.gl-inet.com/firmware/a1300/release/openwrt-a1300-4.5.19-0826-1724680910.img",
+          "sha256": "c87b6c459f0f90abf855fd40304372b6f78471a517a868bc681db4f181fea100",
+          "size": 47841280,
+          "compiled": "2024-08-26 21:59:49"
+        },
+        {
+          "name": "openwrt-a1300-4.5.19-0826-1724680910.tar",
+          "url": "https://fw.gl-inet.com/firmware/a1300/release/openwrt-a1300-4.5.19-0826-1724680910.tar",
+          "sha256": "e02146ca193eea8c077b773b451a089cc4ddb12aecb4d389b6b3e24ac5776d01",
+          "size": 45855451,
+          "compiled": "2024-08-26 21:59:49"
+        }
+      ]
+    },
+    {
+      "model": "a1300",
+      "type": "ROUTER",
+      "version": "4.5.17",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-06-20 19:55:43",
+      "notes_html": "<h1>V4.5.17</h1>\n<h2>Overview</h2>\n<p>This firmware release provides fixes to various bugs and security vulnerabilities.</p>\n<h2>Supported Models</h2>\n<p>GL-X300B Collie, GL-A1300 Slate Plus.</p>\n<h2>Bug fixes</h2>\n<ul>\n<li>Fixed an issue where relaying 5GHz Wi-Fi using 165 channels would fail and cause the repeater to abnormally.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-a1300-4.5.17-0620-1718884660.img",
+          "url": "https://fw.gl-inet.com/firmware/a1300/release/openwrt-a1300-4.5.17-0620-1718884660.img",
+          "sha256": "01887be23c3d05b02ad0380e62c8df313f4fbffa85f1c7e7ca408a7240f53740",
+          "size": 47841280,
+          "compiled": "2024-06-20 19:55:43"
+        },
+        {
+          "name": "openwrt-a1300-4.5.17-0620-1718884660.tar",
+          "url": "https://fw.gl-inet.com/firmware/a1300/release/openwrt-a1300-4.5.17-0620-1718884660.tar",
+          "sha256": "1dbfddd374350a706ba733e77a324e80427355c3ecf16a603cf37293a96e3cf5",
+          "size": 45855593,
+          "compiled": "2024-06-20 19:55:43"
+        }
+      ]
+    },
+    {
+      "model": "a1300",
+      "type": "ROUTER",
+      "version": "4.5.16",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-03-21 21:19:35",
+      "notes_html": "<h1>V4.5.16</h1>\n<h2>Overview</h2>\n<p>This firmware release provides fixes to some bugs and security vulnerabilities.</p>\n<h2>Supported Models</h2>\n<p>GL-A1300 Slate Plus, GL-AX1800 Flint, GL-AXT1800 Slate AX, GL-MT3000 Beryl AX, GL-MT2500/GL-MT2500A Brume 2</p>\n<h2>Improvements</h2>\n<ul>\n<li>Optimized the client IP assignment policy in TAP-S2S mode when the device subnets of OpenVPN Client and OpenVPN Server were the same.</li>\n<li>Upgraded Tailscale to version 1.58.2.</li>\n</ul>\n<h2>Bug fixes</h2>\n<ul>\n<li>Fixed an issue where multiple parsed AllowedIPs were incorrect when parsing the uploaded WireGuard client configuration files.</li>\n<li>Fixed an IP conflict issue that occured when adding a client profile to WireGuard after modifying the PeerIP of the WireGuard server configuration via SSH.</li>\n<li>Fixed an issue where the router’s Tailscale service data would be forwarded through a VPN tunnel when the VPN Client global mode was enabled.</li>\n<li>Fixed an issue where inbound data from non-VPN interfaces would not trigger port forwarding rules when VPN was enabled.</li>\n<li>Fixed an issue where some devices from the TAP-S2S OpenVPN client would not display properly on the client page.</li>\n<li>Fixed an issue where the OpenVPN server certificate may be lost after rebooting the device.</li>\n<li>Fixed an issue where the address’s description field was lost after upgrading to firmware v4.5.0 from v4.4.x when the user chose to keep router settings.</li>\n<li>Fixed an issue where selecting manual mode on the MAC address page and entering the factory default MAC address on the ethernet page would result in an unsuccessful configuration even after connecting to the repeater successfully at first.</li>\n<li>Fixed an issue where the network speed limit feature was still activated after enabling network speed limit, enabling network acceleration, and rebooting the device.</li>\n<li>Fixed some known vulnerabilities.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-a1300-4.5.16-0321-1711027287.img",
+          "url": "https://fw.gl-inet.com/firmware/a1300/release/openwrt-a1300-4.5.16-0321-1711027287.img",
+          "sha256": "41090f62103802bed6432ea19ee046a451dd32510c3606c95c87b32b46347f41",
+          "size": 47710208,
+          "compiled": "2024-03-21 21:19:35"
+        },
+        {
+          "name": "openwrt-a1300-4.5.16-0321-1711027287.tar",
+          "url": "https://fw.gl-inet.com/firmware/a1300/release/openwrt-a1300-4.5.16-0321-1711027287.tar",
+          "sha256": "b288fb6a6940aa038537c35a5cd76eb6b04bd9b9be94d06952b1601064d2fb9c",
+          "size": 45836647,
+          "compiled": "2024-03-21 21:19:35"
+        }
+      ]
+    },
+    {
+      "model": "a1300",
+      "type": "ROUTER",
+      "version": "4.5.0",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-02-01 11:17:00",
+      "notes_html": "<h1>V4.5.0</h1>\n<h2>Overview</h2>\n<p>This release version mainly enhances network security and fixes known issues with network status detection, providing users with the option to manually add languages in the language community and the option to pre-emptively experience the new version. It is compatible with Full Cone NAT and SIP ALG features found in other routers.\nOptimization, bug fixing, and vulnerability repair for more vendors are shown below.</p>\n<p>This release is available for the following models:<br />\nGL-A1300 Slate Plus<br />\nGL-AX1800 Flint<br />\nGL-AXT1800 Slate AX<br />\nGL-MT3000 Beryl AX<br />\nGL-MT2500/GL-MT2500A Brume 2<br />\nGL-X300B Collie</p>\n<h2>New features</h2>\n<ul>\n<li>Reconstructed mwan3 and renamed it as kmwan. Optimized failover and load balancing, as well as network status in various scenarios.</li>\n<li>Added the Security configuration page.</li>\n<li>Added grayscale testing design. Added RC version subscription and upgrade.</li>\n<li>Added the communityization of language packs to support manual addition.</li>\n<li>Added support for IPoE, and support for configuring VLAN ID during DHCP and static dialing.</li>\n<li>Added Full Cone NAT function.</li>\n<li>Added the SIP ALG option.</li>\n<li>Added new temperature protection setting for MTK Wi-Fi.</li>\n</ul>\n<h2>Improvements</h2>\n<ul>\n<li>Optimized the side route UI interaction and add the option to turn off the DHCP server itself.</li>\n<li>Optimized the restart process of the relay program.</li>\n<li>[Only for GL-X300B Collie] Optimized the functionality of RS485, the UI, and localization.</li>\n<li>Optimized the Tailscale mechanism.</li>\n<li>Updated language files and pull translation scripts.</li>\n</ul>\n<h2>Bug fixes</h2>\n<ul>\n<li>Fixed an issue where the interface jumped due to the incorrect change in the client's online time.</li>\n<li>Fixed an issue with the TTL settings not taking effect.</li>\n<li>Fixed an issue where scanning always indicated that it was in DFS when all interfaces were disabled.</li>\n<li>Fixed an issue of failing to enable Wi-Fi for the first time after upgrading.</li>\n<li>Fixed an issue of failing to connect to the AP due to a failure to parse IE_HT_CAP.</li>\n</ul>\n<h2>Vulnerability fixes</h2>\n<ul>\n<li>Fixed a vulnerability that allowed arbitrary upload files to be created or modified through the API. (CVE-2023-47464)</li>\n<li>Fixed an unauthorized remote code inclusion vulnerability in the webDAV file server. (CVE-2023-47463)</li>\n<li>Fixed an issue of bypassing Nginx authentication through a Lua string pattern matching vulnerability. (CVE-2023-50919)</li>\n<li>Fixed an issue where users bypassed authentication or access control measures by assigning the same session ID each time they restarted. (CVE-2023-50920)</li>\n<li>Fixed an issue where calling the add_user interface in the system module could allow root access. (CVE-2023-50921)</li>\n<li>Fixed a vulnerability that allowed arbitrary shell commands to be executed through carefully crafted package names. (CVE-2023-46454)</li>\n<li>Fixed a path traversal vulnerability in the OpenVPN client file upload, which could lead to arbitrary file writes. (CVE-2023-46455, CVE-2023-46456)</li>\n<li>Fixed a vulnerability that allowed an attacker who stole the AdminToken cookie to upload a crontab-formatted file to a specific directory and wait for it to execute, thereby executing arbitrary code. (CVE-2023-50922)</li>\n<li>Fixed an injection vulnerability in the gl_system_log and gl_crash_log interface in the logread module, which allows arbitrary shell commands to be executed via JSON parameters. (CVE-2023-50445)</li>\n<li>Fixed an injection vulnerability in the upgrade_online interface of the upgrade module, which allowed arbitrary shell commands to be executed through JSON parameters. (CVE-2023-50445)</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-a1300-4.5.0-0201-1706757612.img",
+          "url": "https://fw.gl-inet.com/firmware/a1300/release/openwrt-a1300-4.5.0-0201-1706757612.img",
+          "sha256": "252282754fd60e85b735c2736d7cb164df0c102fdb6c5641a55c6113496b3b5c",
+          "size": 46399488,
+          "compiled": "2024-02-01 11:17:00"
+        },
+        {
+          "name": "openwrt-a1300-4.5.0-0201-1706757612.tar",
+          "url": "https://fw.gl-inet.com/firmware/a1300/release/openwrt-a1300-4.5.0-0201-1706757612.tar",
+          "sha256": "b23df6e13961dfa7d278789c302e0214a83a29c77f7cf14138653461e2f0cce4",
+          "size": 44476570,
+          "compiled": "2024-02-01 11:17:00"
+        }
+      ]
+    },
+    {
+      "model": "a1300",
+      "type": "ROUTER",
+      "version": "4.4.6",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2023-09-08 14:11:04",
+      "notes_html": "<h1>V4.4.6 - Sep 8,2023</h1>\n<h2>VPN</h2>\n<ul>\n<li>Fixed the problem that the OpenVPN client cannot access the Internet after dialing up, either by rebooting the router or by restarting the feature.</li>\n</ul>\n<h2>WireGuard</h2>\n<ul>\n<li>Fixed the problem that WireGuard client gets error 'Error: inet6 prefix is expected rather than' when connecting to server.</li>\n<li>Fixed the problem that the WireGuard client of the device under test does not disconnect after the WireGuard server of the device accompanying the test is shut down, and keeps showing the connection status.</li>\n</ul>\n<h2>Repeater</h2>\n<ul>\n<li>Fixed the problem that the wireless network connection is abnormal after the router repeater DFS channel.</li>\n</ul>\n<h2>Tailscale</h2>\n<ul>\n<li>Fixed the problem that when using PPPoE dialup, the Internet cannot be accessed when tailscale is enabled.</li>\n<li>Fixed the problem that the Good Cloud platform fails to connect when Tailscale is enabled.</li>\n</ul>\n<h2>Clients</h2>\n<ul>\n<li>Fixed the problem that the black/white list function is not compatible with the old version of blacklist.</li>\n</ul>\n<h2>Upgrade</h2>\n<ul>\n<li>Fixed the problem that online upgrade reports error '-4,fetch firmware name fail: network unreachable'.</li>\n</ul>\n<h2>DDNS</h2>\n<ul>\n<li>Fixed the problem that all TCP ports are opened when DDNS is enabled to allow http/https access in reserved configurations.</li>\n</ul>\n<h2>LAN</h2>\n<ul>\n<li>Fixed the problem that br-lan occasionally hangs when changing LAN IP.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-a1300-4.4.6-0908-1694153586.img",
+          "url": "https://fw.gl-inet.com/firmware/a1300/release/openwrt-a1300-4.4.6-0908-1694153586.img",
+          "sha256": "75e184c1574ad20ed71df4d7df3f44cbd3ed7e4acc44e49b094231fe3869c8f7",
+          "size": 58589184,
+          "compiled": "2023-09-08 14:11:04"
+        },
+        {
+          "name": "openwrt-a1300-4.4.6-0908-1694153586.tar",
+          "url": "https://fw.gl-inet.com/firmware/a1300/release/openwrt-a1300-4.4.6-0908-1694153586.tar",
+          "sha256": "6f39cfd104ef31d2b6406d10c5b921e5ed963dd7c98ef10ec7756a2ad99034b9",
+          "size": 56342377,
+          "compiled": "2023-09-08 14:11:04"
+        }
+      ]
+    },
+    {
+      "model": "a1300",
+      "type": "ROUTER",
+      "version": "4.4.5",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2023-08-11 15:00:32",
+      "notes_html": "<h1>V4.4.5 - Aug 11,2023</h1>\n<h2>VPN</h2>\n<ul>\n<li>Open VPN server when using tor,delete -4VPN conflict prompt.</li>\n</ul>\n<h2>GoodCloud</h2>\n<ul>\n<li>Fix MQTT runs abnormally after obtaining 4G/5G information.</li>\n</ul>\n<h2>Modem</h2>\n<ul>\n<li>Fix M2 demo board cannot recognize SIM card.</li>\n<li>Fix abnormal display of LTE bandwidth.</li>\n</ul>\n<h2>Tailscale</h2>\n<ul>\n<li>Add support for accepting routes option.</li>\n<li>Add support for mutual access between Tailscale subnets.</li>\n</ul>\n<h2>Dns</h2>\n<ul>\n<li>Fix next-dns setting does not take effect.</li>\n</ul>\n<h2>WireGuard</h2>\n<ul>\n<li>Fix WireGuard cannot reconnect after working for two days.</li>\n</ul>\n<h2>Parental Control</h2>\n<ul>\n<li>Fix adding specified url does not take effect.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-a1300-4.4.5-0811-1691737355.img",
+          "url": "https://fw.gl-inet.com/firmware/a1300/release/openwrt-a1300-4.4.5-0811-1691737355.img",
+          "sha256": "675c149df383e9075da003eb2e85801ba8f1ac78e848efe3baecf0d3654faaa2",
+          "size": 58589184,
+          "compiled": "2023-08-11 15:00:32"
+        },
+        {
+          "name": "openwrt-a1300-4.4.5-0811-1691737355.tar",
+          "url": "https://fw.gl-inet.com/firmware/a1300/release/openwrt-a1300-4.4.5-0811-1691737355.tar",
+          "sha256": "79c4e63c40c2053adc1bec77c9bb7b3d77c2cfc5d36443d1dcd23ed0d204bae8",
+          "size": 56331611,
+          "compiled": "2023-08-11 15:00:32"
+        }
+      ]
+    },
+    {
+      "model": "a1300",
+      "type": "ROUTER",
+      "version": "4.2.3",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2023-07-06 14:49:43",
+      "notes_html": "<h2>Bug Fixes</h2>\n<p>Fixed the problem that after the MT3000 relays the 160M Hz hotspot, the AP becomes 20M.<br>\nFixed the problem that the AX/AXT1800 cannot access the AP itself after relaying the DFS 140 channel.<br>\nFixed the problem that parental control cannot block blacklist websites in newer browsers.<br>\nFixed the externder working mode, the superior cannot ping the subordinate.<br>\nFixed the problem that openvpn port forwarding fails after the reserved configuration is upgraded.<br>\nFix the problem that mqtt cannot report SSID.<br>\nFixed the problem that ddns occasional interface return error.<br>\nFixed The relay cannot connect to Huawei TC7102 160MHz 5GWiFi.<br>\nFix single sim card slot does not return dual sim card slot information.<br>\nFixed the problem that after the adguardhome function is turned on on the A1300 and the adguardhome is turned off, the visitor has no network.<br>\nFixed the problem that Openvpn Server and wireguard Server shut down remote access to the LAN subnet, but the Openvpn and wireguard clients can still access the IP address of the PC on the LAN side of the server.<br>\nFixed the AP bridge mode, the bridge is not successful. The address assigned by the superior cannot be obtained.<br>\nSupport-EM160R-EM060K-EM120K-RM520N-modem.<br>\nFixed the problem that A1300 cannot recognize USB3.0 external modem.<br>\nFixed the problem of abnormal equipment caused by the time zone or 160M bandwidth issued by the GoodCloud.<br>\nCorrect the display problem of the LED light in the unconnected network mode.<br>\nFixed the problem of unsuccessful dialing using external modem, QMI and QCM protocol dialing.<br>\nRoll back MTK SDK from v7.6.7.0 to v7.6.6.1.<br></p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-a1300-4.2.3-0706-1688626317.img",
+          "url": "https://fw.gl-inet.com/firmware/a1300/release/openwrt-a1300-4.2.3-0706-1688626317.img",
+          "sha256": "03b963370a36a96feef5ee1bbedb76b99b0ccdb9c4b1123b7933828ef5639903",
+          "size": 58458112,
+          "compiled": "2023-07-06 14:49:43"
+        },
+        {
+          "name": "openwrt-a1300-4.2.3-0706-1688626317.tar",
+          "url": "https://fw.gl-inet.com/firmware/a1300/release/openwrt-a1300-4.2.3-0706-1688626317.tar",
+          "sha256": "b5076312d0e8aa9e9aabba02ea475916ac12ff2564927ab1d8354dd7e8270c6f",
+          "size": 56260832,
+          "compiled": "2023-07-06 14:49:43"
+        }
+      ]
+    },
+    {
+      "model": "a1300",
+      "type": "ROUTER",
+      "version": "4.2.1",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2023-04-14 21:22:05",
+      "notes_html": "<h2>Bug Fixes</h2>\n<p>Fixed a problem where the WiFi configuration page showed unavailable channel options.<br>\nFixed a problem where NordVPN could not resolve DNS after keeping settings upgrade.<br>\nFixed a problem where GL-MT3000 failed to recognize USB3.0 modem.<br>\nFixed a problem where the IPV6 rate limiting does not take effect.<br>\nFixed a problem where GL-MT3000 failed to repeat to iPhone 13 and TP-LINK ACR700.<br>\nFixed a memory leak problem in GL-MT3000 when using QCM protocol.<br>\nFixed a probabilistic issue where GL-MT3000 could not apply OpenVPN username and password.<br>\nFixed switch button not taking effect when parental control is enabled on GL-A1300.<br>\nFixed a BUG where clients could not access the internet after failover.<br></p>\n<h2>Optimizations</h2>\n<p>Disabled nginx access logs.<br>\nOptimized the MWAN3 online detection threshold.<br>\nOptimized the synchronization of configuration files in abnormal situations.<br>\nOptimized the repeater scan time of GL-MT3000.<br></p>\n<h2>Software Upgrade</h2>\n<p>Upgraded AdguardHome to V0.107.26.<br></p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-a1300-4.2.1-0414-1681478660.img",
+          "url": "https://fw.gl-inet.com/firmware/a1300/release/openwrt-a1300-4.2.1-0414-1681478660.img",
+          "sha256": "ee19d727a315a5ddf96aa0c0fd1f441e169773be97f691fe5c500c5fbcdb961c",
+          "size": 58458112,
+          "compiled": "2023-04-14 21:22:05"
+        },
+        {
+          "name": "openwrt-a1300-4.2.1-0414-1681478660.tar",
+          "url": "https://fw.gl-inet.com/firmware/a1300/release/openwrt-a1300-4.2.1-0414-1681478660.tar",
+          "sha256": "bd3034300fc9b1ea896d322e319172335b301b4cc54df9c83c442760915864e5",
+          "size": 56260154,
+          "compiled": "2023-04-14 21:22:05"
+        }
+      ]
+    },
+    {
+      "model": "a1300",
+      "type": "ROUTER",
+      "version": "4.2.0",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2023-03-09 23:44:24",
+      "notes_html": "<h2>Optimization</h2>\n<p>Improved IPv6 LAN Mode options. Separates the native and passthrough modes.<br>\nImproved the results and hints of the DDNS test.<br>\nImproved drop-in gateway feature with DHCP-based solution to increase stability.<br>\nImproved LED lighting logic to ensure consistency with the UI.<br>\nImproved interaction for MAC address cloning.<br>\nImproved networking status alerts in Internet page.<br>\nImproved interface tracking settings description for Multi-WAN.<br>\nImproved login page with automatic focus to password input box.<br>\nImproved VPN client configuration file view with files sorted by name.<br>\nImproved the switch name in the VPN global options for whether the GL.iNet service uses VPN or not.<br>\nImproved the interaction of set read-only users to read-write users in network storage.<br>\nImproved ADGuard Home feature to support seeing which client the request is coming from.<br></p>\n<h2>Language</h2>\n<p>Added German language.<br></p>\n<h2>New feature</h2>\n<p>Added Parental Control feature.<br>\nAdded Zerotier feature.<br>\nAdded Tailscale feature.<br>\nAdded Clear Traffic Statistics button for in client page.<br>\nAdded DHCP Gateway option for LAN.<br>\nAdded SSID Visibility option for guest Wi-Fi.<br>\nAdded support for GoodCloud alerts when new clients join.<br>\nAdded support for comments for domain and IP profiles in VPN policy.<br></p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-a1300-4.2.0-0309-1678376771.img",
+          "url": "https://fw.gl-inet.com/firmware/a1300/release/openwrt-a1300-4.2.0-0309-1678376771.img",
+          "sha256": "cb43dc0b62996854230615c0b5d83d6b0df08b8eb1332c809e068e8507806dc1",
+          "size": 60030976,
+          "compiled": "2023-03-09 23:44:24"
+        },
+        {
+          "name": "openwrt-a1300-4.2.0-0309-1678376771.tar",
+          "url": "https://fw.gl-inet.com/firmware/a1300/release/openwrt-a1300-4.2.0-0309-1678376771.tar",
+          "sha256": "1e58be296816523200ffa598bbd4b71c3fb7a9335c7af191988cd47c287929cf",
+          "size": 57724739,
+          "compiled": "2023-03-09 23:44:24"
+        }
+      ]
+    },
+    {
+      "model": "a1300",
+      "type": "ROUTER",
+      "version": "4.1.2",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2022-12-27 15:38:51",
+      "notes_html": "<h2>Network</h2>\n<p>Fix portal page jump before setup device<br>\nFix ddns detection error<br></p>\n<h2>Repeater</h2>\n<p>Fix deleting saved Wi-Fis will cause crash<br>\nFix for repeating Wi-Fi with WPA2 EAP will fail<br>\nFix the Wi-Fi events could not be monitored on reboot<br>\nFix repeating first connection after reboot will prompt password error<br></p>\n<h2>VPN</h2>\n<p>Add VPN Cascading feature<br></p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-a1300-4.1.2-1227-1672126828.img",
+          "url": "https://fw.gl-inet.com/firmware/a1300/release/openwrt-a1300-4.1.2-1227-1672126828.img",
+          "sha256": "2ec769dac8426a58949df385b4f2f14b3f5a7d398e032bf78ebee81e1f08868e",
+          "size": 50987008,
+          "compiled": "2022-12-27 15:38:51"
+        },
+        {
+          "name": "openwrt-a1300-4.1.2-1227-1672126828.tar",
+          "url": "https://fw.gl-inet.com/firmware/a1300/release/openwrt-a1300-4.1.2-1227-1672126828.tar",
+          "sha256": "846d9c855dbf29d739ea70638f75db9be179cc657504d79a7c676f21129b0132",
+          "size": 48978844,
+          "compiled": "2022-12-27 15:38:51"
+        }
+      ]
+    },
+    {
+      "model": "a1300",
+      "type": "ROUTER",
+      "version": "4.1.0",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2022-11-05 17:34:17",
+      "notes_html": "<h2>Wireless</h2>\n<ol>\n<li>Fix occasional non-broadcast of Guest Wi-Fi after router reboot.<br></li>\n<li>Fix incorrect display of Guest Wi-Fi in Bridge/AP/Extender/WDS mode.<br></li>\n<li>Fix memory leaks.<br></li>\n<li>Fix Guest Wi-Fi will fail when repeating.<br></li>\n</ol>\n<h2>Network Storage</h2>\n<ol>\n<li>Add quick setup share feature.<br></li>\n<li>Fix the WAN interface not getting the address due to network storage.<br></li>\n<li>Add support for exFAT<br></li>\n</ol>\n<h2>Network</h2>\n<ol>\n<li>Add Multi-WAN feature.<br></li>\n<li>Add IGMP Snooping feature.<br></li>\n<li>Fix DDNS not working in Bridge/AP/Extender/WDS mode.<br></li>\n<li>Fix the Extender mode does not work when Override DNS Settings for All Clients is enabled.<br></li>\n<li>Fix WDS mode not working when WAN port is used as LAN port.<br></li>\n<li>Fix the WAN/LAN mode of WAN port can not be switched in MAC Clone status.<br></li>\n<li>Fix Wi-Fi exception after modifying the LAN IP.<br></li>\n<li>Fix for IPv6 settings being lost when upgrading firmware with kept settings.<br></li>\n</ol>\n<h2>System</h2>\n<ol>\n<li>Add Overview feature.<br></li>\n<li>Add Scheduled Tasks feature.<br></li>\n<li>Add reminder dialog for new version upgrade.<br></li>\n<li>Fix web logout exception after synchronization timezone.<br></li>\n</ol>\n<h2>Repeater</h2>\n<ol>\n<li>Fix issue to ensure that deleting saved Wi-Fis does not cause crash.<br></li>\n<li>Fix for repeating Wi-Fi with WPA2 EAP will fail.<br></li>\n<li>Add error message that repeating fails due to MAC Clone<br></li>\n</ol>\n<h2>Internet</h2>\n<ol>\n<li>Add VLAN ID setting entry in PPPoE mode.<br></li>\n<li>Fix unplugging the cable in Static mode will reset the static IP Settings.<br></li>\n</ol>\n<h2>Nginx</h2>\n<ol>\n<li>Fix Nginx memory leak.<br></li>\n</ol>\n<h2>Clients</h2>\n<ol>\n<li>Add device type and name modification feature.<br></li>\n<li>Add device list sorting feature.<br></li>\n<li>Optimize the speed display to show the average speed of the last 3 minutes.<br></li>\n</ol>\n<h2>VPN</h2>\n<ol>\n<li>Add Tor feature.<br></li>\n<li>Optimize the display of the proxy mode switch button to make it more eye-catching.<br></li>\n<li>Added a wizard to setup VPN Client.<br></li>\n<li>Add the start VPN button to the list of configuration files on the VPN Client page.<br></li>\n<li>Add the restriction rule to prevent the upload of OpenVPN configuration files with different encryption methods to the same group.<br></li>\n<li>Fix uploading larger zip files that would fail.<br></li>\n<li>Add a limit on the number of configuration files within an upload zip file, not more than 1000 per zip file.<br></li>\n<li>Fix the failure to add the same routing rule as the deleted one.<br></li>\n<li>Add error message for failure to decompress uploaded files.<br></li>\n</ol>\n<h2>GoodCloud</h2>\n<ol>\n<li>Fix multiple MQTT processes appearing.<br></li>\n<li>Fix router cannot refresh the binding information after GoodCloud is bound.<br></li>\n<li>Fix RTTY cannot connect.<br></li>\n</ol>\n<h2>UI</h2>\n<ol>\n<li>Optimize the structure of the side feature menu bar.<br></li>\n<li>Fix the occasional error message.<br></li>\n</ol>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-a1300-4.1.0-1105-1667640857.img",
+          "url": "https://fw.gl-inet.com/firmware/a1300/release/openwrt-a1300-4.1.0-1105-1667640857.img",
+          "sha256": "7f85b74c8712ffd8a4a71f74957e02431e3935601477d1c969ab6859a76a8478",
+          "size": 50724864,
+          "compiled": "2022-11-05 17:34:17"
+        },
+        {
+          "name": "openwrt-a1300-4.1.0-1105-1667640857.tar",
+          "url": "https://fw.gl-inet.com/firmware/a1300/release/openwrt-a1300-4.1.0-1105-1667640857.tar",
+          "sha256": "42df68a8213957694158c243566ee6d57c61be1b31d2126d9dfb54fbe36af75e",
+          "size": 48745448,
+          "compiled": "2022-11-05 17:34:17"
+        }
+      ]
+    },
+    {
+      "model": "a1300",
+      "type": "ROUTER",
+      "version": "4.0.0",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2022-09-07 10:51:40",
+      "notes_html": "",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-a1300-4.0.0-0907-1662519100.img",
+          "url": "https://fw.gl-inet.com/firmware/a1300/release/openwrt-a1300-4.0.0-0907-1662519100.img",
+          "sha256": "c68b024278a180fd429c3b368ca522f577d9905861f4287c920ca9696a9d9197",
+          "size": 48365568,
+          "compiled": "2022-09-07 10:51:40"
+        },
+        {
+          "name": "openwrt-a1300-4.0.0-0907-1662519100.tar",
+          "url": "https://fw.gl-inet.com/firmware/a1300/release/openwrt-a1300-4.0.0-0907-1662519100.tar",
+          "sha256": "fda913633637731c1fd4ebfb77038f171fadbb2c447b2be1d945ae327c79f296",
+          "size": 46408568,
+          "compiled": "2022-09-07 10:51:40"
+        }
+      ]
+    }
+  ]
+}

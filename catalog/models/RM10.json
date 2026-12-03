@@ -1,0 +1,197 @@
+{
+  "code": "RM10",
+  "name": "GL-RM10 Comet Pro",
+  "type": "KVM",
+  "versions": [
+    {
+      "model": "RM10",
+      "type": "KVM",
+      "version": "1.10.3",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-11-24 08:49:48",
+      "notes_html": "<ul>\n<li>Fixed vulnerability vdb-submit-1112986 and hardened rtty security.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "glkvm-RM10-1.10.3-1122-1795347044.img",
+          "url": "https://fw.gl-inet.com/kvm/rm10/release/glkvm-RM10-1.10.3-1122-1795347044.img",
+          "sha256": "6ef5d59f011440c3914713fa0bc0efee61ebd0d44567fc4eb157397876e889bd",
+          "size": 309914250,
+          "compiled": "2026-11-22 19:30:44"
+        }
+      ]
+    },
+    {
+      "model": "RM10",
+      "type": "KVM",
+      "version": "1.9.1",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-11-12 11:23:03",
+      "notes_html": "<h2>New Features</h2>\n<ul>\n<li>\n<p>Delay mode configuration: Users can customize the device's delay mode.</p>\n</li>\n<li>\n<p>Language support: Added Japanese language support.</p>\n</li>\n<li>\n<p>Function expansion: Added support for the third-party feature Netbird.</p>\n</li>\n<li>\n<p>Display settings: Allow customizing the screen display via the web console.</p>\n</li>\n<li>\n<p>Enterprise network support: Added compatibility with enterprise encrypted Wi-Fi (supports EAP-TLS and MSCHAPv2 only).</p>\n</li>\n<li>\n<p>Privacy protection: Added privacy screen loop-out feature.</p>\n</li>\n<li>\n<p>Mouse operation optimization: Added an option to swap left and right mouse buttons.</p>\n</li>\n<li>\n<p>Beta program: Users can now join the beta program to test upcoming firmware features.</p>\n</li>\n<li>\n<p>OCR function: Added automatic text recognition, limited to certain languages.</p>\n</li>\n<li>\n<p>Screen function: Added quick configuration support for applications such as Tailscale and Netbird.</p>\n</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>ZeroTier connection: Fixed the issue where the device could not be accessed in certain cases when ZeroTier was enabled.</li>\n</ul>\n<h2>Optimizations</h2>\n<ul>\n<li>\n<p>Connection stability: Improved the issue where disconnections might occur during long-session access via the GLKVM app or glkvm.com.</p>\n</li>\n<li>\n<p>Timezone settings: Allow timezone configuration by city.</p>\n</li>\n<li>\n<p>Login security: Adjusted login token validity from permanent to 12 hours after remote session ends.</p>\n</li>\n<li>\n<p>Virtual device toggle: Device restart is no longer required when enabling or disabling virtual media and related functions; MSD is now disabled by default and requires manual activation.</p>\n</li>\n<li>\n<p>Log security: Added sensitive data masking for system logs.</p>\n</li>\n<li>\n<p>Screen corruption fix: Fixed an issue where screen corruption might occur when using the maximum bitrate with WebRTC FEC (Pion).</p>\n</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "glkvm-RM10-1.9.1-0515-1778807714.img",
+          "url": "https://fw.gl-inet.com/kvm/rm10/release/glkvm-RM10-1.9.1-0515-1778807714.img",
+          "sha256": "8cc3fd0c309ff6524f33ba26645c09f31f83f823a8a12dbefb6f44f0c0312c5a",
+          "size": 368458378,
+          "compiled": "2026-05-15 09:15:14"
+        }
+      ]
+    },
+    {
+      "model": "RM10",
+      "type": "KVM",
+      "version": "1.10.1",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-09-28 14:32:44",
+      "notes_html": "<h2>New Features</h2>\n<ul>\n<li>\n<p>Added two-way video support.</p>\n</li>\n<li>\n<p>Added WebRTC (Native) mode, powered by the Google WebRTC Library for improved streaming performance.</p>\n</li>\n<li>\n<p>Added Data Dashboard to monitor latency, jitter, and other real-time metrics.</p>\n</li>\n<li>\n<p>Added USB Device Manager for centralized management of USB emulation devices.</p>\n</li>\n<li>\n<p>Added a Settings Center with expanded customization options, including fullscreen toolbar preferences.</p>\n</li>\n</ul>\n<h2>Improvements</h2>\n<ul>\n<li>\n<p>Improved device startup speed.</p>\n</li>\n<li>\n<p>Strengthened password policy (minimum 10 characters with at least two character types)to enhance security</p>\n</li>\n<li>\n<p>Added HID support in WebRTC mode for lower keyboard and mouse latency over P2P connections.</p>\n</li>\n<li>\n<p>Added a Caps Lock status indicator for the controlled device.</p>\n</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>\n<p>Fixed microphone crackling reported by some users.</p>\n</li>\n<li>\n<p>Fixed an intermittent bug causing microphone unresponsiveness.</p>\n</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "glkvm-RM10-1.10.1-0924-1790213447.img",
+          "url": "https://fw.gl-inet.com/kvm/rm10/release/glkvm-RM10-1.10.1-0924-1790213447.img",
+          "sha256": "106772ce39a3dc7e98692dec8d89b4b2fe23eda40980daf22de7db5abc9a2ac9",
+          "size": 309865098,
+          "compiled": "2026-09-24 09:30:47"
+        }
+      ]
+    },
+    {
+      "model": "RM10",
+      "type": "KVM",
+      "version": "1.10.0",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-08-24 10:23:56",
+      "notes_html": "<h2>New Features</h2>\n<ul>\n<li>\n<p>Added WebRTC (Native) mode, powered by the Google WebRTC Library for improved streaming performance.</p>\n</li>\n<li>\n<p>Added Data Dashboard to monitor latency, jitter, and other real-time metrics.</p>\n</li>\n<li>\n<p>Added USB Device Manager for centralized management of USB emulation devices.</p>\n</li>\n<li>\n<p>Added a Settings Center with expanded customization options, including fullscreen toolbar preferences.</p>\n</li>\n</ul>\n<h2>Improvements</h2>\n<ul>\n<li>\n<p>Improved device startup speed.</p>\n</li>\n<li>\n<p>Strengthened password policy (minimum 10 characters with at least two character types)to enhance security</p>\n</li>\n<li>\n<p>Added HID support in WebRTC mode for lower keyboard and mouse latency over P2P connections.</p>\n</li>\n<li>\n<p>Added a Caps Lock status indicator for the controlled device.</p>\n</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>\n<p>Fixed microphone crackling reported by some users.</p>\n</li>\n<li>\n<p>Fixed an intermittent bug causing microphone unresponsiveness.</p>\n</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "glkvm-RM10-1.10.0-0821-1787312598.img",
+          "url": "https://fw.gl-inet.com/kvm/rm10/release/glkvm-RM10-1.10.0-0821-1787312598.img",
+          "sha256": "871f8fa905f7e103c63e7834d8dc80b5f93952b7d2757f2d0fd6d019b1dd8f71",
+          "size": 311405194,
+          "compiled": "2026-08-21 19:43:18"
+        }
+      ]
+    },
+    {
+      "model": "RM10",
+      "type": "KVM",
+      "version": "1.8.1",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-03-20 16:13:39",
+      "notes_html": "<h2>New Features</h2>\n<ul>\n<li>EDID Compatibility: Added two EDID configurations (1600x900 and 1080P@120Hz) to improve compatibility with display devices.</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li><p>Resolution Compatibility: For devices that do not support the 1680x1050 resolution, the system will automatically fall back to 1680x1048.</p></li>\n<li><p>Audio Quality: Fixed issues with poor microphone sound quality and intermittent speaker audio.</p></li>\n<li><p>Display Artifact: Resolved occasional minor screen artifacts when switching resolutions.</p></li>\n<li><p>Startup Speed: Fixed slow service startup in offline environments, reducing boot time.</p></li>\n</ul>\n<h2>Improvements</h2>\n<ul>\n<li><p>Reset Optimization: Cloud binding information will be removed after firmware reset.</p></li>\n<li><p>Adapter Compatibility: Improved compatibility for VGA‑to‑HDMI adapters.</p></li>\n<li><p>Image Quality: Optimized image processing logic in Smart mode to enhance user experience under poor network conditions.</p></li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "glkvm-RM10-1.8.1-0312-1773306636.img",
+          "url": "https://fw.gl-inet.com/kvm/rm10/release/glkvm-RM10-1.8.1-0312-1773306636.img",
+          "sha256": "eed673c463b1aca6b8e65d43f6242a53d8f0a0bf1c0a54279f1da2213b48e6ae",
+          "size": 355142282,
+          "compiled": "2026-03-12 17:10:36"
+        }
+      ]
+    },
+    {
+      "model": "RM10",
+      "type": "KVM",
+      "version": "1.8.0",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-03-20 16:12:14",
+      "notes_html": "<h2>New Features</h2>\n<p><strong>Network Connectivity</strong>: Added support for Zerotier.</p>\n<p><strong>Security &amp; Management</strong>: Added support for modifying TLS certificates.</p>\n<p><strong>Protocol &amp; Video Quality</strong>:</p>\n<ul>\n<li>Added WebRTC FEC (Forward Error Correction) mode to enhance performance in poor network conditions.</li>\n<li>Added an option for lossless 20Mbps bitrate.</li>\n</ul>\n<p><strong>View &amp; Control</strong>:</p>\n<ul>\n<li>Added a view settings feature with three display modes, which users can adjust as needed.</li>\n<li>Added the key-holding function for keys on the virtual keyboard.</li>\n<li>Added keyboard compatibility for different operating systems, with support for swapping the Cmd and Ctrl keys.</li>\n<li>Added &ldquo;Key Release Immediately&rdquo; setting (Bad Link Mode), recommended for use in weak network conditions.</li>\n</ul>\n<p><strong>Configuration</strong>: Added a search function in the console for quickly finding configuration options.</p>\n<h2>Optimizations</h2>\n<p><strong>Transmission Performance</strong>:</p>\n<ul>\n<li>Optimized network stability and improved the smoothness of the video stream.</li>\n</ul>\n<p><strong>User Interaction</strong>:</p>\n<ul>\n<li>Optimized multiple UI display issues.</li>\n</ul>\n<p><strong>System &amp; Network</strong>:</p>\n<ul>\n<li>Upgraded Tailscale to version 1.92.5.</li>\n<li>Added support for configuring MSD Vendor and Microphone names in the device spoofing feature.</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed the issue where theme and language settings failed to synchronize across different access clients.</li>\n<li>Fixed an issue where MSD Vendor-related configurations did not take effect.</li>\n<li>Fixed an issue where the right Shift key on some keyboards would not respond when pressed.</li>\n<li>Fixed an issue where the device IP was not immediately updated on the cloud management page after an IP change.</li>\n<li>SSH connections are now prohibited before the system initialization is complete.</li>\n<li>Fixed an issue where Wake-on-LAN (WoL) would incorrectly report an error when Wi-Fi was disabled.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "glkvm-RM10-1.8.0-0204-1770187913.img",
+          "url": "https://fw.gl-inet.com/kvm/rm10/release/glkvm-RM10-1.8.0-0204-1770187913.img",
+          "sha256": "323822beebf80222be439ff452be98423779604dfbdec235b02a9a2e383bff0a",
+          "size": 360434314,
+          "compiled": "2026-02-04 14:51:53"
+        }
+      ]
+    },
+    {
+      "model": "RM10",
+      "type": "KVM",
+      "version": "1.7.2",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-03-20 16:07:53",
+      "notes_html": "<p>This version includes issue fixes aimed at improving system stability, security, and user experience.</p>\n<p><strong>Bug Fixes</strong></p>\n<ul>\n<li>Fixed an issue where the KVM would wake up the display every 5 minutes when the controlled device was powered off or in sleep mode.</li>\n<li>Fixed an issue where Wi-Fi could not be detected in certain scenarios.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "glkvm-RM10-1.7.2-0107-1767774869.img",
+          "url": "https://fw.gl-inet.com/kvm/rm10/release/glkvm-RM10-1.7.2-0107-1767774869.img",
+          "sha256": "b1d053eb17b0986cd04e4fd2b73723698910b32ae296c4cc9882fc6f446ae727",
+          "size": 356332170,
+          "compiled": "2026-01-07 16:34:29"
+        }
+      ]
+    },
+    {
+      "model": "RM10",
+      "type": "KVM",
+      "version": "1.7.0",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-03-20 16:06:35",
+      "notes_html": "<p>This release focuses on new features, bug fixes, and enhancements to improve system stability, security, and user experience.</p>\n<p><strong>New Features</strong></p>\n<ul>\n<li>Support modifying the device hostname directly in the UI.</li>\n<li>Support using external USB drives as expanded storage.</li>\n<li>Support unmuting the microphone via a hotkey.</li>\n<li>Support the cloud-based video wall functionality.</li>\n<li>Support preserving SSH key during system upgrades.</li>\n<li>Support viewing HDMI, USB connection status, and network status on the touchscreen.</li>\n<li>Support previewing the controlled computer&rsquo;s screen on the touchscreen.</li>\n</ul>\n<p><strong>Optimizations &amp; Updates</strong></p>\n<ul>\n<li>Upgrade Tailscale to version 1.90.4.</li>\n<li>Enhance password security policy to prevent brute-force attacks (e.g., IP ban after 10 consecutive failed attempts).</li>\n<li>Update VID/PID to GL.iNet official VID/PID</li>\n<li>Optimize microphone noise issue</li>\n<li>Support sliding left to right on the touchscreen to return to the home screen.</li>\n</ul>\n<p><strong>Bug Fixes</strong></p>\n<ul>\n<li>Fix the issue where the MQTT client frequently reconnected, improving connection stability.</li>\n<li>Fix the issue where the eth0 interface cannot obtain an IPv6 RA address after enabling Tailscale.</li>\n<li>Fix ntp issue</li>\n<li>Fix other known issues</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "glkvm-RM10-1.7.0-1209-1765267412.img",
+          "url": "https://fw.gl-inet.com/kvm/rm10/release/glkvm-RM10-1.7.0-1209-1765267412.img",
+          "sha256": "983d4f726fd4aad1145ecfcd3c5ac13e465dc1aa6a7f1f40c124ade6a70595ff",
+          "size": 356332106,
+          "compiled": "2025-12-09 16:03:32"
+        }
+      ]
+    },
+    {
+      "model": "RM10",
+      "type": "KVM",
+      "version": "1.6.1",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-03-20 16:05:17",
+      "notes_html": "",
+      "partner": null,
+      "files": [
+        {
+          "name": "glkvm-RM10-1.6.1-1016-1760578268.img",
+          "url": "https://fw.gl-inet.com/kvm/rm10/release/glkvm-RM10-1.6.1-1016-1760578268.img",
+          "sha256": "836947c4da880a79928cb229fb169d3ef156a6a587233df5a10d5d2c1d0e0ea1",
+          "size": 309537418,
+          "compiled": "2025-10-16 09:31:08"
+        }
+      ]
+    },
+    {
+      "model": "RM10",
+      "type": "KVM",
+      "version": "1.8.2",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-03-20 15:37:44",
+      "notes_html": "<h2>Optimizations and Fixes</h2>\n<ul>\n<li><p>Fixed network issues: Optimized the NIC autonegotiation mechanism to resolve the issue where the system could not automatically switch to 100 Mbps speed in specific environments, improving network stability.</p></li>\n<li><p>Enhanced access security: Serial port login now requires password authentication (defaults to the firmware password) to prevent unauthorized access and protect device security.</p></li>\n<li><p>Firmware signature verification: Added firmware signature to ensure firmware integrity and authenticity.</p></li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "glkvm-RM10-1.8.2-0319-1773919426.img",
+          "url": "https://fw.gl-inet.com/kvm/rm10/release/glkvm-RM10-1.8.2-0319-1773919426.img",
+          "sha256": "978a8768ec0ee38de49d3757adea152c8be3b3054b94d54a8373ce45e56a549d",
+          "size": 355154570,
+          "compiled": "2026-03-19 19:23:46"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,345 @@
+{
+  "code": "ar750s",
+  "name": "GL-AR750S-EXT Slate",
+  "type": "ROUTER",
+  "versions": [
+    {
+      "model": "ar750s",
+      "type": "ROUTER",
+      "version": "4.3.31",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-11-24 07:07:49",
+      "notes_html": "<h1>V4.3.31</h1>\n<ul>\n<li>Fixed vulnerability vdb-submit-1112986 and hardened rtty security.</li>\n<li>Fixed vulnerability vdb-submit-1112997 by adding configuration and parameter validation to prevent shell injection attacks.</li>\n<li>Applied Linux kernel security patches for CVE-2026-98432 and CVE-2026-99288.</li>\n<li>Updated the CA certificate bundle to version 20260816 and removed trust for the emSign ECC Root CA - G3 root certificate.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "ar750s-4.3.31_release1-439-1124-1795468117.img",
+          "url": "https://fw.gl-inet.com/firmware/ar750s/release4/ar750s-4.3.31_release1-439-1124-1795468117.img",
+          "sha256": "8f2cebf5c25b2265b0e0a74839a45baf965f8d117f37801dd363eddab65205a5",
+          "size": 18613238,
+          "compiled": "2026-11-24 05:08:37"
+        },
+        {
+          "name": "ar750s-4.3.31_release1-439-1124-1795468117.tar",
+          "url": "https://fw.gl-inet.com/firmware/ar750s/release4/ar750s-4.3.31_release1-439-1124-1795468117.tar",
+          "sha256": "8e5b1551a03f2a112bc8ef7f2b24fec96191ea42a06bacb03b026335c64d64ab",
+          "size": 16241654,
+          "compiled": "2026-11-24 05:08:37"
+        }
+      ]
+    },
+    {
+      "model": "ar750s",
+      "type": "ROUTER",
+      "version": "3.0",
+      "stage": "CLEAN",
+      "channel": "clean",
+      "released": "2025-07-02 14:12:34",
+      "notes_html": "",
+      "partner": null,
+      "files": [
+        {
+          "name": "gl-ar750s-3.0-1011_clean.img",
+          "url": "https://fw.gl-inet.com/firmware/ar750s/clean/gl-ar750s-3.0-1011_clean.img",
+          "sha256": "dff836db42fb64fc1d67836d0a768d81bad80618b1d2ee808c9e84d104266c09",
+          "size": 5373952,
+          "compiled": "2025-07-02 14:12:35"
+        },
+        {
+          "name": "gl-ar750s-3.0-1011_clean.tar",
+          "url": "https://fw.gl-inet.com/firmware/ar750s/clean/gl-ar750s-3.0-1011_clean.tar",
+          "sha256": "3250490cc40d1b8f69f867c98c52b0eae4614fc72b6b048cba169e653fe14488",
+          "size": 4464640,
+          "compiled": "2025-07-02 14:12:34"
+        }
+      ]
+    },
+    {
+      "model": "ar750s",
+      "type": "ROUTER",
+      "version": "4.3.25",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2025-04-03 12:30:46",
+      "notes_html": "<h1>V4.3.25</h1>\n<h2>Overview</h2>\n<p>This version fixes some security vulnerabilities.</p>\n<h2>Synchronize Updated Models</h2>\n<p>Opal (GL-SFT1200), Beryl (GL-MT1300), Slate (GL-AR750S), Creta (GL-AR750), Shadow (GL-AR300M), Shadow (GL-AR300M16), Mango (GL-MT300N-V2), Mudi (GL-E750), Spitz (GL-X750), Puli (GL-XE300), Convexa-B (GL-B1300).</p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-ar750s-4.3.25-0403-1743654681.img",
+          "url": "https://fw.gl-inet.com/firmware/ar750s/release4/openwrt-ar750s-4.3.25-0403-1743654681.img",
+          "sha256": "4c0724f3eea9aa6b24388146f44659af83908d6ea1cc4544c03f45f0ca2ac2a3",
+          "size": 18613147,
+          "compiled": "2025-04-03 12:30:46"
+        },
+        {
+          "name": "openwrt-ar750s-4.3.25-0403-1743654681.tar",
+          "url": "https://fw.gl-inet.com/firmware/ar750s/release4/openwrt-ar750s-4.3.25-0403-1743654681.tar",
+          "sha256": "41146b67407b85ca900656be40c6f95e6121de884415a70064124096fe5d9fd0",
+          "size": 16251803,
+          "compiled": "2025-04-03 12:30:46"
+        }
+      ]
+    },
+    {
+      "model": "ar750s",
+      "type": "ROUTER",
+      "version": "4.7.2",
+      "stage": "TESTING",
+      "channel": "testing",
+      "released": "2025-03-31 20:13:11",
+      "notes_html": "<h1>V4.7.2</h1>\n<h2>Overview</h2>\n<p>This version introduces several new features and enhancements that improve the interface interaction for overall user experience.</p>\n<h2>New Features</h2>\n<ul>\n<li>Added device initialization wizard, including administrator and WiFi password, networking, VPN and other core function settings.</li>\n<li>Added the Cloud account login function, supporting device binding to the cloud from the firmware web page.</li>\n<li>Added Domain Name List Subscription function, support VPN policy and parental control to subscribe to online domain name or IP list via URL.</li>\n<li>Added the AP Isolation function.</li>\n<li>Added the Luci Access Restriction function.</li>\n<li>Added the Network Port Management page, supporting scheduled and restart of automatic Ethernet MAC updates, WAN/LAN port switching, and displaying network port negotiation rates.</li>\n<li>Added NordVPN, PIA, Surfshark, Hideme, IPVanish WireGuard VPN, and support AzireVPN registration function.</li>\n</ul>\n<h2>Optimization</h2>\n<ul>\n<li>Optimized the process for manually adding the WireGuard client configuration file and supporting automatic key generation.</li>\n<li>Optimized the process for configuring vendor profiles for VPN clients.</li>\n<li>Optimized Repeater random MAC setting, supporting scheduled and restart of automatic Repeater MAC updates.</li>\n<li>Optimized the flow of Multi-WAN load network status detection.</li>\n<li>Optimized OpenVPN Client functionality to allow modification of configuration file names.</li>\n<li>Optimized page names in the web Administration Panel so that the router is host name appears in the browser tab.</li>\n<li>Optimized page interactions such as interface error messages and inputable drop-down list designs.</li>\n<li>Upgraded Tor to version 0.4.8.9.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-ar750s-4.7.2-0331-1743425421.img",
+          "url": "https://fw.gl-inet.com/firmware/ar750s/testing/openwrt-ar750s-4.7.2-0331-1743425421.img",
+          "sha256": "a684d71fbf1cfe9c89649efccfd15ed59b74d87e80b8ffeb455086cbb8641411",
+          "size": 19792816,
+          "compiled": "2025-03-31 20:13:11"
+        },
+        {
+          "name": "openwrt-ar750s-4.7.2-0331-1743425421.tar",
+          "url": "https://fw.gl-inet.com/firmware/ar750s/testing/openwrt-ar750s-4.7.2-0331-1743425421.tar",
+          "sha256": "b45794c45a8387c78edde690827beecbf3c7e5a583451b711c6223d404e4691a",
+          "size": 17460144,
+          "compiled": "2025-03-31 20:13:11"
+        }
+      ]
+    },
+    {
+      "model": "ar750s",
+      "type": "ROUTER",
+      "version": "4.3.18",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-08-23 17:59:58",
+      "notes_html": "<h1>V4.3.18</h1>\n<h2>Overview</h2>\n<p>This version fixes some security vulnerabilities.</p>\n<h2>Supported models</h2>\n<p>Slate (GL-AR750S), Creta (GL-AR750), Mudi (GL-E750), Shadow (GL-AR300M), Shadow (GL-AR300M16), Mango (GL-MT300N-V2), Puli (GL-XE300), Convexa-B (GL-B1300), Cirrus (GL-AP1300).</p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-ar750s-4.3.18-0823-1724407301.img",
+          "url": "https://fw.gl-inet.com/firmware/ar750s/release4/openwrt-ar750s-4.3.18-0823-1724407301.img",
+          "sha256": "e56f6cca24ada7269f274d2126e729f760375b39deb0dd2527cb546dd7a09cd0",
+          "size": 18613090,
+          "compiled": "2024-08-23 17:59:58"
+        },
+        {
+          "name": "openwrt-ar750s-4.3.18-0823-1724407301.tar",
+          "url": "https://fw.gl-inet.com/firmware/ar750s/release4/openwrt-ar750s-4.3.18-0823-1724407301.tar",
+          "sha256": "42ae2b9d791aa850d741dcfa83f35fd0d1acd5638c9803845d1e65fb72f0b1ee",
+          "size": 16241506,
+          "compiled": "2024-08-23 17:59:58"
+        }
+      ]
+    },
+    {
+      "model": "ar750s",
+      "type": "ROUTER",
+      "version": "4.3.17",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-06-07 00:55:52",
+      "notes_html": "<h1>V4.3.17</h1>\n<h2>Overview</h2>\n<p>This version fixes some security vulnerabilities and other bugs.</p>\n<h2>Supported models</h2>\n<p>Opal (GL-SFT1200), Beryl (GL-MT1300), Slate (GL-AR750S), Creta (GL-AR750), Shadow (GL-AR300M), Shadow (GL-AR300M16), Mango (GL-MT300N-V2), Mudi (GL-E750), Spitz (GL-X750), Puli (GL-XE300), Convexa-B (GL-B1300).</p>\n<h2>Bug fixes</h2>\n<ul>\n<li>Fixed the issue that the Web may show an error message when modifying the Maximum Number of Users or DHCP Gateway in the LAN page.</li>\n<li>Fixed the issue that some disconnected Wi-Fi clients still show online in the client list.</li>\n<li>Fixed the issue that the color of the online upgrade dialog is abnormal under the dark theme.</li>\n<li>Fixed the issue that GL-SFT1200 can not be upgraded online.</li>\n<li>Fixed the issue that the client device cannot access the Internet IPv6 address in Static IPv6 mode of GL-SFT1200.</li>\n<li>Fixed some interface text errors.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-ar750s-4.3.17-0607-1717693049.img",
+          "url": "https://fw.gl-inet.com/firmware/ar750s/release4/openwrt-ar750s-4.3.17-0607-1717693049.img",
+          "sha256": "913649705f9aaf7e10c9887ef70a31cab527be4486201cd0cb2729296ef754e6",
+          "size": 18613698,
+          "compiled": "2024-06-07 00:55:52"
+        },
+        {
+          "name": "openwrt-ar750s-4.3.17-0607-1717693049.tar",
+          "url": "https://fw.gl-inet.com/firmware/ar750s/release4/openwrt-ar750s-4.3.17-0607-1717693049.tar",
+          "sha256": "a7e2fa8a81d6c0166c0dbb9386b4b45a3c4a103bac3c0386cdc537e218e27d8e",
+          "size": 16242114,
+          "compiled": "2024-06-07 00:55:52"
+        }
+      ]
+    },
+    {
+      "model": "ar750s",
+      "type": "ROUTER",
+      "version": "4.3.11",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-03-20 23:56:40",
+      "notes_html": "<h1>V4.3.11</h1>\n<h2>Overview</h2>\n<p>This firmware release provides optimizations, bug fixes, and fixes for security vulnerabilities.</p>\n<h2>Supported Models</h2>\n<p>GL-AR300M,GL-AR300M16,GL-AR750,GL-AR750S,GL-B1300,GL-MT300N-V2,GL-MT1300,GL-SFT1200 and GL-X750</p>\n<h2>New features</h2>\n<ul>\n<li>Added language support for Korean.</li>\n<li>(Only available on GL-X750) Added some software packages: kmod-fs-vfat, kmod-fs-ntfs, kmod-fs-ext4, e2fsprogs.</li>\n</ul>\n<h2>Bug fixes</h2>\n<ul>\n<li>Fixed an issue with GL-MT300N-V2 where the dip switch and the UI display were reversed.</li>\n<li>Fixed an issue with GL-MT300N-V2 where wireless terminals could not obtain an address after successfully switching to the Extend and WDS modes.</li>\n<li>Fixed an issue where two routers acting as the VPN server and the VPN client respectively could not automatically reconnect after disconnection due to network volatility.</li>\n<li>Fixed an issue where client devices connected through an ethernet cable would not automatically reconnect after the LAN IP address was modified.</li>\n<li>Fixed a conflicted that occurred with GL-SFT1200 between PPPoE protocol with VLAN ID and hardware acceleration.</li>\n<li>Fixed an error that happened when a device using PPPoE protocol first switched to the Extender mode and then restored the Route mode.</li>\n<li>Fixed various known vulnerabilities.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-ar750s-4.3.11-0320-1710950296.img",
+          "url": "https://fw.gl-inet.com/firmware/ar750s/release4/openwrt-ar750s-4.3.11-0320-1710950296.img",
+          "sha256": "9aa051f3b408e6e34481f814887844d48122e8a34bd79b95de09b21981c95be0",
+          "size": 18614046,
+          "compiled": "2024-03-20 23:56:40"
+        },
+        {
+          "name": "openwrt-ar750s-4.3.11-0320-1710950296.tar",
+          "url": "https://fw.gl-inet.com/firmware/ar750s/release4/openwrt-ar750s-4.3.11-0320-1710950296.tar",
+          "sha256": "720bab77fecfa9928d50f52d102e527eb658c1c65de746533980804b59345ab7",
+          "size": 16211792,
+          "compiled": "2024-03-20 23:56:40"
+        }
+      ]
+    },
+    {
+      "model": "ar750s",
+      "type": "ROUTER",
+      "version": "4.3.10",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-02-06 17:07:59",
+      "notes_html": "<h1>V4.3.10</h1>\n<h2>Overview</h2>\n<p>This version mainly includes optimizations, bug fixes, and security vulnerability resolutions, as shown below.</p>\n<p>This release is available for the following models:<br />\nGL-AR300M Shadow<br />\nGL-AR300M16 Shadow<br />\nGL-AR750 Creta<br />\nGL-AR750S-EXT Slate<br />\nGL-B1300 Convexa-B<br />\nGL-MT300N-V2 Mango<br />\nGL-MT1300 Beryl</p>\n<h2>Bug fixes</h2>\n<ul>\n<li>Fixed deadlock issue in mwan3.</li>\n</ul>\n<h2>Vulnerability fixes</h2>\n<ul>\n<li>Fixed a vulnerability that allowed arbitrary upload files to be created or modified through the API. (CVE-2023-47464)</li>\n<li>Fixed an unauthorized remote code inclusion vulnerability in the webDAV file server. (CVE-2023-47463)</li>\n<li>Fixed an issue of bypassing Nginx authentication through a Lua string pattern matching vulnerability. (CVE-2023-50919)</li>\n<li>Fixed an issue where users bypassed authentication or access control measures by assigning the same session ID each time they restarted. (CVE-2023-50920)</li>\n<li>Fixed an issue where calling the add_user interface in the system module could allow root access. (CVE-2023-50921)</li>\n<li>Fixed a vulnerability that allowed arbitrary shell commands to be executed through carefully crafted package names. (CVE-2023-46454)</li>\n<li>Fixed a path traversal vulnerability in the OpenVPN client file upload, which could lead to arbitrary file writes. (CVE-2023-46455, CVE-2023-46456)</li>\n<li>Fixed a vulnerability that allowed an attacker who stole the AdminToken cookie to upload a crontab-formatted file to a specific directory and wait for it to execute, thereby executing arbitrary code. (CVE-2023-50922)</li>\n<li>Fixed an injection vulnerability in the gl_system_log and gl_crash_log interface in the logread module, which allows arbitrary shell commands to be executed via JSON parameters. (CVE-2023-50445)</li>\n<li>Fixed an injection vulnerability in the upgrade_online interface of the upgrade module, which allowed arbitrary shell commands to be executed through JSON parameters. (CVE-2023-50445)</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-ar750s-4.3.10-0206-1707210568.img",
+          "url": "https://fw.gl-inet.com/firmware/ar750s/release4/openwrt-ar750s-4.3.10-0206-1707210568.img",
+          "sha256": "74f2cbec2c38d1de617c4c5f3180d77b968fed4c766129a6e657345398d2d0c7",
+          "size": 18745846,
+          "compiled": "2024-02-06 17:07:59"
+        },
+        {
+          "name": "openwrt-ar750s-4.3.10-0206-1707210568.tar",
+          "url": "https://fw.gl-inet.com/firmware/ar750s/release4/openwrt-ar750s-4.3.10-0206-1707210568.tar",
+          "sha256": "94d2e880171a5ac963e4af65c697173f14b7c1ae0b853b7d72181cf32e15edbf",
+          "size": 16366070,
+          "compiled": "2024-02-06 17:07:59"
+        }
+      ]
+    },
+    {
+      "model": "ar750s",
+      "type": "ROUTER",
+      "version": "4.3.7",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2023-09-13 15:44:49",
+      "notes_html": "<h2>Cautions</h2>\n<ul>\n<li>Your settings can <strong>NOT</strong> be kept when upgrading to this version from 3.x. Please backup your settings first.</li>\n<li>This version firmware does <strong>NOT</strong> include the following features:\n<ul>\n<li>File Sharing</li>\n<li>Captive Portal</li>\n<li>Automatic Upgrade</li>\n<li>RS485</li>\n<li>GPS</li>\n<li>Mesh</li>\n</ul>\n</li>\n<li>This admin panel does <strong>NOT</strong> include the following languages:\n<ul>\n<li>French</li>\n<li>Korean</li>\n<li>Russian</li>\n</ul>\n</li>\n<li>Limited by CPU performance and storage space, this version firmware also does <strong>NOT</strong> include Network Storage fature. (Allow users to install via plug-in after exroot)</li>\n</ul>\n<h2>OpenWrt Upgrade</h2>\n<ul>\n<li>Built based on OpenWrt 22.03.4 (AR300,AR750,AR750S,X300B,X750,XE300,MT300N-V2,MT1300,E750).</li>\n<li>Built based on OpenWrt 21.02.2 (B1300).</li>\n<li>Built based on OpenWrt 18.06 (SFT1200).</li>\n</ul>\n<h2>New Features</h2>\n<ul>\n<li>Added Scheduled Tasks feature.</li>\n<li>Added Overview page to display system loading and set LED.</li>\n<li>Added Multi-WAN feature, allowing users to switch between failover and load balancing modes.</li>\n<li>Added Drop-in Gateway feature.</li>\n</ul>\n<h2>Optimization</h2>\n<ul>\n<li>Refactored and optimized System Architecture.</li>\n<li>Redesigned interface UI.</li>\n<li>Optimized sidebar structure.</li>\n<li>Refactored and optimized repeater feature.</li>\n<li>Refactored and optimized VPN features.</li>\n<li>Refactored and optimized clients feature.</li>\n<li>Optimized Cellular Settings feature.</li>\n<li>Optimized DNS faeture.</li>\n<li>Optimized MAC Clone feature, which has been renamed to MAC address.</li>\n<li>Optimized IPv6 feature with the addition of Native mode.</li>\n<li>Optimized Guest Wi-Fiwith the addition of SSID Visibility option.</li>\n<li>Optimized DDNS Test.</li>\n<li>Optimized connections with GoodCloud.</li>\n</ul>\n<h2>BUG fix</h2>\n<ul>\n<li>Fixed the TTL settings not taking effect when fw4 is used.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-ar750s-4.3.7-0913-1694591157.img",
+          "url": "https://fw.gl-inet.com/firmware/ar750s/release4/openwrt-ar750s-4.3.7-0913-1694591157.img",
+          "sha256": "a78e2c2e0b4657552ed325cd6fafa35b10de9cd1146b84284c68116155582481",
+          "size": 19007810,
+          "compiled": "2023-09-13 15:44:49"
+        },
+        {
+          "name": "openwrt-ar750s-4.3.7-0913-1694591157.tar",
+          "url": "https://fw.gl-inet.com/firmware/ar750s/release4/openwrt-ar750s-4.3.7-0913-1694591157.tar",
+          "sha256": "176236202c7d01d24ef5357418afc817bfb183c963f27167ee56d805f7e02888",
+          "size": 16621890,
+          "compiled": "2023-09-13 15:44:49"
+        }
+      ]
+    },
+    {
+      "model": "ar750s",
+      "type": "ROUTER",
+      "version": "3.216",
+      "stage": "LEGACY",
+      "channel": "legacy",
+      "released": "2023-03-21 17:40:41",
+      "notes_html": "<h2>System</h2>\n<ol>\n<li>Based on openwrt 19.07.8  (AR150,MIFI,AR300M,USB150,N300,AR750,AR750S,X750,E750,XE300,MT1300,MT300N-V2,MV1000)<br></li>\n<li>Based on QSDK11 (B1300,S1300,AP1300,B2200,AX1800)<br></li>\n<li>Based on Siflower SDK (SF1200,SFT1200)<br></li>\n</ol>\n<h2>Security</h2>\n<ol>\n<li>Fixed shell injection vulnerabilities.<br></li>\n</ol>\n<h2>New features</h2>\n<ol>\n<li>Support upgrade to sdk4.x.<br></li>\n</ol>\n<h2>Important bugfix</h2>\n<ol>\n<li>Fixed SF1200/SFT1200 VPN data leaks.<br></li>\n<li>Fixed MT300N-V2 switch does not reset after the network is restarted.<br></li>\n<li>Fixed X750 wireless initialization exception.<br></li>\n<li>Fixed B2200 WiFi mac error.<br></li>\n<li>Fixed B2200 MESH clients display error.<br></li>\n<li>Fixed B2200 MESH link instability.<br></li>\n<li>Fixed B2200 MESH status LED display error.<br></li>\n<li>Fixed B2200 MESH network failure after the upgrade.<br></li>\n<li>Fixed B2200 MESH sub-router web error message.<br></li>\n<li>Fixed AX1800 USB output is powered off because the manual modem reset.<br></li>\n<li>Fixed Wireguard client reconnect failure in some scenarios.<br></li>\n<li>Fixed Error occurs when the wireguare client name contains spaces.<br></li>\n</ol>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-ar750s-3.216-0321-1679391641.img",
+          "url": "https://fw.gl-inet.com/firmware/ar750s/release/openwrt-ar750s-3.216-0321-1679391641.img",
+          "sha256": "ba40149d1339001650f800b7f2893b9b70f92b8065d3ee75390c4688bd9d2fc0",
+          "size": 18481486,
+          "compiled": "2023-03-21 17:40:41"
+        },
+        {
+          "name": "openwrt-ar750s-3.216-0321-1679391641.tar",
+          "url": "https://fw.gl-inet.com/firmware/ar750s/release/openwrt-ar750s-3.216-0321-1679391641.tar",
+          "sha256": "c4e5df3038c85dd9790c3eea0be5826e79edf71d2be1a4766d17d6221b311905",
+          "size": 15339854,
+          "compiled": "2023-03-21 17:40:41"
+        }
+      ]
+    },
+    {
+      "model": "ar750s",
+      "type": "ROUTER",
+      "version": "3.215",
+      "stage": "LEGACY",
+      "channel": "legacy",
+      "released": "2022-09-21 11:55:20",
+      "notes_html": "<h2>System</h2>\n<ol>\n<li>Based on openwrt 19.07.8  (AR150,MIFI,AR300M,USB150,N300,AR750,AR750S,X750,E750,XE300,MT1300,MT300N-V2,MV1000)<br></li>\n<li>Based on QSDK11 (B1300,S1300,AP1300,B2200)<br></li>\n<li>Based on Siflower SDK (SF1200,SFT1200)<br></li>\n</ol>\n<h2>Security</h2>\n<ol>\n<li>Synchronously repair OpenWrt 19.07.10 CVE.(AR150,MIFI,AR300M,USB150,N300,AR750,AR750S,X750,E750,XE300,MT1300,MT300N-V2,MV1000).<br></li>\n</ol>\n<h2>New feature</h2>\n<ol>\n<li>SF1200/SFT1200 WIFI supports WPA3 Personal Security.<br></li>\n<li>Modem add Verizon,Visible support.<br></li>\n<li>Modem add QFirehose tools.<br></li>\n<li>Modem add SIM puk detection.<br></li>\n<li>Guest wifi supports IPv6.<br></li>\n</ol>\n<h2>Optimize</h2>\n<ol>\n<li>Optimized the handling mode of Modem Reset.<br></li>\n<li>Optimize AT instructions:AT+COPS=?.<br></li>\n</ol>\n<h2>Important bugfix</h2>\n<ol>\n<li>Fixed MT1300 using MAC Clone causing wifi to not work properly.<br></li>\n<li>Fixed MT1300 cannot relay Fritzbox's wifi.<br></li>\n<li>Fixed MT1300 HNAT causes VPN data leakage.<br></li>\n<li>Fixed MT300N-V2 unable to change wifi password when using MAC Clone.<br></li>\n<li>Fixed MT300N-V2 cannot relay special characters SSID.<br></li>\n<li>Fixed MT300N-V2 data leak caused by switch bridge during startup.<br></li>\n<li>Fixed MT300N-V2 removes WPA3 because it is not yet supported.<br></li>\n<li>Fixed TxPower batch modification in GoodCloud not working.<br></li>\n<li>Fixed the control logic conflict of traffic statistics switch between router and Goodcloud. <br></li>\n<li>Fixed WireGuard manual edit allowedip parsing error.<br></li>\n<li>Fixed the WireGuard server whose IP address is DDNS cannot be automatically reconnected after the IP address changes.<br></li>\n<li>Fixed override DNS causes internet access failure in extender mode.<br></li>\n</ol>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-ar750s-3.215-0921-1663732520.img",
+          "url": "https://fw.gl-inet.com/firmware/ar750s/release/openwrt-ar750s-3.215-0921-1663732520.img",
+          "sha256": "af2779ca04d71bb064439e70a24aebd1c16bb79a85e35010a0dbb163efcbb38e",
+          "size": 18481486,
+          "compiled": "2022-09-21 11:55:20"
+        },
+        {
+          "name": "openwrt-ar750s-3.215-0921-1663732520.tar",
+          "url": "https://fw.gl-inet.com/firmware/ar750s/release/openwrt-ar750s-3.215-0921-1663732520.tar",
+          "sha256": "11d73b3c4aa7c55b13043642a6abea220a2374c0e2a1621443a0e36f1b09a825",
+          "size": 15360334,
+          "compiled": "2022-09-21 11:55:20"
+        }
+      ]
+    },
+    {
+      "model": "ar750s",
+      "type": "ROUTER",
+      "version": "3.105",
+      "stage": "LEGACY",
+      "channel": "legacy",
+      "released": "2020-12-07 15:34:16",
+      "notes_html": "<h2>New features</h2>\n<p>Supported traffic statistics in bridge mode<br>\nSupported OpenVPN bridge<br>\nSupported NextDNS personal ID<br>\nFile sharing supported closing LAN sharing and supports shared folder selection<br>\nOpenVPN server supported CHACHA20-POLY1305 encryption<br>\nOpenVPN server supported Authentication option setting<br>\nWireguard server supported local network access switch<br>\nThe modem supported QCM protocol, SMS forwarding, adding Auth, Proto, TTL, and other configuration options (MIFI, X750, E750, X1200)<br>\nSupported MCU setting (E750)<br>\nSupported AdGuardHome (S1300)<br></p>\n<h2>Software upgrade</h2>\n<p>Openssl upgraded to 1.1.1d<br>\nOpenvpn upgraded to 2.5.0<br></p>\n<h2>Optimization</h2>\n<p>Optimized real-time traffic statistics and reduce CPU load<br>\nOptimized MQTT<br>\nOptimized 4G to WiFi speed (MIFI,X750,E750)<br>\nOptimized the number of X1200 5G client connections<br></p>\n<h2>Language</h2>\n<p>Supported Russian<br>\nFixed the problem of incomplete and inaccurate translation of some languages<br></p>\n<h2>UI</h2>\n<p>Added VPN status indicator icon to the navigation page<br>\nAdded quick navigation to Wireguard client commercial configuration<br>\nRemoved the import method with JSON format in Wireguard client<br></p>\n<h2>Important bug fix</h2>\n<p>Fixed the problem that AdGuardHome cannot be upgraded<br>\nFixed MV1000 memory leak problem<br>\nFixed tethering problem with iOS14 system<br>\nFixed the problem that port 53 is exposed to the WAN after opening Override DNS Settings for All Clients<br>\nFixed the problem that the client of the router cannot access the address of the Wireguard server when using Wireguard client<br>\nFixed the problem that the Wireguard client AllowedIPs parameter does not take effect<br>\nFixed the problem that Mullvad WireGuard needs to manually modify the MTU to 1380<br>\nFixed the X1200 dual-module IP exchange problem<br>\nFixed the problem that some websites cannot be opened after using VPN policy (AR750S, X1200)<br>\nFixed other known issues<br></p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-ar750s-3.105-1207-1607326456.img",
+          "url": "https://fw.gl-inet.com/firmware/ar750s/release/openwrt-ar750s-3.105-1207-1607326456.img",
+          "sha256": "33e31bdd7da00589c4696c23457b373b99588b03f386b0722a270e8c5de93c1d",
+          "size": 16908288,
+          "compiled": "2020-12-07 15:34:16"
+        },
+        {
+          "name": "openwrt-ar750s-3.105-1207-1607326456.tar",
+          "url": "https://fw.gl-inet.com/firmware/ar750s/release/openwrt-ar750s-3.105-1207-1607326456.tar",
+          "sha256": "d6e64086fc24cf08d33ac907d445d7d6f130b7f216f12eadeb59ac35038fdbfc",
+          "size": 15820800,
+          "compiled": "2020-12-07 15:34:16"
+        }
+      ]
+    },
+    {
+      "model": "ar750s",
+      "type": "ROUTER",
+      "version": "3.104",
+      "stage": "LEGACY",
+      "channel": "legacy",
+      "released": "2020-04-27 22:57:57",
+      "notes_html": "<h2>New features</h2>\n<p>Added Korean.<br>\nAdded hint in vpn page.<br></p>\n<h2>Fixed problems</h2>\n<p>Fixed the problem that tcpdump was unable to catch the ingree data pack.<br>\nFixed tethering problem with Samsung S10 phone.<br>\nFixed the problem that the web was unable to access due to 443,83,80 port settings of vpn server.<br>\nFixed PPP CVE-8597 security vulnerability.<br>\nFixed opkg CVE-7982 security vulnerability.<br></p>\n<h2>Improvements</h2>\n<p>Optimized the vpn conflict testing.<br>\nOptimized the port forwarding function.<br>\nOptimized wireless rate from setting mode to working mode and bandwidth mode.<br></p>\n<h2>Others</h2>\n<p>Modified the page tag.<br>\nDisabled ipv6 function by default due to leak problem.<br></p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-ar750s-3.104-0427-1587999477.img",
+          "url": "https://fw.gl-inet.com/firmware/ar750s/release/openwrt-ar750s-3.104-0427-1587999477.img",
+          "sha256": "faeee81ce291a47192438e512e5322718af3f2eb4a1da1877cbf3e1c78b29cf0",
+          "size": 15728640,
+          "compiled": "2020-04-27 22:57:57"
+        },
+        {
+          "name": "openwrt-ar750s-3.104-0427-1587999477.tar",
+          "url": "https://fw.gl-inet.com/firmware/ar750s/release/openwrt-ar750s-3.104-0427-1587999477.tar",
+          "sha256": "de3ed3035475fb086767d0774c21f5dad5b07788562981af6989d9a920b4539e",
+          "size": 14755840,
+          "compiled": "2020-04-27 22:57:57"
+        }
+      ]
+    }
+  ]
+}

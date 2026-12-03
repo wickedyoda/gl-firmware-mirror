@@ -1,0 +1,83 @@
+{
+  "code": "s20otbr",
+  "name": "GL-S20 (Thread Firmware)",
+  "type": "IOT",
+  "versions": [
+    {
+      "model": "s20otbr",
+      "type": "IOT",
+      "version": "2.1.1",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-06-24 12:15:56",
+      "notes_html": "",
+      "partner": null,
+      "files": [
+        {
+          "name": "s20otbr-2.1.1-0623.tar",
+          "url": "https://fw.gl-inet.com/firmware/s20otbr/release/s20otbr-2.1.1-0623.tar",
+          "sha256": "e914925a40e6fa9a496e08aa02782cc362ac789a3cd83747c445e16732f1cb56",
+          "size": 22303232,
+          "compiled": "2026-06-24 20:09:00"
+        }
+      ]
+    },
+    {
+      "model": "s20otbr",
+      "type": "IOT",
+      "version": "2.0.1",
+      "stage": "TESTING",
+      "channel": "testing",
+      "released": "2025-07-02 14:12:33",
+      "notes_html": "<h1>V2.0.1-B1</h1>\n<h2>Overview</h2>\n<p>Compared to v2.0.0-R1, this version added Openthread REST API and can access to Home Assistant.</p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "s20otbr-2.0.1-1212.tar",
+          "url": "https://fw.gl-inet.com/firmware/s20otbr/testing/s20otbr-2.0.1-1212.tar",
+          "sha256": "587493e78fa30c482ccc8640c9cc3eb60e0000b36bc1acf4f24f667911df76aa",
+          "size": 22312960,
+          "compiled": "2025-07-02 14:12:33"
+        }
+      ]
+    },
+    {
+      "model": "s20otbr",
+      "type": "IOT",
+      "version": "2.0.0",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-11-04 16:37:35",
+      "notes_html": "<h1>V2.0.0-R1</h1>\n<h2>Overview</h2>\n<p>This version has some new features and fixes some known issues about Thread. It also improves the performance of the system, and the following describes the specific updates.</p>\n<h2>New Features</h2>\n<ul>\n<li>Supported upgrading each other between Thread firmware and Bluetooth firmware.</li>\n<li>Supported log file generation.</li>\n<li>Added LED indicator control.</li>\n<li>Supported custom commissioner credential.</li>\n</ul>\n<h2>Improvements</h2>\n<ul>\n<li>Upgraded to ESP-IDF-v5.1.3.</li>\n<li>Reduced some unneccessary logs output.</li>\n</ul>\n<h2>Bug fixes</h2>\n<ul>\n<li>Fixed thread role not upgrading to router.</li>\n<li>Fixed CoAP data packets issue.</li>\n<li>Fixed some issues related to repeater.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "s20otbr-2.0.0-1104.tar",
+          "url": "https://fw.gl-inet.com/firmware/s20otbr/release/s20otbr-2.0.0-1104.tar",
+          "sha256": "3a295054da54e35c22663ce1edc650245596f6f7c19f0f3fb2f62693cc838df6",
+          "size": 22261760,
+          "compiled": "2024-11-04 16:37:35"
+        }
+      ]
+    },
+    {
+      "model": "s20otbr",
+      "type": "IOT",
+      "version": "1.0.5",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2023-10-11 14:40:27",
+      "notes_html": "<h1>V1.0.5 - Sep 10,2023</h1>\n<p>1.add hardware version adaption\n2.add http fetch headers error exist handle</p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "s20otbr-1.0.5-1011.tar",
+          "url": "https://fw.gl-inet.com/firmware/s20otbr/release/s20otbr-1.0.5-1011.tar",
+          "sha256": "2d110a15bd62afb17d8f5d9ed9b9f80f00862550703ad133934205e9634b1842",
+          "size": 22224896,
+          "compiled": "2023-10-11 14:40:27"
+        }
+      ]
+    }
+  ]
+}

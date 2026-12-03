@@ -1,0 +1,159 @@
+{
+  "code": "be6500",
+  "name": "GL-BE6500 Flint 3e",
+  "type": "ROUTER",
+  "versions": [
+    {
+      "model": "be6500",
+      "type": "ROUTER",
+      "version": "4.9.2",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-11-25 01:04:00",
+      "notes_html": "<h1>V4.9.2</h1>\n<ul>\n<li>Fixed vulnerability VDB-submit-1113491 and enhanced the security protection of NAS identity authentication.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "be6500-4.9.2_release1-1087-1124-1795505843.bin",
+          "url": "https://fw.gl-inet.com/firmware/be6500/release/be6500-4.9.2_release1-1087-1124-1795505843.bin",
+          "sha256": "3e3bbf4c6754f6b301549a43e67acf9d0b0b6dfb1dd69be93265364984c431ae",
+          "size": 107743630,
+          "compiled": "2026-11-24 15:37:23"
+        }
+      ]
+    },
+    {
+      "model": "be6500",
+      "type": "ROUTER",
+      "version": "4.9.1",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-11-23 06:35:53",
+      "notes_html": "<h1>V4.9.1</h1>\n<h2>Overview</h2>\n<p><strong>To keep your device secure, we strongly recommend upgrading to the latest version immediately.</strong>\nThis release fixes a vulnerability in the cloud platform’s remote management that could lead to unauthorized access to affected devices and the installation of malware.</p>\n<h2>Improvements and Enhancements</h2>\n<ul>\n<li><strong>Security</strong>: Strengthened the security of the cloud-based remote management service.</li>\n<li><strong>Kernel</strong>: Incorporated the security patch for CVE-2026-98432 and CVE-2026-99288.</li>\n<li><strong>Tor</strong>: Updated to version 0.4.9.15.</li>\n<li><strong>CA certificates</strong>: Updated the CA certificate bundle to version 20260816 and added “emSign ECC Root CA - G3” to the blocklist.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "be6500-4.9.1_release1-1086-1123-1795368283.bin",
+          "url": "https://fw.gl-inet.com/firmware/be6500/release/be6500-4.9.1_release1-1086-1123-1795368283.bin",
+          "sha256": "9d0272088d63c21b9e9da55a417c39636cd4c4d8bb8fd6dabe6902ce3800f60a",
+          "size": 107744664,
+          "compiled": "2026-11-23 01:24:43"
+        }
+      ]
+    },
+    {
+      "model": "be6500",
+      "type": "ROUTER",
+      "version": "4.11.0",
+      "stage": "TESTING",
+      "channel": "testing",
+      "released": "2026-11-11 20:28:26",
+      "notes_html": "<h1>V4.11.0</h1>\n<h2>Overview</h2>\n<p>This release introduces new Mesh, GL.iNet Account, network monitoring, security, and VLAN features, alongside major enhancements to DNS, VPN, SQM, QoS, and traffic statistics. It also brings DPI-based intelligent traffic management, IoT network isolation, cellular profile management, ACL, expanded encrypted DNS options, and multiple service integrations.</p>\n<h2>Cautions</h2>\n<ul>\n<li><strong>Parental Controls</strong>: Due to a comprehensive feature redesign, existing configurations will not be preserved during this upgrade. Please back up your settings and reconfigure them after the update.</li>\n<li><strong>VPN Failover</strong>: With the introduction of multi-node selection and intra-tunnel failover, the legacy inter-tunnel failover feature has been removed. Upgrading with configuration retention will enable the Kill Switch by default across all tunnels. Please back up your settings prior to upgrading.</li>\n</ul>\n<h2>New Features</h2>\n<ul>\n<li><strong>Network Quality</strong>: Adds GL.iNet Score, latency/jitter/packet loss metrics, real-time rate display, active speed tests, and Bufferbloat grading.</li>\n<li><strong>Security Scan</strong>: Scans Wi-Fi safety, WAN exposure, app security, and firmware status; provides a security score, risk list, and quick fixes.</li>\n<li><strong>VLAN</strong>: Adds native VLAN support based on IEEE 802.1Q for logical network segmentation, enhancing isolation and resource management efficiency.</li>\n<li><strong>UPnP</strong>: Adds global UPnP controls and supports toggle switches, automatic mapping lists, and manual deletion.</li>\n<li><strong>Mesh</strong>: Adds EasyMesh-compliant networking using local Mesh Nodes.</li>\n<li><strong>GL.iNet Account</strong>: Introduces a centralized profile page for viewing and managing GL.iNet account services.</li>\n<li><strong>DPI (Deep Packet Inspection)</strong>: Delivers traffic statistics, content filtering, and intelligent QoS.</li>\n<li><strong>IoT Network Isolation</strong>: Creates dedicated networks for IoT devices.</li>\n<li><strong>Cellular Profile Management</strong>: Supports cellular profile management and online APN database updates.</li>\n<li><strong>ACL (Access Control List)</strong>: Controls network traffic based on protocol, source/destination IP, and port rules.</li>\n<li><strong>Tailscale Exit Node</strong>: Supports running the router as a Tailscale exit node with IP masquerade.</li>\n</ul>\n<h2>Optimizations &amp; Enhancements</h2>\n<ul>\n<li><strong>DNS</strong>: Introduces a centralized DNS dashboard for WAN, VPN, Manual, and Encrypted DNS with clear active-status indicators. Expands encrypted DNS support to DoH, DoT, and DoQ, adds more DNS provider options, and enables manual encrypted DNS server configuration.</li>\n<li><strong>VPN</strong>: Expands VPN capabilities with MFA support for Surfshark and Windscribe, and integrates X-VPN with AmneziaWG 2.0 obfuscation support. Adds IP address and DNS conflict detection for cascaded VPN configurations.</li>\n<li><strong>SQM</strong>: Improves multi-WAN, guest network, IoT, and VLAN handling; rules now auto-sync queues and AutoRate instances upon interface changes. Intelligently optimizes network queues to reduce latency and jitter under high load.</li>\n<li><strong>QoS</strong>: Unifies configuration entry, adds mutually exclusive policy modes, and optimizes UDP small-packet prioritization for Gaming mode.</li>\n<li><strong>Data Statistics</strong>: Upgrades traffic visibility with client filtering, bar charts, and pie charts.</li>\n<li><strong>Port Forwarding</strong>: Automatically performs one-to-one mapping for external and internal port ranges.</li>\n<li><strong>Multi-WAN IPv6</strong>: Activates IPv6 connection status tracking automatically when IPv6 is enabled.</li>\n<li><strong>Firmware Upgrade Control</strong>: Adds option to disable automatic detection and cancel in-progress downloads.</li>\n<li><strong>Offline Client Cleanup</strong>: Automatically removes offline clients from the Client page.</li>\n<li><strong>Address Reservation Hostname</strong>: Supports custom hostname configuration for address reservations.</li>\n<li><strong>Tailscale</strong>: Upgrades to version 1.92.5.</li>\n<li><strong>GoodPAS</strong>: Renames AstroWarp to GoodPAS.</li>\n<li><strong>GoodCloud</strong>: Streamlines the account binding process and adds an option to clear cloud account data during a factory reset.</li>\n<li><strong>Tor</strong>: Upgrades to version 0.4.9.15.</li>\n<li><strong>ca-certificates</strong>: Upgrades to version 20260816 and adds the blacklist entry 'emSign ECC Root CA - G3'.</li>\n<li><strong>dnsmasq</strong>: Updates <code>dnsmasq</code> to v2.92 to incorporate upstream security fixes; applies the CVE-2026-47703 patch for AdGuard Home and upgrades AdGuard Home to v0.107.73.</li>\n<li><strong>kernel</strong>: Merges the CVE-2026-98432 security patch.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "be6500-4.11.0_beta1-1201-1111-1794371296.bin",
+          "url": "https://fw.gl-inet.com/firmware/be6500/testing/be6500-4.11.0_beta1-1201-1111-1794371296.bin",
+          "sha256": "782a8260ef8ba206173d55bea688785a594e15607b1bf6cfa00e0ddaebc67dad",
+          "size": 115615794,
+          "compiled": "2026-11-11 12:28:16"
+        }
+      ]
+    },
+    {
+      "model": "be6500",
+      "type": "ROUTER",
+      "version": "4.9.0",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-08-13 14:48:59",
+      "notes_html": "<h1>V4.9.0</h1>\n<h2>Cautions</h2>\n<ul>\n<li><strong>Parental Controls</strong>: Due to a comprehensive feature redesign, existing configurations will not be preserved during this upgrade. Please back up your settings and reconfigure them after the update.</li>\n<li><strong>VPN Failover</strong>: With the introduction of multi-node selection and intra-tunnel failover, the legacy inter-tunnel failover feature has been removed. Upgrading with configuration retention will enable the Kill Switch by default across all tunnels. Please back up your settings prior to upgrading.</li>\n</ul>\n<h2>Overview</h2>\n<p>This release introduces core network intelligence capabilities like DPI and SQM, adds dedicated IoT networks and Cellular Profile management, delivers an overhauled VPN architecture with improved WireGuard performance, and rolls out key optimizations across protocols and system security.</p>\n<h2>New Features</h2>\n<ul>\n<li><strong>DPI (Deep Packet Inspection)</strong>: Introduces deep packet inspection to enable granular data statistics, content filtering, and intelligent QoS.</li>\n<li><strong>SQM (Smart Queue Management)</strong>: Adds smart queue management to intelligently optimize network queues, reducing latency and jitter under heavy load.</li>\n<li><strong>IoT Network</strong>: Adds support for creating isolated, dedicated networks specifically for IoT devices.</li>\n<li><strong>Cellular Management</strong>: Introduces Cellular Profile management along with online APN database updates.</li>\n<li><strong>Access Control List (ACL)</strong>: Introduces ACL rules to restrict network traffic based on protocol, source/destination IP, and port numbers.</li>\n</ul>\n<h2>Optimizations &amp; Enhancements</h2>\n<h3>VPN &amp; Security Protocols</h3>\n<ul>\n<li><strong>WireGuard Performance</strong>: Optimizes WireGuard performance for higher throughput and lower CPU overhead under heavy traffic.</li>\n<li><strong>VPN Dashboard Redesign</strong>: Overhauls the entire VPN dashboard, core interactive workflows, and client profile controls. Adds batch selection and deletion capabilities for VPN clients.</li>\n<li><strong>VPN Scaling &amp; Failover</strong>: Introduces multi-node selection for VPN tunnels with automatic node failover.</li>\n<li><strong>Expanded Protocol Support</strong>: Integrates support for the AmneziaWG 2.0 obfuscation protocol. Adds PureVPN and Windscribe support via WireGuard, and includes a toggle to enable/disable specific profiles in WireGuard Server.</li>\n</ul>\n<h3>Core UI &amp; UX Redesign</h3>\n<ul>\n<li><strong>Wireless &amp; Cellular</strong>: Redesigns the Wireless UI and consolidates cellular capabilities into a unified interface to streamline network provisioning and monitoring.</li>\n<li><strong>Parental Controls</strong>: Streamlines the setup wizard, offering basic device management, internet schedules, and web content filtering.</li>\n</ul>\n<h3>System &amp; Network Services</h3>\n<ul>\n<li><strong>Encrypted DNS</strong>: Enhances encrypted DNS with DoH, DoT, and DoQ support, expands DNS provider options, and enables manual server configuration.</li>\n<li><strong>Tailscale</strong>: Upgrades Tailscale to v1.92.5 and adds support for running the router as a Tailscale exit node with an IP masquerading option.</li>\n<li><strong>System &amp; Clients</strong>: Adds a manual cancel option for in-progress firmware downloads, implements automatic offline client cleanup, and supports custom Hostnames for Address Reservation.</li>\n<li><strong>Network Tweaks</strong>: Automatically activates IPv6 connection status tracking in Multi-WAN when IPv6 is enabled. Upgrades port forwarding to automatically perform one-to-one mapping for port ranges.</li>\n<li><strong>Component Upgrades</strong>: Upgrades AdGuard Home to v0.107.73.</li>\n</ul>\n<h2>Bug Fixes &amp; Security</h2>\n<ul>\n<li><strong>Security Patches</strong>: Updates <code>dnsmasq</code> to v2.92 to incorporate upstream security fixes; applies the CVE-2026-47703 patch for AdGuard Home.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "be6500-4.9.0_release2-1084-0811-1786450006.bin",
+          "url": "https://fw.gl-inet.com/firmware/be6500/release/be6500-4.9.0_release2-1084-0811-1786450006.bin",
+          "sha256": "98ad5c4ed520b8b32dcc9e08c0f5ead314fa43e2ec89b430a4f52897845dbe7b",
+          "size": 106962891,
+          "compiled": "2026-08-11 20:06:46"
+        }
+      ]
+    },
+    {
+      "model": "be6500",
+      "type": "ROUTER",
+      "version": "4.8.8",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-06-06 17:51:36",
+      "notes_html": "<h1>V4.8.8</h1>\n<h2>Overview</h2>\n<p>This version fixes some bugs.</p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "be6500-4.8.8_release2-889-0529-1780042744.bin",
+          "url": "https://fw.gl-inet.com/firmware/be6500/release/be6500-4.8.8_release2-889-0529-1780042744.bin",
+          "sha256": "54c2e80d709de986c659b10faadb920ac2a0bb31c11f62f0e730739a68c8a493",
+          "size": 93849835,
+          "compiled": "2026-05-29 16:19:04"
+        }
+      ]
+    },
+    {
+      "model": "be6500",
+      "type": "ROUTER",
+      "version": "4.8.7",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-01-12 10:50:55",
+      "notes_html": "<h1>V4.8.7</h1>\n<h2>Overview</h2>\n<p>This version fixes some bugs.</p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "be6500-4.8.7_release1-887-0105-1767608701.bin",
+          "url": "https://fw.gl-inet.com/firmware/be6500/release/be6500-4.8.7_release1-887-0105-1767608701.bin",
+          "sha256": "12344a4748d9739faea88afc8207d342a8b84f642c61f422da1f8dc2368591aa",
+          "size": 93849835,
+          "compiled": "2026-01-05 18:25:01"
+        }
+      ]
+    },
+    {
+      "model": "be6500",
+      "type": "ROUTER",
+      "version": "4.8.6",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2025-12-29 09:13:09",
+      "notes_html": "<h1>V4.8.6</h1>\n<h2>Overview</h2>\n<p>This version fixes some bugs.</p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "be6500-4.8.6_release2-887-1201-1764578732.bin",
+          "url": "https://fw.gl-inet.com/firmware/be6500/release/be6500-4.8.6_release2-887-1201-1764578732.bin",
+          "sha256": "6a1c23dd31f8a4221f7c102e8e16a5f2baf088183a40abf766ea316eed59eef6",
+          "size": 93849835,
+          "compiled": "2025-12-01 16:45:32"
+        }
+      ]
+    },
+    {
+      "model": "be6500",
+      "type": "ROUTER",
+      "version": "4.8.5",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2025-11-12 10:46:32",
+      "notes_html": "<h1>V4.8.5</h1>\n<h2>Overview</h2>\n<p>This version fixes bugs related to repeater and IPv6.</p>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed the issue of network instability after the repeater was disconnected.</li>\n<li>Fixed some bugs about IPv6</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "be6500-4.8.5_release3-885-1112-1762917675.bin",
+          "url": "https://fw.gl-inet.com/firmware/be6500/release/be6500-4.8.5_release3-885-1112-1762917675.bin",
+          "sha256": "58f8381b84ac4c5d8d2137f926eba52d0a4d3ec699494b39c13b63527726485d",
+          "size": 93850139,
+          "compiled": "2025-11-12 10:46:32"
+        }
+      ]
+    }
+  ]
+}

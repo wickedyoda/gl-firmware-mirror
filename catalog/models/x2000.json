@@ -1,0 +1,235 @@
+{
+  "code": "x2000",
+  "name": "GL-X2000 Spitz Plus",
+  "type": "ROUTER",
+  "versions": [
+    {
+      "model": "x2000",
+      "type": "ROUTER",
+      "version": "4.7.19",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-12-03 10:31:07",
+      "notes_html": "<h1>V4.7.19</h1>\n<ul>\n<li>Fixed vulnerability vdb-submit-1112986 and hardened rtty security.</li>\n<li>Fixed vulnerability vdb-submit-1112997 by adding configuration and parameter validation to prevent shell injection attacks.</li>\n<li>Applied Linux kernel security patches for CVE-2026-98432 and CVE-2026-99288.</li>\n<li>Updated the CA certificate bundle to version 20260816 and removed trust for the emSign ECC Root CA - G3 root certificate.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "x2000-4.7.19_release1-878-1202-1796221806.bin",
+          "url": "https://fw.gl-inet.com/firmware/x2000/release/x2000-4.7.19_release1-878-1202-1796221806.bin",
+          "sha256": "d2150e415156543a4d39778847188eb78111b4ece6abac23ebbe83869a29c157",
+          "size": 72264609,
+          "compiled": "2026-12-02 22:30:06"
+        }
+      ]
+    },
+    {
+      "model": "x2000",
+      "type": "ROUTER",
+      "version": "4.7.15",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-11-25 01:31:43",
+      "notes_html": "<h1>V4.7.15</h1>\n<ul>\n<li>Fixed vulnerability VDB-submit-1113491 and enhanced the security protection of NAS identity authentication.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "x2000-4.7.15_release1-871-1124-1795505373.bin",
+          "url": "https://fw.gl-inet.com/firmware/x2000/release/x2000-4.7.15_release1-871-1124-1795505373.bin",
+          "sha256": "74f814018492b0f18d6795b755625ae4e63a14ba35fbd2379e8263cb0e5725c9",
+          "size": 72264367,
+          "compiled": "2026-11-24 15:29:33"
+        }
+      ]
+    },
+    {
+      "model": "x2000",
+      "type": "ROUTER",
+      "version": "4.7.14",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-11-23 03:43:10",
+      "notes_html": "<h1>V4.7.14</h1>\n<h2>Overview</h2>\n<p><strong>To keep your device secure, we strongly recommend upgrading to the latest version immediately.</strong>\nThis release fixes a vulnerability in the cloud platform’s remote management that could lead to unauthorized access to affected devices and the installation of malware.</p>\n<h2>Improvements and Enhancements</h2>\n<ul>\n<li><strong>Security</strong>: Strengthened the security of the cloud-based remote management service.</li>\n<li><strong>Kernel</strong>: Incorporated the security patch for CVE-2026-98432 and CVE-2026-99288.</li>\n<li><strong>Tor</strong>: Updated to version 0.4.9.15.</li>\n<li><strong>CA certificates</strong>: Updated the CA certificate bundle to version 20260816 and added emSign ECC Root CA - G3 to the blocklist.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "x2000-4.7.14_release1-870-1122-1795362109.bin",
+          "url": "https://fw.gl-inet.com/firmware/x2000/release/x2000-4.7.14_release1-870-1122-1795362109.bin",
+          "sha256": "57b7283fe465d5c8deaa10d8818936afcc8ef9b1e8c9a0cc1886ecb428c62e13",
+          "size": 72264888,
+          "compiled": "2026-11-22 23:41:49"
+        }
+      ]
+    },
+    {
+      "model": "x2000",
+      "type": "ROUTER",
+      "version": "4.10.0",
+      "stage": "TESTING",
+      "channel": "testing",
+      "released": "2026-11-12 11:35:32",
+      "notes_html": "<h1>V4.10.0</h1>\n<h2>Overview</h2>\n<p>This release focuses on security hardening and component updates.</p>\n<h2>Optimizations &amp; Enhancements</h2>\n<ul>\n<li><strong>kernel</strong>: Merges the CVE-2026-98432 security patch.</li>\n<li><strong>ca-certificates</strong>: Upgrades to version 20260816 and adds the blacklist entry emSign ECC Root CA - G3.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "x2000-4.10.0_beta2-1120-1112-1794451695.bin",
+          "url": "https://fw.gl-inet.com/firmware/x2000/testing/x2000-4.10.0_beta2-1120-1112-1794451695.bin",
+          "sha256": "330a4fccf13424c8d3a696a63324676b130058f9d7c67bf78a8e90f104c2f833",
+          "size": 86682696,
+          "compiled": "2026-11-12 10:48:15"
+        }
+      ]
+    },
+    {
+      "model": "x2000",
+      "type": "ROUTER",
+      "version": "4.9.0",
+      "stage": "TESTING",
+      "channel": "testing",
+      "released": "2026-07-29 15:58:58",
+      "notes_html": "<h1>V4.9.0</h1>\n<h2>Cautions</h2>\n<ul>\n<li>Due to cellular code refactoring, the eSIM function on X2000 is unavailable in firmware v4.9 beta, and will be supported in a subsequent release. Due to a comprehensive redesign of the Parental Control feature in V4.9.0, existing configurations for this feature will not be preserved during the upgrade. You will need to reconfigure your settings after the update. Please back up your settings first.</li>\n<li>With the introduction of multi-select configuration and intra-tunnel failover for VPN tunnels in V4.9.0, the inter-tunnel failover feature has been removed. When upgrading with configuration retention, the Kill Switch will be enabled by default in all tunnels. Please back up your settings first.</li>\n</ul>\n<h2>Overview</h2>\n<p>This version introduces several new features and enhancements that improve the interface interaction for the overall user experience.</p>\n<p>This is a beta firmware with only basic testing completed. Please use with caution and contact support@gl-inet.com if you encounter any problems.</p>\n<h2>New Features</h2>\n<ul>\n<li>Added support for DPI (Deep Packet Inspection), providing data statistics, content filtering, and intelligent QoS (Quality of Service).</li>\n<li>Added SQM (Smart Queue Management) to intelligently optimize network queues, reduce latency and jitter.</li>\n<li>Added multi-node selection for VPN tunnels, with automatic failover in case of node failure.</li>\n<li>Added support for PureVPN and Windscribe services under the WireGuard protocol.</li>\n<li>Added an option to enable or disable specific profile configurations in WireGuard Server.</li>\n<li>Added support for creating dedicated networks for IoT devices.</li>\n<li>Added Cellular Profile management and online APN database updates.</li>\n<li>Added ACL (Access Control List) functionality to control network traffic based on rules such as protocol, source IP address, destination IP address, and port number.</li>\n<li>Added support for running the router as a Tailscale exit node and an IP masquerade option.</li>\n<li>Added an option to disable automatic detection and cancel in-progress firmware download.</li>\n<li>Added an automatic cleanup function for offline clients on the Client page.</li>\n<li>Added support for the AmneziaWG 2.0 obfuscation protocol.</li>\n<li>Address Reservation now supports setting a custom Hostname.</li>\n</ul>\n<h2>Optimization</h2>\n<ul>\n<li>Redesigned the VPN functionality, optimizing core interaction flows and visual design for a more intuitive interface and smoother operation.</li>\n<li>Redesigned the Wireless interface by simplifying the layout and unifying the visual hierarchy, making it cleaner and more intuitive.</li>\n<li>Optimized the Cellular interface by integrating cellular features, improving the user experience.</li>\n<li>Optimized encrypted DNS functionality, supporting DoH, DoT, and DoQ encryption methods, along with more DNS provider options, and added the ability to manually configure encrypted DNS servers.</li>\n<li>Improved the Parental Control feature by streamlining the setup process, supporting basic device management, internet time control, and content filtering.</li>\n<li>Upgraded Tailscale to version 1.92.5.</li>\n<li>Upgraded AdGuard Home to version 0.107.73.</li>\n<li>VPN Client now supports batch selection and deletion of configurations.</li>\n<li>Improved the Port Forwarding feature to automatically perform one-to-one mapping for external and internal port ranges.</li>\n<li>When IPv6 is enabled, IPv6 connection status tracking in Multi-WAN is activated automatically.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "x2000-4.9.0_beta1-1082-0728-1785228927.bin",
+          "url": "https://fw.gl-inet.com/firmware/x2000/testing/x2000-4.9.0_beta1-1082-0728-1785228927.bin",
+          "sha256": "9103f9ff1d71877bd072d83eb9372ed5d5ace61095c589eee9153f0c93a91cd3",
+          "size": 93763324,
+          "compiled": "2026-07-28 16:55:27"
+        }
+      ]
+    },
+    {
+      "model": "x2000",
+      "type": "ROUTER",
+      "version": "4.8.2",
+      "stage": "TESTING",
+      "channel": "testing",
+      "released": "2025-09-29 16:39:38",
+      "notes_html": "<h1>V4.8.2</h1>\n<h2>Cautions</h2>\n<p>The OpenWRT version has been upgraded. Please do NOT keep settings when downgrading to an earlier version. Please backup your settings first.</p>\n<h2>Overview</h2>\n<p>This version introduces several new features and enhancements that improve the interface interaction for the overall user experience.</p>\n<h2>New Features</h2>\n<ul>\n<li>Added VPN multi-instance to support enabling multiple VPN clients simultaneously.</li>\n<li>Added VPN composite policy for traffic diversion based on multiple criteria, including source interface, source MAC address, and destination domain/IP.</li>\n<li>Added an option to enable or disable VPN internet access on the Clients page, which is effective only for MAC-based VPN policies.</li>\n<li>Added the isolation feature between the Guest Network and the Upstream network.</li>\n<li>Added HTTPS support for RTTY.</li>\n<li>Added a one-click option to send logs to technical support.</li>\n<li>Added IPv6 support for VPN.</li>\n</ul>\n<h2>Optimization</h2>\n<ul>\n<li>Refactored the Cellular function for improved performance and user interface, supporting more parameter configurations and status displays.</li>\n<li>Redesigned the UI style, improved the Web Admin Panel topology, and introduced new controls to support the presentation of complex services.</li>\n<li>Optimized toggle switch functionality to support Repeater, Wi-Fi and LED light control.</li>\n<li>Optimized the guidance of VPN functionality to simplify usage.</li>\n<li>Optimized VPN configuration to support IPv6.</li>\n<li>Optimized the export of client configuration files for the VPN Server, allowing users to manually enter the server address in the configuration file.</li>\n<li>Optimized the Clients page, supporting quick setting of reserved IP addresses.</li>\n<li>Optimized the Log display to support filtering by Log level, module, and keywords, as well as exporting more debugging information.</li>\n<li>Optimized the device binding functionality of the GoodCloud platform.</li>\n<li>Optimized the display of VPN Server page status information.</li>\n<li>Optimized the Repeater auto-switching logic.</li>\n<li>Improved the ease of use of the AstroWarp functionality.</li>\n<li>Upgraded OpenVPN to version 2.6.12.</li>\n<li>Upgraded Dnscrypt-proxy to version 2.1.5.</li>\n<li>Upgraded Stubby to version 0.4.3.</li>\n<li>Upgraded Zerotier to version 1.14.1.</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed security vulnerability CVE-2025-44018</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-x2000-4.8.2-0929-1759137581.img",
+          "url": "https://fw.gl-inet.com/firmware/x2000/testing/openwrt-x2000-4.8.2-0929-1759137581.img",
+          "sha256": "eda8aee835f5506f8e69e266431224cbb342e8a3ca7fe5faa2816f2b8e3945d3",
+          "size": 82752283,
+          "compiled": "2025-09-29 16:39:38"
+        }
+      ]
+    },
+    {
+      "model": "x2000",
+      "type": "ROUTER",
+      "version": "4.7.13",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2025-06-20 14:18:42",
+      "notes_html": "<h1>V4.7.13</h1>\n<h2>Overview</h2>\n<p>This version includes adjustments to enhance device security.</p>\n<h2>New Features</h2>\n<ul>\n<li>Added Setup guide function.</li>\n<li>Added eSIM function.</li>\n<li>Added Lock Tower function.</li>\n<li>Added serial port encryption.</li>\n<li>Added Tailscale function.</li>\n<li>Added Control D DNS function.</li>\n<li>Added Module Online Upgrade and Module Local Upgrade functions.</li>\n<li>Added a global SSH toggle; the SSH switch can only be enabled if the administrator password is set to a strong password.</li>\n<li>Added modem ip type configuration option.</li>\n</ul>\n<h2>Optimization</h2>\n<ul>\n<li>Added a user privacy policy statement to the initialization wizard page.</li>\n<li>Added a security warning when WiFi security is set to OPEN.</li>\n<li>SSH and serial input are automatically disabled if the administrator password is set to a weak password.</li>\n<li>Added anti-brute-force mechanisms for Samba services, enforcing the use of strong passwords.</li>\n<li>WebDAV protocol uses HTTPS by default, and a security warning is displayed when HTTP is used.</li>\n<li>Optimized the network abnormal traffic protection mechanism, adding flood protection for ICMP and other protocols.</li>\n<li>LuCI functionality is no longer pre-installed; users can install LuCI with one click on the advanced settings page.</li>\n<li>Optimized Nginx log management, adding login and configuration change logs. Logs are automatically synchronized to Flash upon reboot.</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed the problem that Mac addresses were not restored when MAC cloning was performed after LAN switching to WAN and then restoring to LAN.</li>\n<li>Fixed the issue that the relay client in the list kept jumping between online and offline when the whitelist function was enabled on the device client.</li>\n<li>Fixed the problem that Modem cannot dial successfully when setting dialing manually and APN selection is empty.</li>\n<li>Fixed the problem that when WG Client configuration is modified and the configuration name is entered as a space only, the web page reports an error after application.</li>\n<li>Fixed the problem that the SIM card would not switch automatically when the SIM card is abnormal after the SIM card automatic switching function is turned on.</li>\n<li>Fixed an issue in which after adjusting the modem failover priority and rebooting the system, the priority would revert to its default value.</li>\n<li>Fixed the problem that simultaneously modifying the LAN IP and subnet mask resulted in the client is inability to obtain an IP address.</li>\n<li>Fixed the issue where the device had a battery module on the cloud platform base page, but kept spinning around.</li>\n<li>Fixed an issue where the parental control schedule rules displayed incorrectly when switching time zones again due to the time zone discrepancy between the router and the browser.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-x2000-4.7.13-0620-1750402021.img",
+          "url": "https://fw.gl-inet.com/firmware/x2000/release/openwrt-x2000-4.7.13-0620-1750402021.img",
+          "sha256": "83844f777d2cdf6189ad4ccf2719266e45d8d8726348d9b1bd3e01725ead05b5",
+          "size": 72266960,
+          "compiled": "2025-06-20 14:18:42"
+        }
+      ]
+    },
+    {
+      "model": "x2000",
+      "type": "ROUTER",
+      "version": "4.5.26",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2025-03-04 21:31:45",
+      "notes_html": "<h1>V4.5.26</h1>\n<h2>Overview</h2>\n<p>This version mainly fixes some known defects.</p>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed an issue where apn could not be configured via the failover page after enabling failover and rebooting the device.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-x2000-4.5.26-0307-1741096556.img",
+          "url": "https://fw.gl-inet.com/firmware/x2000/release/openwrt-x2000-4.5.26-0307-1741096556.img",
+          "sha256": "80e63f2eb3c8a771cdf33a3e57a62f50fafe8154cad4c8e23be7241d47fb4223",
+          "size": 60336859,
+          "compiled": "2025-03-04 21:31:45"
+        }
+      ]
+    },
+    {
+      "model": "x2000",
+      "type": "ROUTER",
+      "version": "4.5.25",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2025-02-26 16:55:00",
+      "notes_html": "<h1>V4.5.25</h1>\n<h2>Overview</h2>\n<p>This version mainly fixes some known defects.</p>\n<h2>Improvement</h2>\n<ul>\n<li>Removed invalid QMI protocol selection.</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed an issue where IPQ5018 and EG120K could not communicate due to probabilistic channel blocking.</li>\n<li>Fixed the issue of missing file configuration for traffic statistics leading to incorrect traffic data.</li>\n<li>Fixed an issue where the switch card does not dial after the traffic exceeds the limit.</li>\n<li>Fixed the problem that the auto dialer cannot set the APN.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-x2000-4.5.25-0226-1740561614.img",
+          "url": "https://fw.gl-inet.com/firmware/x2000/release/openwrt-x2000-4.5.25-0226-1740561614.img",
+          "sha256": "dbd2b0c2fdd2ed3b5ea7fc8257562d7ad315c311196b1ae6b184210462b51575",
+          "size": 60337158,
+          "compiled": "2025-02-26 16:55:00"
+        }
+      ]
+    },
+    {
+      "model": "x2000",
+      "type": "ROUTER",
+      "version": "4.5.23",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-12-19 19:57:21",
+      "notes_html": "<h2>V4.5.23</h2>\n<h2>Overview</h2>\n<p>This is initial firmware.</p>\n<h2>Improvement</h2>\n<ul>\n<li>Fix memory leaks caused by lua eco and single_open.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-x2000-4.5.23-1219-1734611998.img",
+          "url": "https://fw.gl-inet.com/firmware/x2000/release/openwrt-x2000-4.5.23-1219-1734611998.img",
+          "sha256": "224b39b1b5a0e5f13328f7bf8cd9bf2573c21d2639962e68ab47695618b638de",
+          "size": 60336700,
+          "compiled": "2024-12-19 19:57:21"
+        }
+      ]
+    },
+    {
+      "model": "x2000",
+      "type": "ROUTER",
+      "version": "4.5.20",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-11-22 19:32:53",
+      "notes_html": "<h1>V4.5.20</h1>\n<h2>Overview</h2>\n<p>This version mainly focuses on fixing a few known bugs.</p>\n<h2>Synchronized Updated Model</h2>\n<p>GL-X2000.</p>\n<h2>Improvement</h2>\n<ul>\n<li>Optimize web interface.</li>\n<li>Optimize cellular-related features.</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed an issue where enabling AdGuard Home would reset custom DNS encryption settings during configuration upgrades.</li>\n<li>Fixed an IPv6 connectivity issue where PCs on the LAN side could not ping devices when in IPv6 Passthrough mode.</li>\n<li>Fixed an issue where wireless switching would cause the repeater to disconnect when the repeater was enabled.</li>\n<li>Fixed an issue where the network still displayed the previous name after modifying the Samba service name.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-x2000-4.5.20-1122-1732277845.img",
+          "url": "https://fw.gl-inet.com/firmware/x2000/release/openwrt-x2000-4.5.20-1122-1732277845.img",
+          "sha256": "582549fbe0b5252deaad6a179121bc7c4d62b603b68ed9ce86e1b97848570063",
+          "size": 60337331,
+          "compiled": "2024-11-22 19:32:53"
+        }
+      ]
+    },
+    {
+      "model": "x2000",
+      "type": "ROUTER",
+      "version": "4.5.13",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-10-12 22:22:19",
+      "notes_html": "<h2>V4.5.13</h2>\n<h2>Overview</h2>\n<p>This is initial firmware.</p>\n<h2>Supported Models</h2>\n<p>GL-X2000</p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-x2000-4.5.13-1012-1728745589.img",
+          "url": "https://fw.gl-inet.com/firmware/x2000/release/openwrt-x2000-4.5.13-1012-1728745589.img",
+          "sha256": "425ade50a81937b2cb4f779ad0c2b8daaed9643db5f15b110b44383e8d470b36",
+          "size": 60336749,
+          "compiled": "2024-10-12 22:22:19"
+        }
+      ]
+    }
+  ]
+}

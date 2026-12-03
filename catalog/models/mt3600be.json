@@ -1,0 +1,140 @@
+{
+  "code": "mt3600be",
+  "name": "GL-MT3600BE Beryl 7",
+  "type": "ROUTER",
+  "versions": [
+    {
+      "model": "mt3600be",
+      "type": "ROUTER",
+      "version": "4.9.2",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-11-25 00:57:11",
+      "notes_html": "<h1>V4.9.2</h1>\n<ul>\n<li>Fixed vulnerability VDB-submit-1113491 and enhanced the security protection of NAS identity authentication.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "mt3600be-4.9.2_release1-1049-1124-1795513900.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt3600be/release/mt3600be-4.9.2_release1-1049-1124-1795513900.bin",
+          "sha256": "4cf4c4a4544627124167f59e438b03c5126a41e27b5aa6aa1d02f3a24f8a2257",
+          "size": 81920839,
+          "compiled": "2026-11-24 17:51:40"
+        }
+      ]
+    },
+    {
+      "model": "mt3600be",
+      "type": "ROUTER",
+      "version": "4.9.1",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-11-23 07:15:44",
+      "notes_html": "<h1>V4.9.1</h1>\n<h2>Overview</h2>\n<p><strong>To keep your device secure, we strongly recommend upgrading to the latest version immediately.</strong>\nThis release fixes a vulnerability in the cloud platform’s remote management that could lead to unauthorized access to affected devices and the installation of malware.</p>\n<h2>Improvements and Enhancements</h2>\n<ul>\n<li><strong>Security</strong>: Strengthened the security of the cloud-based remote management service.</li>\n<li><strong>Kernel</strong>: Incorporated the security patch for CVE-2026-98432 and CVE-2026-99288.</li>\n<li><strong>Tor</strong>: Updated to version 0.4.9.15.</li>\n<li><strong>CA certificates</strong>: Updated the CA certificate bundle to version 20260816 and added “emSign ECC Root CA - G3” to the blocklist.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "mt3600be-4.9.1_release1-1048-1123-1795380543.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt3600be/release/mt3600be-4.9.1_release1-1048-1123-1795380543.bin",
+          "sha256": "3fb670beaed6e5143152014bf38a79f6dc184a998e33a18a7354e855cd078e67",
+          "size": 81932118,
+          "compiled": "2026-11-23 04:49:03"
+        }
+      ]
+    },
+    {
+      "model": "mt3600be",
+      "type": "ROUTER",
+      "version": "4.11.0",
+      "stage": "TESTING",
+      "channel": "testing",
+      "released": "2026-11-16 09:18:36",
+      "notes_html": "<h1>V4.11.0</h1>\n<h2>Overview</h2>\n<p>This release introduces new Mesh, GL.iNet Account, network monitoring, security, and VLAN features, alongside major enhancements to DNS, VPN, SQM, QoS, and traffic statistics. It also brings DPI-based intelligent traffic management, IoT network isolation, cellular profile management, ACL, expanded encrypted DNS options, and multiple service integrations.</p>\n<h2>Cautions</h2>\n<ul>\n<li><strong>Parental Controls</strong>: Due to a comprehensive feature redesign, existing configurations will not be preserved during this upgrade. Please back up your settings and reconfigure them after the update.</li>\n<li><strong>VPN Failover</strong>: With the introduction of multi-node selection and intra-tunnel failover, the legacy inter-tunnel failover feature has been removed. Upgrading with configuration retention will enable the Kill Switch by default across all tunnels. Please back up your settings prior to upgrading.</li>\n</ul>\n<h2>New Features</h2>\n<ul>\n<li><strong>Network Quality</strong>: Adds GL.iNet Score, latency/jitter/packet loss metrics, real-time rate display, active speed tests, and Bufferbloat grading.</li>\n<li><strong>Security Scan</strong>: Scans Wi-Fi safety, WAN exposure, app security, and firmware status; provides a security score, risk list, and quick fixes.</li>\n<li><strong>VLAN</strong>: Adds native VLAN support based on IEEE 802.1Q for logical network segmentation, enhancing isolation and resource management efficiency.</li>\n<li><strong>UPnP</strong>: Adds global UPnP controls and supports toggle switches, automatic mapping lists, and manual deletion.</li>\n<li><strong>Mesh</strong>: Adds EasyMesh-compliant networking using local Mesh Nodes.</li>\n<li><strong>GL.iNet Account</strong>: Introduces a centralized profile page for viewing and managing GL.iNet account services.</li>\n<li><strong>DPI (Deep Packet Inspection)</strong>: Delivers traffic statistics, content filtering, and intelligent QoS.</li>\n<li><strong>IoT Network Isolation</strong>: Creates dedicated networks for IoT devices.</li>\n<li><strong>Cellular Profile Management</strong>: Supports cellular profile management and online APN database updates.</li>\n<li><strong>ACL (Access Control List)</strong>: Controls network traffic based on protocol, source/destination IP, and port rules.</li>\n<li><strong>Tailscale Exit Node</strong>: Supports running the router as a Tailscale exit node with IP masquerade.</li>\n</ul>\n<h2>Optimizations &amp; Enhancements</h2>\n<ul>\n<li><strong>DNS</strong>: Introduces a centralized DNS dashboard for WAN, VPN, Manual, and Encrypted DNS with clear active-status indicators. Expands encrypted DNS support to DoH, DoT, and DoQ, adds more DNS provider options, and enables manual encrypted DNS server configuration.</li>\n<li><strong>VPN</strong>: Expands VPN capabilities with MFA support for Surfshark and Windscribe, and integrates X-VPN with AmneziaWG 2.0 obfuscation support. Adds IP address and DNS conflict detection for cascaded VPN configurations.</li>\n<li><strong>SQM</strong>: Improves multi-WAN, guest network, IoT, and VLAN handling; rules now auto-sync queues and AutoRate instances upon interface changes. Intelligently optimizes network queues to reduce latency and jitter under high load.</li>\n<li><strong>QoS</strong>: Unifies configuration entry, adds mutually exclusive policy modes, and optimizes UDP small-packet prioritization for Gaming mode.</li>\n<li><strong>Data Statistics</strong>: Upgrades traffic visibility with client filtering, bar charts, and pie charts.</li>\n<li><strong>Port Forwarding</strong>: Automatically performs one-to-one mapping for external and internal port ranges.</li>\n<li><strong>Multi-WAN IPv6</strong>: Activates IPv6 connection status tracking automatically when IPv6 is enabled.</li>\n<li><strong>Firmware Upgrade Control</strong>: Adds option to disable automatic detection and cancel in-progress downloads.</li>\n<li><strong>Offline Client Cleanup</strong>: Automatically removes offline clients from the Client page.</li>\n<li><strong>Address Reservation Hostname</strong>: Supports custom hostname configuration for address reservations.</li>\n<li><strong>Tailscale</strong>: Upgrades to version 1.92.5.</li>\n<li><strong>GoodPAS</strong>: Renames AstroWarp to GoodPAS.</li>\n<li><strong>GoodCloud</strong>: Streamlines the account binding process and adds an option to clear cloud account data during a factory reset.</li>\n<li><strong>Tor</strong>: Upgrades to version 0.4.9.15.</li>\n<li><strong>ca-certificates</strong>: Upgrades to version 20260816 and adds the blacklist entry 'emSign ECC Root CA - G3'.</li>\n<li><strong>dnsmasq</strong>: Updates <code>dnsmasq</code> to v2.92 to incorporate upstream security fixes; applies the CVE-2026-47703 patch for AdGuard Home and upgrades AdGuard Home to v0.107.73.</li>\n<li><strong>kernel</strong>: Merges the CVE-2026-98432 security patch.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "mt3600be-4.11.0_beta2-1204-1113-1794568402.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt3600be/testing/mt3600be-4.11.0_beta2-1204-1113-1794568402.bin",
+          "sha256": "f7fe329a7d0fb786caa320c7714fdf3fb3215ac83501dbfa55283ea91aa02890",
+          "size": 100278790,
+          "compiled": "2026-11-13 19:13:22"
+        }
+      ]
+    },
+    {
+      "model": "mt3600be",
+      "type": "ROUTER",
+      "version": "4.9.0",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-07-07 17:58:20",
+      "notes_html": "<h1>V4.9.0</h1>\n<h2>Cautions</h2>\n<ul>\n<li>Due to a comprehensive redesign of the Parental Control feature in V4.9.0, existing configurations for this feature will not be preserved during the upgrade. You will need to reconfigure your settings after the update. Please back up your settings first.</li>\n<li>With the introduction of multi-select configuration and intra-tunnel failover for VPN tunnels in V4.9.0, the inter-tunnel failover feature has been removed. When upgrading with configuration retention, the Kill Switch will be enabled by default in all tunnels. Please back up your settings first.</li>\n</ul>\n<h2>Overview</h2>\n<p>This version introduces several new features and enhancements that improve the interface interaction for the overall user experience.</p>\n<h2>New Features</h2>\n<ul>\n<li>Added support for DPI (Deep Packet Inspection), providing data statistics, content filtering, and intelligent QoS (Quality of Service).</li>\n<li>Added SQM (Smart Queue Management) to intelligently optimize network queues, reduce latency and jitter.</li>\n<li>Added multi-node selection for VPN tunnels, with automatic failover in case of node failure.</li>\n<li>Added support for PureVPN and Windscribe services under the WireGuard protocol.</li>\n<li>Added an option to enable or disable specific profile configurations in WireGuard Server.</li>\n<li>Added support for creating dedicated networks for IoT devices.</li>\n<li>Added Cellular Profile management and online APN database updates.</li>\n<li>Added ACL (Access Control List) functionality to control network traffic based on rules such as protocol, source IP address, destination IP address, and port number.</li>\n<li>Added support for running the router as a Tailscale exit node and an IP masquerade option.</li>\n<li>Added an option to disable automatic detection and cancel in-progress firmware download.</li>\n<li>Added an automatic cleanup function for offline clients on the Client page.</li>\n<li>Added support for the AmneziaWG 2.0 obfuscation protocol.</li>\n<li>Address Reservation now supports setting a custom Hostname.</li>\n</ul>\n<h2>Optimization</h2>\n<ul>\n<li>Redesigned the VPN functionality, optimizing core interaction flows and visual design for a more intuitive interface and smoother operation.</li>\n<li>Redesigned Wireless UI with streamlined layout and consistent visual styling for improved simplicity and usability.</li>\n<li>Optimized the Cellular interface by integrating cellular features, improving the user experience.</li>\n<li>Optimized encrypted DNS functionality, supporting DoH, DoT, and DoQ encryption methods, along with more DNS provider options, and added the ability to manually configure encrypted DNS servers.</li>\n<li>Improved the Parental Control feature by streamlining the setup process, supporting basic device management, internet time control, and content filtering.</li>\n<li>Upgraded Tailscale to version 1.92.5.</li>\n<li>Upgraded AdGuard Home to version 0.107.73.</li>\n<li>VPN Client now supports batch selection and deletion of configurations.</li>\n<li>Improved the Port Forwarding feature to automatically perform one-to-one mapping for external and internal port ranges.</li>\n<li>When IPv6 is enabled, IPv6 connection status tracking in Multi-WAN is activated automatically.</li>\n<li>Update the dnsmasq component to version 2.92, incorporating upstream CVE fixes.</li>\n<li>Merge the AdGuardHome CVE-2026-47703 fix patch.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "mt3600be-4.9.0_release1-1046-0702-1783003143.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt3600be/release/mt3600be-4.9.0_release1-1046-0702-1783003143.bin",
+          "sha256": "4c32509876176a04ca32ed7288567be1d31603a7473f592552380c586b66df65",
+          "size": 80993891,
+          "compiled": "2026-07-02 22:39:03"
+        }
+      ]
+    },
+    {
+      "model": "mt3600be",
+      "type": "ROUTER",
+      "version": "4.8.7",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-04-17 12:05:24",
+      "notes_html": "<h1>V4.8.7</h1>\n<h2>Overview</h2>\n<ul>\n<li>This version fixes some bugs.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "mt3600be-4.8.7_release2-951-0415-1776265293.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt3600be/release/mt3600be-4.8.7_release2-951-0415-1776265293.bin",
+          "sha256": "43aed4181b446a1b8846333b20f6bba6dcf436694a0bb17ea56202542c1d879f",
+          "size": 71117497,
+          "compiled": "2026-04-15 23:01:33"
+        }
+      ]
+    },
+    {
+      "model": "mt3600be",
+      "type": "ROUTER",
+      "version": "4.8.5",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-01-24 09:59:47",
+      "notes_html": "<h1>V4.8.5</h1>\n<h2>Overview</h2>\n<ul>\n<li>This release focuses on targeted optimizations of the USB-to-Ethernet data path, improving forwarding performance and link negotiation stability to deliver a better network experience in high-bandwidth scenarios.</li>\n</ul>\n<h2>Optimization</h2>\n<ul>\n<li>Optimized the USB-to-Ethernet forwarding path, significantly enhancing throughput and overall forwarding stability.</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed an issue where the USB 2.5G Ethernet interface failed to negotiate to 2.5 Gbps in certain scenarios.</li>\n<li>Fixed an issue where the wired WAN interface exhibited abnormally low upload throughput, restoring normal upstream performance.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "mt3600be-4.8.5_release2-928-0120-1768922048.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt3600be/release/mt3600be-4.8.5_release2-928-0120-1768922048.bin",
+          "sha256": "33c5c0cbcb0b8c3357c940253109a230b4c3a7eaf68ce2039aba369c21c6199d",
+          "size": 68947653,
+          "compiled": "2026-01-20 23:14:08"
+        }
+      ]
+    },
+    {
+      "model": "mt3600be",
+      "type": "ROUTER",
+      "version": "4.8.4",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2025-12-24 09:36:52",
+      "notes_html": "<h1>V4.8.4</h1>\n<h2>Overview</h2>\n<ul>\n<li>release initial version</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "MT3600BE-4.8.4_release3-923-1206-1765015070.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt3600be/release/MT3600BE-4.8.4_release3-923-1206-1765015070.bin",
+          "sha256": "81d4f14cd7b81cda1e9cb26921d444dc76aa5e59bcfbc160905dbcdae33e823f",
+          "size": 68885160,
+          "compiled": "2025-12-06 17:57:50"
+        }
+      ]
+    }
+  ]
+}

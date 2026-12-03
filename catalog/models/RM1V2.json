@@ -1,0 +1,83 @@
+{
+  "code": "RM1V2",
+  "name": "GL-RM1V2 Comet",
+  "type": "KVM",
+  "versions": [
+    {
+      "model": "RM1V2",
+      "type": "KVM",
+      "version": "1.10.3",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-11-24 08:51:36",
+      "notes_html": "<ul>\n<li>Fixed vulnerability vdb-submit-1112986 and hardened rtty security.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "glkvm-RM1V2-1.10.3-1122-1795347365.img",
+          "url": "https://fw.gl-inet.com/kvm/rm1v2/release/glkvm-RM1V2-1.10.3-1122-1795347365.img",
+          "sha256": "11b347ef7007ce4faf80fcd2b169375885e33cbce7ff0d8bafeb7bb955c8888c",
+          "size": 257321610,
+          "compiled": "2026-11-22 19:36:05"
+        }
+      ]
+    },
+    {
+      "model": "RM1V2",
+      "type": "KVM",
+      "version": "1.10.1",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-10-08 09:53:44",
+      "notes_html": "<h2>New Features</h2>\n<ul>\n<li>\n<p>Added two-way video support.</p>\n</li>\n<li>\n<p>Added WebRTC (Native) mode, powered by the Google WebRTC Library for improved streaming performance.</p>\n</li>\n<li>\n<p>Added Data Dashboard to monitor latency, jitter, and other real-time metrics.</p>\n</li>\n<li>\n<p>Added USB Device Manager for centralized management of USB emulation devices.</p>\n</li>\n<li>\n<p>Added a Settings Center with expanded customization options, including fullscreen toolbar preferences.</p>\n</li>\n</ul>\n<h2>Improvements</h2>\n<ul>\n<li>\n<p>Improved device startup speed.</p>\n</li>\n<li>\n<p>Strengthened password policy (minimum 10 characters with at least two character types)to enhance security</p>\n</li>\n<li>\n<p>Added HID support in WebRTC mode for lower keyboard and mouse latency over P2P connections.</p>\n</li>\n<li>\n<p>Added a Caps Lock status indicator for the controlled device.</p>\n</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>\n<p>Fixed microphone crackling reported by some users.</p>\n</li>\n<li>\n<p>Fixed an intermittent bug causing microphone unresponsiveness.</p>\n</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "glkvm-RM1V2-1.10.1-0903-1788432395.img",
+          "url": "https://fw.gl-inet.com/kvm/rm1v2/release/glkvm-RM1V2-1.10.1-0903-1788432395.img",
+          "sha256": "040872ebe4e088ff965e7892e8d68c646333a71720c689adcfc5fcb8ea239200",
+          "size": 256359050,
+          "compiled": "2026-09-03 18:46:35"
+        }
+      ]
+    },
+    {
+      "model": "RM1V2",
+      "type": "KVM",
+      "version": "1.9.1",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-05-27 18:32:33",
+      "notes_html": "<h2>New Features</h2>\n<ul>\n<li>\n<p>Delay mode configuration: Users can customize the device's delay mode.</p>\n</li>\n<li>\n<p>Language support: Added Japanese language support.</p>\n</li>\n<li>\n<p>Function expansion: Added support for the third-party feature Netbird.</p>\n</li>\n<li>\n<p>Mouse operation optimization: Added an option to swap left and right mouse buttons.</p>\n</li>\n<li>\n<p>Beta Program: Users can now join the beta program to test upcoming firmware features.</p>\n</li>\n<li>\n<p>OCR function: Added automatic text recognition, limited to certain languages.</p>\n</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>ZeroTier connection: Fixed the issue where the device could not be accessed in certain cases when ZeroTier was enabled.</li>\n</ul>\n<h2>Optimizations</h2>\n<ul>\n<li>\n<p>Connection stability: Improved the issue where disconnections might occur during long-session access via the GLKVM app or glkvm.com.</p>\n</li>\n<li>\n<p>Timezone settings: Allow timezone configuration by city.</p>\n</li>\n<li>\n<p>Login security: Adjusted login token validity from permanent to 12 hours after remote session ends.</p>\n</li>\n<li>\n<p>Virtual device toggle: Device restart is no longer required when enabling or disabling virtual media and related functions; MSD is now disabled by default and requires manual activation.</p>\n</li>\n<li>\n<p>Log security: Added sensitive data masking for system logs.</p>\n</li>\n<li>\n<p>Screen corruption fix: Fixed an issue where screen corruption might occur when using the maximum bitrate with WebRTC FEC (Pion).</p>\n</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "glkvm-RM1V2-1.9.1-0525-1779676131.img",
+          "url": "https://fw.gl-inet.com/kvm/rm1v2/release/glkvm-RM1V2-1.9.1-0525-1779676131.img",
+          "sha256": "c1a170f7b1b3e63710d82ef19127b6c37e72b471d34e4a0752f921ea93ff3615",
+          "size": 305267338,
+          "compiled": "2026-05-25 10:28:51"
+        }
+      ]
+    },
+    {
+      "model": "RM1V2",
+      "type": "KVM",
+      "version": "1.8.2",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-04-09 16:37:31",
+      "notes_html": "<h2>New Features</h2>\n<ul>\n<li><p>EDID Compatibility: Added two EDID configurations (1600x900 and 1080P@120Hz) to improve compatibility with display devices.</p></li>\n<li><p>Network Connectivity: Added support for ZeroTier.</p></li>\n<li><p>Security &amp; Management: Added support for modifying TLS certificates.</p></li>\n<li><p>Added a search function in the console for quickly finding configurations.</p></li>\n<li><p>Added WebRTC FEC (Forward Error Correction) mode to enhance performance in poor network conditions.</p></li>\n<li><p>Added an option for lossless 20Mbps bitrate.</p></li>\n<li><p>Added a view settings feature with three display modes for users to adjust as needed.</p></li>\n<li><p>Added the key-holding function for keys on the virtual keyboard.</p></li>\n<li><p>Added keyboard compatibility for different operating systems, with support for swapping the Cmd and Ctrl keys.</p></li>\n<li><p>Added “Key Release Immediately” setting (Bad Link Mode), recommended for use in weak network conditions.</p></li>\n</ul>\n<h2>Optimizations</h2>\n<ul>\n<li><p>Reset Optimization: Cloud binding information will be removed after firmware reset.</p></li>\n<li><p>Adapter Compatibility: Improved compatibility for VGA‑to‑HDMI adapters.</p></li>\n<li><p>Image Quality: Optimized image processing logic in Smart mode to enhance user experience under poor network conditions.</p></li>\n<li><p>Enhanced access security: Serial port login now requires password authentication (defaults to the firmware password) to prevent unauthorized access and protect device security.</p></li>\n<li><p>Firmware signature verification: Added firmware signature to ensure firmware integrity and authenticity.</p></li>\n<li><p>Transmission Performance: Optimized network stability and improved the smoothness of the video stream.</p></li>\n<li><p>User Interaction: Optimized multiple UI display issues.</p></li>\n<li><p>Upgraded Tailscale to version 1.92.5.</p></li>\n<li><p>Added support for configuring MSD Vendor and Microphone names in the device spoofing feature.</p></li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li><p>Fixed network issues: Optimized the NIC autonegotiation mechanism to resolve the issue where the system could not automatically switch to 100 Mbps speed in specific environments, improving network stability.</p></li>\n<li><p>Resolution Compatibility: For devices that do not support the 1680x1050 resolution, the system will automatically fall back to 1680x1048.</p></li>\n<li><p>Audio Quality: Fixed issues with poor microphone sound quality and intermittent speaker audio.</p></li>\n<li><p>Startup Speed: Fixed slow service startup in offline environments, reducing boot time.</p></li>\n<li><p>SSH connections are now prohibited before the system initialization is complete.</p></li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "glkvm-RM1V2-1.8.2-0323-1774242087.img",
+          "url": "https://fw.gl-inet.com/kvm/rm1v2/release/glkvm-RM1V2-1.8.2-0323-1774242087.img",
+          "sha256": "45c1f94ce7689d22d2ff1f170a7eff01ea0fd741e4295e393629ce1e2198edf0",
+          "size": 304206474,
+          "compiled": "2026-03-23 13:01:27"
+        }
+      ]
+    }
+  ]
+}

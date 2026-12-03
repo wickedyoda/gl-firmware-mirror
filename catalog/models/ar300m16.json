@@ -1,0 +1,330 @@
+{
+  "code": "ar300m16",
+  "name": "GL-AR300M16 Shadow",
+  "type": "ROUTER",
+  "versions": [
+    {
+      "model": "ar300m16",
+      "type": "ROUTER",
+      "version": "4.3.31",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-11-24 05:27:47",
+      "notes_html": "<h1>V4.3.31</h1>\n<ul>\n<li>Fixed vulnerability vdb-submit-1112986 and hardened rtty security.</li>\n<li>Fixed vulnerability vdb-submit-1112997 by adding configuration and parameter validation to prevent shell injection attacks.</li>\n<li>Applied Linux kernel security patches for CVE-2026-98432 and CVE-2026-99288.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "ar300m16-4.3.31_release1-484-1124-1795459591.bin",
+          "url": "https://fw.gl-inet.com/firmware/ar300m/release4/ar300m16-4.3.31_release1-484-1124-1795459591.bin",
+          "sha256": "a0227ceb0a5b8d7a88e9838dda5c5c030d2edad96fa5b6b5c0ed3713b96ae247",
+          "size": 14549886,
+          "compiled": "2026-11-24 02:46:31"
+        }
+      ]
+    },
+    {
+      "model": "ar300m16",
+      "type": "ROUTER",
+      "version": "4.3.30",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-11-05 15:28:17",
+      "notes_html": "<h1>V4.3.30</h1>\n<h2>Version Overview</h2>\n<p>This release improves the router's first-time startup process, and fixes some security vulnerabilities.</p>\n<h2>Optimizations &amp; Enhancements</h2>\n<p>Initialization Flow: Updated the first-time configuration interface by adding Wi-Fi settings alongside the existing admin password setup.</p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "ar300m16-4.3.30_release2-481-1103-1793701935.bin",
+          "url": "https://fw.gl-inet.com/firmware/ar300m/release4/ar300m16-4.3.30_release2-481-1103-1793701935.bin",
+          "sha256": "cde202d1b2514946fdbb0d026e693e245d8bd35d28e1cd9d68bdf68ef318ea96",
+          "size": 14484377,
+          "compiled": "2026-11-03 18:32:15"
+        }
+      ]
+    },
+    {
+      "model": "ar300m16",
+      "type": "ROUTER",
+      "version": "3.105",
+      "stage": "TOR",
+      "channel": "tor",
+      "released": "2025-07-02 14:12:35",
+      "notes_html": "",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-ar300m16-tor-3.105.bin",
+          "url": "https://fw.gl-inet.com/firmware/ar300m/tor/openwrt-ar300m16-tor-3.105.bin",
+          "sha256": "5985cb27fe5c49ec273eb2ecd6e5556858019676b7ab9375caed54ce6722f433",
+          "size": 14417924,
+          "compiled": "2025-07-02 14:12:35"
+        }
+      ]
+    },
+    {
+      "model": "ar300m16",
+      "type": "ROUTER",
+      "version": "3.203",
+      "stage": "TOR",
+      "channel": "tor",
+      "released": "2025-07-02 14:12:33",
+      "notes_html": "",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-ar300m16-tor-3.203.bin",
+          "url": "https://fw.gl-inet.com/firmware/ar300m/tor/openwrt-ar300m16-tor-3.203.bin",
+          "sha256": "862c278e521311ecca5f2f6b536ccb6e95fa00b90210c1e376ec6f98907b32d7",
+          "size": 14745928,
+          "compiled": "2025-07-02 14:12:33"
+        }
+      ]
+    },
+    {
+      "model": "ar300m16",
+      "type": "ROUTER",
+      "version": "2.264",
+      "stage": "CLEAN",
+      "channel": "clean",
+      "released": "2025-07-02 14:12:33",
+      "notes_html": "",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-ar300m16-clean-2.264.bin",
+          "url": "https://fw.gl-inet.com/firmware/ar300m/clean/openwrt-ar300m16-clean-2.264.bin",
+          "sha256": "e04c314c47486a60acc09ce02519fa4084dc84238762f676c17b37327234ca61",
+          "size": 3932164,
+          "compiled": "2025-07-02 14:12:33"
+        }
+      ]
+    },
+    {
+      "model": "ar300m16",
+      "type": "ROUTER",
+      "version": "3.0",
+      "stage": "CLEAN",
+      "channel": "clean",
+      "released": "2025-07-02 14:12:31",
+      "notes_html": "",
+      "partner": null,
+      "files": [
+        {
+          "name": "gl-ar300m16-3.0-1011_clean.bin",
+          "url": "https://fw.gl-inet.com/firmware/ar300m/clean/gl-ar300m16-3.0-1011_clean.bin",
+          "sha256": "d21343eed6d9f6d505ab821e117e437f6b5e8ca9a474b01584709dc6a16e61e6",
+          "size": 3932164,
+          "compiled": "2025-07-02 14:12:31"
+        }
+      ]
+    },
+    {
+      "model": "ar300m16",
+      "type": "ROUTER",
+      "version": "4.3.27",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2025-05-14 11:14:32",
+      "notes_html": "<h1>V4.3.27</h1>\n<h2>Overview</h2>\n<p>This version mainly fixed some known bugs.</p>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed the issue where the transmit power was abnormal in certain situations.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-ar300m16-4.3.27-0514-1747192506.bin",
+          "url": "https://fw.gl-inet.com/firmware/ar300m/release4/openwrt-ar300m16-4.3.27-0514-1747192506.bin",
+          "sha256": "4ab5fc68dbafde7fc8450baa664102b3603983264bed13576d7ade1edb2ca864",
+          "size": 15598342,
+          "compiled": "2025-05-14 11:14:32"
+        }
+      ]
+    },
+    {
+      "model": "ar300m16",
+      "type": "ROUTER",
+      "version": "4.3.25",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2025-03-31 20:32:26",
+      "notes_html": "<h1>V4.3.25</h1>\n<h2>Overview</h2>\n<p>This version fixes some security vulnerabilities.</p>\n<h2>Synchronize Updated Models</h2>\n<p>Opal (GL-SFT1200), Beryl (GL-MT1300), Slate (GL-AR750S), Creta (GL-AR750), Shadow (GL-AR300M), Shadow (GL-AR300M16), Mango (GL-MT300N-V2), Mudi (GL-E750), Spitz (GL-X750), Puli (GL-XE300), Convexa-B (GL-B1300).</p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-ar300m16-4.3.25-0331-1743424534.bin",
+          "url": "https://fw.gl-inet.com/firmware/ar300m/release4/openwrt-ar300m16-4.3.25-0331-1743424534.bin",
+          "sha256": "759b0263128754d0dbdd86ff20b9f6d9a200fa293e784ab397ada41b525d21e1",
+          "size": 15467426,
+          "compiled": "2025-03-31 20:32:26"
+        }
+      ]
+    },
+    {
+      "model": "ar300m16",
+      "type": "ROUTER",
+      "version": "4.3.22",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-12-18 10:28:08",
+      "notes_html": "<h1>V4.3.22</h1>\n<h2>Overview</h2>\n<p>This version mainly includes new features.</p>\n<h2>Synchronized Updated Model</h2>\n<p>Shadow (GL-AR300M16)</p>\n<h2>New Features</h2>\n<ul>\n<li>Support web access in extender mode.</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed the issue where the external module display SMS icon is empty when clicked.</li>\n<li>Fixed the issue where the cloud platform goes online, the model field of the device displays an error</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-ar300m16-4.3.22-1218-1734488982.bin",
+          "url": "https://fw.gl-inet.com/firmware/ar300m/release4/openwrt-ar300m16-4.3.22-1218-1734488982.bin",
+          "sha256": "e172328d65cf0322436f6502f798ff932e306efbbb94255081f1d6375402675b",
+          "size": 15401946,
+          "compiled": "2024-12-18 10:28:08"
+        }
+      ]
+    },
+    {
+      "model": "ar300m16",
+      "type": "ROUTER",
+      "version": "4.3.18",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-08-23 13:28:17",
+      "notes_html": "<h1>V4.3.18</h1>\n<h2>Overview</h2>\n<p>This version fixes some security vulnerabilities.</p>\n<h2>Supported models</h2>\n<p>Slate (GL-AR750S), Creta (GL-AR750), Mudi (GL-E750), Shadow (GL-AR300M), Shadow (GL-AR300M16), Mango (GL-MT300N-V2), Puli (GL-XE300), Convexa-B (GL-B1300), Cirrus (GL-AP1300).</p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-ar300m16-4.3.18-0823-1724390996.bin",
+          "url": "https://fw.gl-inet.com/firmware/ar300m/release4/openwrt-ar300m16-4.3.18-0823-1724390996.bin",
+          "sha256": "97354eaf6a7c2399843be45ea8ed3a04a2c67874fba3f376b89da80c90def05b",
+          "size": 15467369,
+          "compiled": "2024-08-23 13:28:17"
+        }
+      ]
+    },
+    {
+      "model": "ar300m16",
+      "type": "ROUTER",
+      "version": "4.3.17",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-06-07 02:03:00",
+      "notes_html": "<h1>V4.3.17</h1>\n<h2>Overview</h2>\n<p>This version fixes some security vulnerabilities and other bugs.</p>\n<h2>Supported models</h2>\n<p>Opal (GL-SFT1200), Beryl (GL-MT1300), Slate (GL-AR750S), Creta (GL-AR750), Shadow (GL-AR300M), Shadow (GL-AR300M16), Mango (GL-MT300N-V2), Mudi (GL-E750), Spitz (GL-X750), Puli (GL-XE300), Convexa-B (GL-B1300).</p>\n<h2>Bug fixes</h2>\n<ul>\n<li>Fixed the issue that the Web may show an error message when modifying the Maximum Number of Users or DHCP Gateway in the LAN page.</li>\n<li>Fixed the issue that some disconnected Wi-Fi clients still show online in the client list.</li>\n<li>Fixed the issue that the color of the online upgrade dialog is abnormal under the dark theme.</li>\n<li>Fixed the issue that GL-SFT1200 can not be upgraded online.</li>\n<li>Fixed the issue that the client device cannot access the Internet IPv6 address in Static IPv6 mode of GL-SFT1200.</li>\n<li>Fixed some interface text errors.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-ar300m16-4.3.17-0607-1717697077.bin",
+          "url": "https://fw.gl-inet.com/firmware/ar300m/release4/openwrt-ar300m16-4.3.17-0607-1717697077.bin",
+          "sha256": "95ec97e950f51389e80f9f84d659962e7664b63fd1ac55ef8c078c52d259849e",
+          "size": 15467977,
+          "compiled": "2024-06-07 02:03:00"
+        }
+      ]
+    },
+    {
+      "model": "ar300m16",
+      "type": "ROUTER",
+      "version": "4.3.11",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-03-20 20:58:16",
+      "notes_html": "<h1>V4.3.11</h1>\n<h2>Overview</h2>\n<p>This firmware release provides optimizations, bug fixes, and fixes for security vulnerabilities.</p>\n<h2>Supported Models</h2>\n<p>GL-AR300M,GL-AR300M16,GL-AR750,GL-AR750S,GL-B1300,GL-MT300N-V2,GL-MT1300,GL-SFT1200 and GL-X750</p>\n<h2>New features</h2>\n<ul>\n<li>Added language support for Korean.</li>\n<li>(Only available on GL-X750) Added some software packages: kmod-fs-vfat, kmod-fs-ntfs, kmod-fs-ext4, e2fsprogs.</li>\n</ul>\n<h2>Bug fixes</h2>\n<ul>\n<li>Fixed an issue with GL-MT300N-V2 where the dip switch and the UI display were reversed.</li>\n<li>Fixed an issue with GL-MT300N-V2 where wireless terminals could not obtain an address after successfully switching to the Extend and WDS modes.</li>\n<li>Fixed an issue where two routers acting as the VPN server and the VPN client respectively could not automatically reconnect after disconnection due to network volatility.</li>\n<li>Fixed an issue where client devices connected through an ethernet cable would not automatically reconnect after the LAN IP address was modified.</li>\n<li>Fixed a conflicted that occurred with GL-SFT1200 between PPPoE protocol with VLAN ID and hardware acceleration.</li>\n<li>Fixed an error that happened when a device using PPPoE protocol first switched to the Extender mode and then restored the Route mode.</li>\n<li>Fixed various known vulnerabilities.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-ar300m16-4.3.11-0320-1710939596.bin",
+          "url": "https://fw.gl-inet.com/firmware/ar300m/release4/openwrt-ar300m16-4.3.11-0320-1710939596.bin",
+          "sha256": "a3f5fa4642df519b60d60440c49a8233521735ee7d6f6485f7706b9818b4c4bb",
+          "size": 15402839,
+          "compiled": "2024-03-20 20:58:16"
+        }
+      ]
+    },
+    {
+      "model": "ar300m16",
+      "type": "ROUTER",
+      "version": "4.3.10",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-02-02 14:17:54",
+      "notes_html": "<h1>V4.3.10</h1>\n<h2>Overview</h2>\n<p>This version mainly includes optimizations, bug fixes, and security vulnerability resolutions, as shown below.</p>\n<p>This release is available for the following models:<br />\nGL-AR300M Shadow<br />\nGL-AR300M16 Shadow<br />\nGL-AR750 Creta<br />\nGL-AR750S-EXT Slate<br />\nGL-B1300 Convexa-B<br />\nGL-MT300N-V2 Mango<br />\nGL-MT1300 Beryl</p>\n<h2>Bug fixes</h2>\n<ul>\n<li>Fixed deadlock issue in mwan3.</li>\n</ul>\n<h2>Vulnerability fixes</h2>\n<ul>\n<li>Fixed a vulnerability that allowed arbitrary upload files to be created or modified through the API. (CVE-2023-47464)</li>\n<li>Fixed an unauthorized remote code inclusion vulnerability in the webDAV file server. (CVE-2023-47463)</li>\n<li>Fixed an issue of bypassing Nginx authentication through a Lua string pattern matching vulnerability. (CVE-2023-50919)</li>\n<li>Fixed an issue where users bypassed authentication or access control measures by assigning the same session ID each time they restarted. (CVE-2023-50920)</li>\n<li>Fixed an issue where calling the add_user interface in the system module could allow root access. (CVE-2023-50921)</li>\n<li>Fixed a vulnerability that allowed arbitrary shell commands to be executed through carefully crafted package names. (CVE-2023-46454)</li>\n<li>Fixed a path traversal vulnerability in the OpenVPN client file upload, which could lead to arbitrary file writes. (CVE-2023-46455, CVE-2023-46456)</li>\n<li>Fixed a vulnerability that allowed an attacker who stole the AdminToken cookie to upload a crontab-formatted file to a specific directory and wait for it to execute, thereby executing arbitrary code. (CVE-2023-50922)</li>\n<li>Fixed an injection vulnerability in the gl_system_log and gl_crash_log interface in the logread module, which allows arbitrary shell commands to be executed via JSON parameters. (CVE-2023-50445)</li>\n<li>Fixed an injection vulnerability in the upgrade_online interface of the upgrade module, which allowed arbitrary shell commands to be executed through JSON parameters. (CVE-2023-50445)</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-ar300m16-4.3.10-0202-1706854731.bin",
+          "url": "https://fw.gl-inet.com/firmware/ar300m/release4/openwrt-ar300m16-4.3.10-0202-1706854731.bin",
+          "sha256": "cdde3efa4b851c7b84b5b337d800e5dadcd7d9809cca0096e2fc2074329f19e3",
+          "size": 15534589,
+          "compiled": "2024-02-02 14:17:54"
+        }
+      ]
+    },
+    {
+      "model": "ar300m16",
+      "type": "ROUTER",
+      "version": "4.3.7",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2023-09-13 15:25:26",
+      "notes_html": "<h2>Cautions</h2>\n<ul>\n<li>Your settings can <strong>NOT</strong> be kept when upgrading to this version from 3.x. Please backup your settings first.</li>\n<li>This version firmware does <strong>NOT</strong> include the following features:\n<ul>\n<li>File Sharing</li>\n<li>Captive Portal</li>\n<li>Automatic Upgrade</li>\n<li>RS485</li>\n<li>GPS</li>\n<li>Mesh</li>\n</ul>\n</li>\n<li>This admin panel does <strong>NOT</strong> include the following languages:\n<ul>\n<li>French</li>\n<li>Korean</li>\n<li>Russian</li>\n</ul>\n</li>\n<li>Limited by CPU performance and storage space, this version firmware also does <strong>NOT</strong> include Network Storage fature. (Allow users to install via plug-in after exroot)</li>\n</ul>\n<h2>OpenWrt Upgrade</h2>\n<ul>\n<li>Built based on OpenWrt 22.03.4 (AR300,AR750,AR750S,X300B,X750,XE300,MT300N-V2,MT1300,E750).</li>\n<li>Built based on OpenWrt 21.02.2 (B1300).</li>\n<li>Built based on OpenWrt 18.06 (SFT1200).</li>\n</ul>\n<h2>New Features</h2>\n<ul>\n<li>Added Scheduled Tasks feature.</li>\n<li>Added Overview page to display system loading and set LED.</li>\n<li>Added Multi-WAN feature, allowing users to switch between failover and load balancing modes.</li>\n<li>Added Drop-in Gateway feature.</li>\n</ul>\n<h2>Optimization</h2>\n<ul>\n<li>Refactored and optimized System Architecture.</li>\n<li>Redesigned interface UI.</li>\n<li>Optimized sidebar structure.</li>\n<li>Refactored and optimized repeater feature.</li>\n<li>Refactored and optimized VPN features.</li>\n<li>Refactored and optimized clients feature.</li>\n<li>Optimized Cellular Settings feature.</li>\n<li>Optimized DNS faeture.</li>\n<li>Optimized MAC Clone feature, which has been renamed to MAC address.</li>\n<li>Optimized IPv6 feature with the addition of Native mode.</li>\n<li>Optimized Guest Wi-Fiwith the addition of SSID Visibility option.</li>\n<li>Optimized DDNS Test.</li>\n<li>Optimized connections with GoodCloud.</li>\n</ul>\n<h2>BUG fix</h2>\n<ul>\n<li>Fixed the TTL settings not taking effect when fw4 is used.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-ar300m16-4.3.7-0913-1694589994.bin",
+          "url": "https://fw.gl-inet.com/firmware/ar300m/release4/openwrt-ar300m16-4.3.7-0913-1694589994.bin",
+          "sha256": "e8ee30e99d6a23c7c2aef95e83cfe94c1785cde35b076519285f3f3bdb21b663",
+          "size": 15468873,
+          "compiled": "2023-09-13 15:25:26"
+        }
+      ]
+    },
+    {
+      "model": "ar300m16",
+      "type": "ROUTER",
+      "version": "3.216",
+      "stage": "LEGACY",
+      "channel": "legacy",
+      "released": "2023-03-21 17:42:14",
+      "notes_html": "",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-ar300m16-3.216-0321-1679391734.bin",
+          "url": "https://fw.gl-inet.com/firmware/ar300m/v1/openwrt-ar300m16-3.216-0321-1679391734.bin",
+          "sha256": "3a9d7437f74ba18c2e87f7981dfbd1baeebdf217c3632b2c0c796fcabaeed33d",
+          "size": 12583240,
+          "compiled": "2023-03-21 17:42:14"
+        }
+      ]
+    },
+    {
+      "model": "ar300m16",
+      "type": "ROUTER",
+      "version": "3.215",
+      "stage": "LEGACY",
+      "channel": "legacy",
+      "released": "2022-09-21 11:57:10",
+      "notes_html": "",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-ar300m16-3.215-0921-1663732630.bin",
+          "url": "https://fw.gl-inet.com/firmware/ar300m/v1/openwrt-ar300m16-3.215-0921-1663732630.bin",
+          "sha256": "f2b2e9a88ba312abd6137cee1b3a7fa90fa7e55d9cc39a0f68b6e280d3164904",
+          "size": 12583240,
+          "compiled": "2022-09-21 11:57:10"
+        }
+      ]
+    },
+    {
+      "model": "ar300m16",
+      "type": "ROUTER",
+      "version": "3.105",
+      "stage": "LEGACY",
+      "channel": "legacy",
+      "released": "2020-12-07 15:38:35",
+      "notes_html": "",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-ar300m16-3.105-1207-1607326715.bin",
+          "url": "https://fw.gl-inet.com/firmware/ar300m/v1/openwrt-ar300m16-3.105-1207-1607326715.bin",
+          "sha256": "5d6b9dcd688c4078a4ec70f03358ec5c2e1ef991a7437645902cd3cf1819b155",
+          "size": 13172740,
+          "compiled": "2020-12-07 15:38:35"
+        }
+      ]
+    }
+  ]
+}

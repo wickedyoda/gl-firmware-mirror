@@ -1,0 +1,137 @@
+{
+  "code": "s200",
+  "name": "GL-S200",
+  "type": "IOT",
+  "versions": [
+    {
+      "model": "s200",
+      "type": "IOT",
+      "version": "4.7.0",
+      "stage": "TESTING",
+      "channel": "testing",
+      "released": "2026-10-16 14:43:36",
+      "notes_html": "<h1>4.7.0-0503</h1>\n<h2>Overview</h2>\n<p>This version mainly fixes a few known bugs.</p>\n<h2>Bug Fixes</h2>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-s200-4.7.0-0503-1016-1792123897.img",
+          "url": "https://fw.gl-inet.com/firmware/s200/testing/openwrt-s200-4.7.0-0503-1016-1792123897.img",
+          "sha256": "5f4104ec1c4dd2d2f3010b142d38243417f5db1ce785ec162eca58e25a9f095f",
+          "size": 24511189,
+          "compiled": "2026-10-16 12:31:12"
+        },
+        {
+          "name": "openwrt-s200-4.7.0-0503-1016-1792123897.tar",
+          "url": "https://fw.gl-inet.com/firmware/s200/testing/openwrt-s200-4.7.0-0503-1016-1792123897.tar",
+          "sha256": "33d1a288f65deeae68472dfa9c9ba233c13d62393f805aa348a287584592dfbd",
+          "size": 21566165,
+          "compiled": "2026-10-16 12:31:11"
+        }
+      ]
+    },
+    {
+      "model": "s200",
+      "type": "IOT",
+      "version": "4.7.0",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-12-24 18:37:56",
+      "notes_html": "<h1>v4.7.0-0500</h1>\n<h2>WARNING</h2>\n<p>Due to some known issues, some users may not be able to upgrade online from v4.1.5-0400. Please visit the <a href=\"https://dl.gl-inet.com/iot/s200/stable\">Firmware Centre</a> to download the latest firmware for a local upgrade.</p>\n<h2>Overview</h2>\n<p>This version introduces several new features and enhancements that improve the interface interaction for overall user experience.</p>\n<h2>New features</h2>\n<ul>\n<li>Added Ethernet Pre-Set Up.</li>\n<li>Added Thread Devices page and enhanced network diagonstic features.</li>\n<li>Added a button to switch from the Router role to the Leader role.</li>\n<li>Added Backbone Interface configuration wizard.</li>\n<li>Added random Thread credentials.</li>\n</ul>\n<h2>Improvements</h2>\n<ul>\n<li>Updated RouterSDK to v4.7, supporting GoodCloud 3.0 and newer versions.</li>\n<li>Updated OpenThread version based on Simplicity SDK v2024.6.1.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-s200-4.7.0-0500-1224-1735037872.img",
+          "url": "https://fw.gl-inet.com/firmware/s200/release/openwrt-s200-4.7.0-0500-1224-1735037872.img",
+          "sha256": "fd1934598958711122fc2d3f3d8a9e9d6f6a2c75b7951cd3b4371af9d78ec2ae",
+          "size": 23725303,
+          "compiled": "2024-12-24 18:37:56"
+        },
+        {
+          "name": "openwrt-s200-4.7.0-0500-1224-1735037872.tar",
+          "url": "https://fw.gl-inet.com/firmware/s200/release/openwrt-s200-4.7.0-0500-1224-1735037872.tar",
+          "sha256": "2a5988db5d49d7438687be2e8cda87dad7a7e48461be4207ebe1caff0075b6df",
+          "size": 20890871,
+          "compiled": "2024-12-24 18:37:56"
+        }
+      ]
+    },
+    {
+      "model": "s200",
+      "type": "IOT",
+      "version": "4.1.5",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-03-12 11:29:19",
+      "notes_html": "<h1>V4.1.5-0400</h1>\n<h2>Overview</h2>\n<p>This release makes extensive changes to the Thread topology diagram, improving the usability of the product. It also improves the performance of the system, and the following describes the specific updates.</p>\n<h2>New features</h2>\n<ul>\n<li>Added the Border Router indication to the topology graph.</li>\n<li>Added Keep Refresh switch to control the refresh of topology graph data.</li>\n<li>Added display of more information about Thread devices, such as link quality, Thread version, IPv6 address, etc.</li>\n<li>Added support for custom device names on the topology graph.</li>\n</ul>\n<h2>Improvements</h2>\n<ul>\n<li>Optimized the display of some pages, including topology page icons</li>\n<li>Updated OpenThread version based on SiliconLabs GSDK v4.4.0.</li>\n</ul>\n<h2>Bug fixes</h2>\n<ul>\n<li>Fixed Bluetooth reporting empty data.</li>\n<li>Fixed some known vulnerabilities.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-s200-4.1.5-0400-0312-1710214261.img",
+          "url": "https://fw.gl-inet.com/firmware/s200/release/openwrt-s200-4.1.5-0400-0312-1710214261.img",
+          "sha256": "02601715a7c4a82784d3b32b2c5f571040cc4d30944eefad661fe6c6e7a300b4",
+          "size": 21366235,
+          "compiled": "2024-03-12 11:29:19"
+        },
+        {
+          "name": "openwrt-s200-4.1.5-0400-0312-1710214261.tar",
+          "url": "https://fw.gl-inet.com/firmware/s200/release/openwrt-s200-4.1.5-0400-0312-1710214261.tar",
+          "sha256": "3fbddeaa66f6a3504ff5a2418d0a16ea6b9f2d99ab9b96a2715f2f56c61c444b",
+          "size": 18658779,
+          "compiled": "2024-03-12 11:29:19"
+        }
+      ]
+    },
+    {
+      "model": "s200",
+      "type": "IOT",
+      "version": "4.1.4",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2023-12-14 19:07:24",
+      "notes_html": "<h1>V4.1.4-0300</h1>\n<h2>New Feature</h2>\n<ul>\n<li>Added NAT64 and mapping related functions.</li>\n<li>Added the development board battery level indicator.</li>\n<li>Added support to change the temperature unit of the development board.</li>\n<li>Support development board firmware online switching FTD/MTD.</li>\n<li>Show Name by default in Thread Topology Graph.</li>\n</ul>\n<h2>Optimization</h2>\n<ul>\n<li>Improved stability of the Thread Border Router.</li>\n<li>Improved BLE stability.</li>\n<li>Optimized the topology map display to show richer terminal status information.</li>\n<li>Optimized the tips on the page.</li>\n<li>Optimized the firmware upgrade function of the development board.</li>\n</ul>\n<h2>Bug fix</h2>\n<ul>\n<li>Fixed the problem of device reboot crash in certain cases.</li>\n<li>Fix problems related to the BBR interface.</li>\n<li>Fix the problem of packet loss in thread network in some cases.</li>\n<li>Fix the problem of Joiner list import error in some cases.</li>\n<li>Fix the problem of Thread App v1.1 failing to scan code.</li>\n<li>Close WAN access ports 22/80/443 by default.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-s200-4.1.4-0300-1214-1702552142.img",
+          "url": "https://fw.gl-inet.com/firmware/s200/release/openwrt-s200-4.1.4-0300-1214-1702552142.img",
+          "sha256": "b51f1c63fcd0bca52e2f8b27e1968a512b241cb77c7a6e526521005b3fa1af09",
+          "size": 21366505,
+          "compiled": "2023-12-14 19:07:24"
+        },
+        {
+          "name": "openwrt-s200-4.1.4-0300-1214-1702552142.tar",
+          "url": "https://fw.gl-inet.com/firmware/s200/release/openwrt-s200-4.1.4-0300-1214-1702552142.tar",
+          "sha256": "18c5a400ca8f5e27a549e43641361c8ddfbc1bc773bde2ceffb7f4b4eed1a6f6",
+          "size": 18587369,
+          "compiled": "2023-12-14 19:07:24"
+        }
+      ]
+    },
+    {
+      "model": "s200",
+      "type": "IOT",
+      "version": "4.1.3",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2023-03-06 19:16:54",
+      "notes_html": "",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-s200-4.1.3-0306-1678101414.img",
+          "url": "https://fw.gl-inet.com/firmware/s200/release/openwrt-s200-4.1.3-0306-1678101414.img",
+          "sha256": "4cc3ba18dffa5a16aca8d57174d8c23468a9acd7fbcaed4c3ba314962015f37f",
+          "size": 21627555,
+          "compiled": "2023-03-06 19:16:54"
+        },
+        {
+          "name": "openwrt-s200-4.1.3-0306-1678101414.tar",
+          "url": "https://fw.gl-inet.com/firmware/s200/release/openwrt-s200-4.1.3-0306-1678101414.tar",
+          "sha256": "a7cc96c83aeae0a357ecc7f46ff904e96b8d9cc3380f15ac2b332976c7392353",
+          "size": 18883235,
+          "compiled": "2023-03-06 19:16:54"
+        }
+      ]
+    }
+  ]
+}

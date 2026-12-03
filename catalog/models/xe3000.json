@@ -1,0 +1,311 @@
+{
+  "code": "xe3000",
+  "name": "GL-XE3000 Puli AX",
+  "type": "ROUTER",
+  "versions": [
+    {
+      "model": "xe3000",
+      "type": "ROUTER",
+      "version": "4.11.0",
+      "stage": "SNAPSHOT",
+      "channel": "snapshot",
+      "released": "2026-12-03 02:00:58",
+      "notes_html": "<h2>Overview</h2>\n<p>This snapshot firmware is built automatically each day. Please use it with caution.</p>\n<h2>New Features</h2>\n<ul>\n<li>2026-12-02: Moved Admin Access to System when it is the only item in the Security menu.</li>\n<li>2026-12-01: Added mDNS device discovery.</li>\n<li>2026-11-30: Added support for MT5000.</li>\n<li>2026-11-30: Added support for RTL8366UB builds with Linux 6.12.</li>\n<li>2026-11-24: Added AstroWarp parameter validation presets.</li>\n<li>2026-11-23: Added support for X300B.</li>\n<li>2026-11-20: Mapped management control translations to Security.</li>\n<li>2026-11-20: Updated router port access visibility to respect hidden feature settings.</li>\n<li>2026-11-19: Added GoodPAS client support.</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>2026-12-01: Retried AP MLD initialization when an affiliated AP lacks a link ID and VAP reload is unavailable.</li>\n<li>2026-12-01: Restored the mDNS refresh hook in rc.local after upgrades that preserve configuration.</li>\n<li>2026-12-01: Fixed MLO remaining active after a band lock.</li>\n<li>2026-12-01: Fixed high CPU usage caused by continuous curl requests.</li>\n<li>2026-12-01: Fixed subnet isolation after a 4-second reset.</li>\n<li>2026-12-01: Fixed slow mode switching when nginx uses a single worker.</li>\n<li>2026-12-01: Fixed LAN port detection for br-lan.</li>\n<li>2026-11-30: Replaced Quad9 with Cloudflare as the default DNS provider.</li>\n<li>2026-11-30: Fixed TTL and hop limit handling in fw4.</li>\n<li>2026-11-30: Fixed stale database records for clients removed from the client list.</li>\n<li>2026-11-27: Retried exit node selection while the network map is syncing.</li>\n<li>2026-11-27: Restored repeater band reporting.</li>\n<li>2026-11-27: Fixed CPU deadlocks during rule replacement.</li>\n<li>2026-11-27: Disabled automatic WebSocket error logging.</li>\n<li>2026-11-26: Removed an obsolete firewall rule and script.</li>\n<li>2026-11-26: Ignored ifupdate events in VPN interface status notifications.</li>\n<li>2026-11-26: Fixed handling of interface ipaddr values stored as lists.</li>\n<li>2026-11-26: Fixed DHCP range validation errors after automatic field completion.</li>\n<li>2026-11-23: Returned MLO write status.</li>\n<li>2026-11-23: Normalized the MLO disabled state.</li>\n<li>2026-11-23: Adjusted the log level.</li>\n<li>2026-11-20: Added support for legacy netifd VLAN port switching on X2000.</li>\n<li>2026-11-20: Added APN configuration for 302500 (mobile.bm).</li>\n<li>2026-11-19: Waited for firewall reload after DNS override changes.</li>\n<li>2026-11-19: Preserved secure DNS settings during configuration migration.</li>\n<li>2026-11-19: Allowed 40 seconds for VPN failover on MIPS devices.</li>\n<li>2026-11-18: Fixed VPN failover requests blocking tunnel switches.</li>\n<li>2026-11-18: Preserved guest and IoT AP isolation across soft network resets.</li>\n<li>2026-11-18: Aligned ksmbd username and password validation with the web interface.</li>\n<li>2026-11-18: Fixed incorrect bus selection that caused abnormal _6 interface creation.</li>\n<li>2026-11-18: Added interface buffering to resolve modem status errors in get_status.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "xe3000-4.11.0-1232-1203-1796234380.bin",
+          "url": "https://fw.gl-inet.com/firmware/xe3000/snapshot/xe3000-4.11.0-1232-1203-1796234380.bin",
+          "sha256": "4a66d113c209e7656b8da48bd631b76ef7f1ea6c048ab6dbb5f84fd99682188a",
+          "size": 88436099,
+          "compiled": "2026-12-03 01:59:40"
+        }
+      ]
+    },
+    {
+      "model": "xe3000",
+      "type": "ROUTER",
+      "version": "4.8.5",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-11-25 01:16:27",
+      "notes_html": "<h1>V4.8.5</h1>\n<ul>\n<li>Fixed vulnerability VDB-submit-1113491 and enhanced the security protection of NAS identity authentication.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "xe3000-4.8.5_release1-906-1124-1795497320.bin",
+          "url": "https://fw.gl-inet.com/firmware/xe3000/release/xe3000-4.8.5_release1-906-1124-1795497320.bin",
+          "sha256": "47322ad7050f4935d275b8e2d16db93559fe40e3ef3061cb6dcf234e967e4b3d",
+          "size": 65813317,
+          "compiled": "2026-11-24 13:15:20"
+        }
+      ]
+    },
+    {
+      "model": "xe3000",
+      "type": "ROUTER",
+      "version": "4.8.4",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-11-23 08:33:48",
+      "notes_html": "<h1>V4.8.4</h1>\n<h2>Overview</h2>\n<p><strong>To keep your device secure, we strongly recommend upgrading to the latest version immediately.</strong>\nThis release fixes a vulnerability in the cloud platform’s remote management that could lead to unauthorized access to affected devices and the installation of malware.</p>\n<h2>Improvements and Enhancements</h2>\n<ul>\n<li><strong>Security</strong>: Strengthened the security of the cloud-based remote management service.</li>\n<li><strong>Kernel</strong>: Incorporated the security patch for CVE-2026-98432 and CVE-2026-99288.</li>\n<li><strong>Tor</strong>: Updated to version 0.4.9.15.</li>\n<li><strong>CA certificates</strong>: Updated the CA certificate bundle to version 20260816 and added 'emSign ECC Root CA - G3' to the blocklist.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "xe3000-4.8.4_release1-905-1123-1795390530.bin",
+          "url": "https://fw.gl-inet.com/firmware/xe3000/release/xe3000-4.8.4_release1-905-1123-1795390530.bin",
+          "sha256": "e3f41ea5389e1193f951e12f768e8fcb7cca886b4264edc1a8f922d7e0f82f2c",
+          "size": 65814352,
+          "compiled": "2026-11-23 07:35:30"
+        }
+      ]
+    },
+    {
+      "model": "xe3000",
+      "type": "ROUTER",
+      "version": "4.11.0",
+      "stage": "TESTING",
+      "channel": "testing",
+      "released": "2026-11-11 17:16:08",
+      "notes_html": "<h1>V4.11.0</h1>\n<h2>Overview</h2>\n<p>This release focuses on security hardening and component updates.</p>\n<h2>Optimizations &amp; Enhancements</h2>\n<ul>\n<li><strong>kernel</strong>: Merges the CVE-2026-98432 security patch.</li>\n<li><strong>Tor</strong>: Upgrades to version 0.4.9.15.</li>\n<li><strong>ca-certificates</strong>: Upgrades to version 20260816 and adds the blacklist entry 'emSign ECC Root CA - G3'.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "xe3000-4.11.0_beta3-1196-1111-1794385393.bin",
+          "url": "https://fw.gl-inet.com/firmware/xe3000/testing/xe3000-4.11.0_beta3-1196-1111-1794385393.bin",
+          "sha256": "61f25a3bf539689be2e1740146762040020710d5b377ca855f3c1f833312aad6",
+          "size": 85423286,
+          "compiled": "2026-11-11 16:23:13"
+        }
+      ]
+    },
+    {
+      "model": "xe3000",
+      "type": "ROUTER",
+      "version": "4.8.3",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2025-11-10 10:32:30",
+      "notes_html": "<h1>V4.8.3</h1>\n<h2>Overview</h2>\n<p>This version introduces several new features and enhancements that improve the interface interaction for the overall user experience.</p>\n<h2>New Features</h2>\n<ul>\n<li>Added VPN multi-instance to support enabling multiple VPN clients simultaneously.</li>\n<li>Added VPN composite policy for traffic diversion based on multiple criteria, including source interface, source MAC address, and destination domain/IP.</li>\n<li>Added an option to enable or disable VPN internet access on the Clients page, which is effective only for MAC-based VPN policies.</li>\n<li>Added the isolation feature between the Guest Network and the Upstream network.</li>\n<li>Added HTTPS support for RTTY.</li>\n<li>Added a one-click option to send logs to technical support.</li>\n<li>Added IPv6 support for VPN.</li>\n</ul>\n<h2>Optimization</h2>\n<ul>\n<li>Refactored the Cellular function for improved performance and user interface, supporting more parameter configurations and status displays.</li>\n<li>Redesigned the UI style, improved the Web Admin Panel topology, and introduced new controls to support the presentation of complex services.</li>\n<li>Optimized the guidance of VPN functionality to simplify usage.</li>\n<li>Optimized VPN configuration to support IPv6.</li>\n<li>Optimized the export of client configuration files for the VPN Server, allowing users to manually enter the server address in the configuration file.</li>\n<li>Optimized the Clients page, supporting quick setting of reserved IP addresses.</li>\n<li>Optimized the Log display to support filtering by Log level, module, and keywords, as well as exporting more debugging information.</li>\n<li>Optimized the GoodCloud platform's device binding functionality.</li>\n<li>Optimized the display of VPN Server page status information.</li>\n<li>Optimized vSIM functionality.</li>\n<li>Optimized the Repeater auto-switching logic.</li>\n<li>Improved the ease of use of the AstroWarp functionality.</li>\n<li>Upgraded OpenVPN to version 2.6.12, support dco to improve OpenVPN performance.</li>\n<li>Upgraded Dnscrypt-proxy to version 2.1.5.</li>\n<li>Upgraded Stubby to version 0.4.3.</li>\n<li>Upgraded Zerotier to version 1.14.1.</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed security vulnerability CVE-2025-44018</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "xe3000-4.8.3_release3-902-1106-1762433511.bin",
+          "url": "https://fw.gl-inet.com/firmware/xe3000/release/xe3000-4.8.3_release3-902-1106-1762433511.bin",
+          "sha256": "ba6f76f32686e86c30eed4dd7458ed92f7545a2079c1ae7365447cc1ff56f876",
+          "size": 64915109,
+          "compiled": "2025-11-06 20:51:51"
+        }
+      ]
+    },
+    {
+      "model": "xe3000",
+      "type": "ROUTER",
+      "version": "4.7.4",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2025-03-17 17:45:12",
+      "notes_html": "<h1>V4.7.4</h1>\n<h2>Overview</h2>\n<p>This version introduces several new features and enhancements that improve the interface interaction for overall user experience.</p>\n<h2>Synchronize Updated Models</h2>\n<p>Puli AX(GL-XE3000), Spitz AX(GL-X3000).</p>\n<h2>New Features</h2>\n<ul>\n<li>Added device initialization wizard, including settings for administrator and WiFi password, networking connection, VPN and other core functionalities.</li>\n<li>Added AstroWarp mode (Beta), allowing you to create your own network using aggregated connections and cloud gateways for a high-speed, stable network experience.</li>\n<li>Added cloud account login functionality, supporting device binding to the cloud from the firmware web page.</li>\n<li>Added domain name list subscription feature, supporting VPN policies and parental control through URL subscriptions for online domain name or IP list.</li>\n<li>Added support for Control D DNS.</li>\n<li>Added AP Isolation function.</li>\n<li>Added Luci Access Restriction function.</li>\n<li>Added Network Port Management page, supporting scheduled and reboot of automatic updates for Ethernet MAC, WAN/LAN port switching, and displaying network port negotiation rates.</li>\n<li>Added support for NordVPN, PIA, Surfshark, Hideme, IPVanish WireGuard VPN services, along with AzireVPN registration functionality.</li>\n<li>Added cellular data traffic statistics feature.</li>\n</ul>\n<h2>Optimization</h2>\n<ul>\n<li>Optimized the process for manually adding the WireGuard client configuration files and supporting automatic key generation.</li>\n<li>Optimized the process of configuring vendor profiles for VPN clients.</li>\n<li>Optimized repeater random MAC settings, supporting scheduled and reboot of automatic updates for repeater MAC.</li>\n<li>Optimized the detection process for multi-WAN load network status.</li>\n<li>Optimized OpenVPN Client functionality, allowing modification of configuration file names.</li>\n<li>Optimized the page names in the web management panel so that the router's hostname is displayed in the browser tab.</li>\n<li>Optimized the design of interface error messages and interactive elements like input dropdown lists.</li>\n<li>Upgraded AdGuard Home to version 0.107.52.</li>\n<li>Upgraded Tor to version 0.4.8.9.</li>\n<li>Optimized the display of MCC/MNC data in Cellular settings, after scanning the BTS and Cell information pages, providing readable carrier operator names on the respective information pages.</li>\n<li>Optimized NSA signal selection in Cellular settings, ensuring 5G NSA band and LTE band work together. This means that configuring 5G NSA requires you to also configure the LTE band.</li>\n<li>Optimized the firmware upgrade process (manual, online, and via the cloud platform) by adding memory detection alerts to prompt users to clear memory when the device storage is insufficient.</li>\n<li>Optimized eSIM functionality.</li>\n<li>Optimized the reporting of cellular traffic data to the cloud platform and the SIM lock alert system.</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed an issue where the name of a wired connection in the client list was displayed as 'unknown' when the client connected to the device using both wired and wireless methods simultaneously.</li>\n<li>Resolved an issue where certain mobile phones (e.g., Xiaomi 10, Huawei) could not connect via QR code when the 2.4G Guest Wi-Fi was encrypted with WPA3 or hidden.</li>\n<li>Fixed an issue where port forwarding rules remained active even when the DMZ priority was set to the highest level.</li>\n<li>Addressed a bug where devices in a Tailnet organization with a Tailscale email domain name randomly displayed the email addresses of other devices in the same organization.</li>\n<li>Fixed an issue where the first modification of MAC mode did not take effect after a successful relay connection.</li>\n<li>Resolved a problem where manually configured APN settings reverted to default after a router restart.</li>\n<li>Fixed a DNS leakage issue that occurred when connecting to a VPN client via a wired network with IPv6 and Modem dialing enabled.</li>\n<li>Corrected a problem where changing the password of one wireless band disconnected clients on other bands.</li>\n<li>Fixed an issue where the randomized BSSID was automatically disabled after Wi-Fi configurations were modified via the cloud platform.</li>\n<li>Resolved an issue where the page displayed 'Checking for channel availability' even when the selected 5G Wi-Fi channel was not a DFS channel.</li>\n<li>Addressed a problem where the WAN port provided DHCP services in Drop-in Gateway mode when the 'Some devices select their own networking gateway' option was enabled.</li>\n<li>Fixed an issue where IPv6 online status detection was not performed on external M.2 modules.</li>\n<li>Corrected an error where the page reported an 'unknown error' when a PPPoE username or password exceeded 256 characters.</li>\n<li>Fixed a bug where established SSH connections remained active even after Remote SSH was turned off.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-xe3000-4.7.4-0317-1742206184.bin",
+          "url": "https://fw.gl-inet.com/firmware/xe3000/release/openwrt-xe3000-4.7.4-0317-1742206184.bin",
+          "sha256": "a518d0aebe0406f7f033a460cbd66d73c947f3f875f961f245109950ba28233f",
+          "size": 61127985,
+          "compiled": "2025-03-17 17:45:12"
+        }
+      ]
+    },
+    {
+      "model": "xe3000",
+      "type": "ROUTER",
+      "version": "4.4.13",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-10-25 11:31:05",
+      "notes_html": "<h1>V4.4.13</h1>\n<h2>Overview</h2>\n<p>This release mainly added eSIM and Cellular module update functions, and fixed some known bugs.</p>\n<h2>Synchronized Updated Models</h2>\n<p>Puli AX (GL-XE3000), Spitz AX (GL-X3000)</p>\n<h2>New Features</h2>\n<p>Added eSIM functionality.\nAdded Cellular module update feature.</p>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed the issue where enabling parental controls and adding a schedule to disable Internet access in repeater networking prevented devices in the disabled Internet group from accessing web pages.</li>\n<li>Fixed the issue where dailing with a modem failed when the protocol was set to QMI, the APN was manually configured, and the authentication method was set to PAP/CHAP.</li>\n<li>Fixed the issue where the repeater could not scan for the 5GHz upstream wireless network when it was set to 20M on channel 165.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-xe3000-4.0-0413release2-1025-1729827416.bin",
+          "url": "https://fw.gl-inet.com/firmware/xe3000/release/openwrt-xe3000-4.0-0413release2-1025-1729827416.bin",
+          "sha256": "b51caad4a7e42183cb3af9d3d215dd0b4861d282468c98bff0c4d95c11dfd463",
+          "size": 62752087,
+          "compiled": "2024-10-25 11:31:05"
+        }
+      ]
+    },
+    {
+      "model": "xe3000",
+      "type": "ROUTER",
+      "version": "4.4.12",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-09-25 13:02:56",
+      "notes_html": "<h1>V4.4.12</h1>\n<h2>Overview</h2>\n<p>This release mainly fixes some known issues, optimizes features and adds new feature.</p>\n<h2>Support Models</h2>\n<p>Puli AX (GL-XE3000), Spitz AX (GL-X3000)</p>\n<h2>Function Added</h2>\n<p>Added the cellular module update function.</p>\n<h2>Improvement</h2>\n<ul>\n<li>Updated Wi-Fi driver.</li>\n<li>Upgrade AdGuard Home version to v0.107.46.</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed the issue that the rtty connection of cloud platform will not be disconnected after the login password is changed.</li>\n<li>Fixed the issue that dialling fails due to PIN unlock failure when using multiple APNs.</li>\n<li>Fixed the issue that SSH connection will not be disconnected when ports 80 and 22 are closed.</li>\n<li>Fixed the issue where relay scanning for SSIDs with carriage return characters caused the relay program to crash.</li>\n<li>Fixed a DNS leak issue with VPN.</li>\n<li>Fixed an issue with AdGuard Home configuration errors.</li>\n<li>Fixed the issue that wgclient connects to wgserver on local LAN and occasionally loses firewall rules after rebooting the device.</li>\n<li>Fixed the issue that WebDAV data cannot be accessed after rebooting the device.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-xe3000-4.0-0412release3-0925-1727240862.bin",
+          "url": "https://fw.gl-inet.com/firmware/xe3000/release/openwrt-xe3000-4.0-0412release3-0925-1727240862.bin",
+          "sha256": "2281e655fece6cfb10b628139490f62dbd299ce563a559aebd73dbbdbc8d16d7",
+          "size": 60796577,
+          "compiled": "2024-09-25 13:02:56"
+        }
+      ]
+    },
+    {
+      "model": "xe3000",
+      "type": "ROUTER",
+      "version": "4.4.11",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-08-24 09:52:54",
+      "notes_html": "<h1>V4.4.11</h1>\n<h2>Overview</h2>\n<p>This version fixes some security vulnerabilities.</p>\n<h2>Supported Models</h2>\n<p>Puli AX (GL-XE3000), Spitz AX (GL-X3000).</p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-xe3000-4.0-0411release1-0824-1724464545.bin",
+          "url": "https://fw.gl-inet.com/firmware/xe3000/release/openwrt-xe3000-4.0-0411release1-0824-1724464545.bin",
+          "sha256": "c52607a295dcd2a45623bd764d8229b6d600765d178cf822ac70e7f2a05cd647",
+          "size": 59771591,
+          "compiled": "2024-08-24 09:52:54"
+        }
+      ]
+    },
+    {
+      "model": "xe3000",
+      "type": "ROUTER",
+      "version": "4.4.9",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-06-15 14:46:48",
+      "notes_html": "<h1>V4.4.9</h1>\n<h2>Overview</h2>\n<p>This version add support for Webbing SIM cards and fixes some security vulnerabilities and other bugs.</p>\n<h2>Supported models</h2>\n<p>Puli AX (GL-XE3000), Spitz AX (GL-X3000).</p>\n<h2>New features</h2>\n<ul>\n<li>Added support for Webbing SIM card, the device will now automatically set the APN to wedata for it.</li>\n<li>Added the cellular auto-dialing feature when the Webbing SIM card is detected at boot-up.</li>\n</ul>\n<h2>Bug fixes</h2>\n<ul>\n<li>Fixed an issue that cellular network cell information was displayed incorrectly.</li>\n<li>Fixed the issue that after manually disabling Tailscale and powering off the device, Tailscale will be enabled automatically when the device is rebooted.</li>\n<li>Fixed the issue that after manually disabling DDNS and powering off the device, DDNS will be enabled automatically when the device is rebooted.</li>\n<li>Fixed an issue where a warning was not displayed on the cellular icon on the Internet page when the cellular network could not connect to the Internet.</li>\n<li>Fixed an issue that devices could not reset correctly when Tailscale was enabled.</li>\n<li>Fixed an issue where uploading an OpenVPN/WireGuard client's profile name containing the character ~ would cause the upload to fail.</li>\n<li>Fixed an issue that cellular network traffic statistics are displayed incorrectly.</li>\n<li>Fixed an issue that WireGuard server would show the displayed offline clients as online.</li>\n<li>Fixed some interface text errors.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-xe3000-4.0-0409release3-0615-1718434173.bin",
+          "url": "https://fw.gl-inet.com/firmware/xe3000/release/openwrt-xe3000-4.0-0409release3-0615-1718434173.bin",
+          "sha256": "a14853f59db9f05e7dec926eeb7ad81e6e3a4edd0e2af7f15b497c4f90d87eb1",
+          "size": 59783090,
+          "compiled": "2024-06-15 14:46:48"
+        }
+      ]
+    },
+    {
+      "model": "xe3000",
+      "type": "ROUTER",
+      "version": "4.4.8",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-04-19 18:17:42",
+      "notes_html": "<h1>V4.4.8</h1>\n<h2>Overview</h2>\n<p>This firmware version mainly provides fixes to bugs and security vulnerabilities.</p>\n<h2>Supported Models</h2>\n<p>GL-XE3000</p>\n<h2>New Features</h2>\n<ul>\n<li>Added offline troubleshooting support for cellular connection issues.</li>\n<li>Added a message about being authenticated by AT&amp;T and T-Mobile.</li>\n<li>Added support for Eiotclub APN.</li>\n</ul>\n<h2>Improvements</h2>\n<ul>\n<li>Upgraded Tailscale to version 1.58.2.</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed an issue where the DNS of the VPN was not shown on the DNS page when the VPN client was enabled.</li>\n<li>Fixed an issue where AT&amp;T or T-Mobile SIM cards with certain MNC or MCC codes could not connect to the internet.</li>\n<li>Fixed an internet disconnection issue caused by network detection of the cellular interface.</li>\n<li>Fixed an abnormal IPv6 network issue when IPv6 NAT6 used the ddxx:: prefix.</li>\n<li>Fixed an issue that the PIN code did not work.</li>\n<li>Fixed an issue where ICCID hexadecimal was displayed incorrectly.</li>\n<li>Fixed a rare issue where the route rmnet_mhi0 would not update.</li>\n<li>Fixed an issue where DNS resolution would not work if the Block Non-VPN Traffic option was enabled when using proxy mode based on destination domain name or IP.</li>\n<li>Fixed an issue where repeater would fail if all Wi-Fi networks were disabled.</li>\n<li>Fixed an issue where cloud disconnection after turning on AdguardHome or configuring DNS.</li>\n<li>Fixed some known vulnerabilities.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-xe3000-4.0-0408release3-0419-1713522028.bin",
+          "url": "https://fw.gl-inet.com/firmware/xe3000/release/openwrt-xe3000-4.0-0408release3-0419-1713522028.bin",
+          "sha256": "14cfdc0c46b045fc881e39d5c15235f457f647275fa0115215e029f3daaa50ee",
+          "size": 59731857,
+          "compiled": "2024-04-19 18:17:42"
+        }
+      ]
+    },
+    {
+      "model": "xe3000",
+      "type": "ROUTER",
+      "version": "4.4.4",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2023-12-09 00:56:00",
+      "notes_html": "<h2>BUG fix</h2>\n<ul>\n<li>Add an explanation for the 4G+ display.</li>\n<li>Fixed some shell injection vulnerabilities</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-xe3000-4.0-0404release4-1209-1702054727.bin",
+          "url": "https://fw.gl-inet.com/firmware/xe3000/release/openwrt-xe3000-4.0-0404release4-1209-1702054727.bin",
+          "sha256": "cbca8e7a2b4838e64766b276a05a674b5746826b2227721cfbfe514957398257",
+          "size": 61481626,
+          "compiled": "2023-12-09 00:56:00"
+        }
+      ]
+    },
+    {
+      "model": "xe3000",
+      "type": "ROUTER",
+      "version": "4.4.3",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2023-10-26 19:23:48",
+      "notes_html": "<h2>BUG fix</h2>\n<ul>\n<li>Fixed modem status monitor.</li>\n<li>Fixed the issue of retaining configuration changes to the IP address during module upgrades without requiring a full update.</li>\n<li>Optimize the cellular dialing function.</li>\n<li>Add an explanation for the 4G+ display.</li>\n<li>Modify the repeater display to show 'Repeater (Wi-Fi as WAN)'.</li>\n<li>Fixed cloud memory leaks.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-xe3000-4.0-0403release6-1026-1698319593.bin",
+          "url": "https://fw.gl-inet.com/firmware/xe3000/release/openwrt-xe3000-4.0-0403release6-1026-1698319593.bin",
+          "sha256": "a30156f5af4d7e496e488e0577438edf0865fb544649591b5b1b1baacf6c09b9",
+          "size": 61471651,
+          "compiled": "2023-10-26 19:23:48"
+        }
+      ]
+    },
+    {
+      "model": "xe3000",
+      "type": "ROUTER",
+      "version": "4.4.2",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2023-09-08 12:39:23",
+      "notes_html": "<h2>BUG fix</h2>\n<ul>\n<li>Add the ability to lock onto a specific cell tower.</li>\n<li>Add real-time display of signal commands.</li>\n<li>Add the Orange configuration module.</li>\n<li>Fixed the error in displaying LTE bandwidth.</li>\n<li>Fixed the issue where the VERIZON APN module configuration fails to take effect.</li>\n<li>Optimize the tower configuration.</li>\n<li>Resolve the signal strength display error.</li>\n<li>Introduce the signal upload function to the cloud platform.</li>\n<li>Ensure compatibility with time-consuming AT commands.</li>\n<li>Fixed Tmobile restart dial exception.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-xe3000-4.0-release40402-0908-1694148119.bin",
+          "url": "https://fw.gl-inet.com/firmware/xe3000/release/openwrt-xe3000-4.0-release40402-0908-1694148119.bin",
+          "sha256": "754c5f6fb9fab2f7e277ff3ee84b0ab3f9d118403549c8bace4d48c6724762b8",
+          "size": 61461595,
+          "compiled": "2023-09-08 12:39:23"
+        }
+      ]
+    },
+    {
+      "model": "xe3000",
+      "type": "ROUTER",
+      "version": "4.4.1",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2023-07-07 19:36:54",
+      "notes_html": "<h2>BUG fix</h2>\n<ul>\n<li>Add display for 5G NSA, 5G SA, and 4G+.</li>\n<li>Fix the issue of incorrect signal strength in NSA mode.</li>\n<li>Fix the issue where the module incorrectly displays dl_bandwidth and ul_bandwidth.</li>\n<li>Optimized Cellular settings interface interaction.</li>\n<li>Fix after a qos limit is set, the limit cannot be canceled.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-xe3000-4.0-release30401-0707-1688729985.bin",
+          "url": "https://fw.gl-inet.com/firmware/xe3000/release/openwrt-xe3000-4.0-release30401-0707-1688729985.bin",
+          "sha256": "cf172b974c4ab1659342a616be9b1e172bf5aec747f6c36dfcdd02784ba3b3c0",
+          "size": 61369214,
+          "compiled": "2023-07-07 19:36:54"
+        }
+      ]
+    },
+    {
+      "model": "xe3000",
+      "type": "ROUTER",
+      "version": "4.4.0",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2023-06-05 18:46:46",
+      "notes_html": "<h1>V4.4.0</h1>\n<ul>\n<li>first firmware</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-xe3000-4.0-release40400-0605-1685962180.bin",
+          "url": "https://fw.gl-inet.com/firmware/xe3000/release/openwrt-xe3000-4.0-release40400-0605-1685962180.bin",
+          "sha256": "b5a08b21577d93a813057a32e492b238ada9774d78d798a1fb0f7ce1fff96b02",
+          "size": 61348435,
+          "compiled": "2023-06-05 18:46:46"
+        }
+      ]
+    }
+  ]
+}

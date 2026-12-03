@@ -1,0 +1,83 @@
+{
+  "code": "mg1300",
+  "name": "GL-MG1300 Mango 2",
+  "type": "ROUTER",
+  "versions": [
+    {
+      "model": "mg1300",
+      "type": "ROUTER",
+      "version": "4.11.2",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-11-25 00:47:30",
+      "notes_html": "<h1>V4.11.2</h1>\n<ul>\n<li>Fixed vulnerability vdb-submit-1112986 and hardened rtty security.</li>\n<li>Fixed vulnerability vdb-submit-1112997 by adding configuration and parameter validation to prevent shell injection attacks.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "mg1300-4.11.2_release1-1087-1124-1795508495.bin",
+          "url": "https://fw.gl-inet.com/firmware/mg1300/release/mg1300-4.11.2_release1-1087-1124-1795508495.bin",
+          "sha256": "f213f9f78e5ccc97ad891fa45e9b6a5d08544ce6361b6f10babc254be7a9e8bf",
+          "size": 37182780,
+          "compiled": "2026-11-24 16:21:35"
+        }
+      ]
+    },
+    {
+      "model": "mg1300",
+      "type": "ROUTER",
+      "version": "4.11.1",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-11-23 02:20:51",
+      "notes_html": "<h1>V4.11.1</h1>\n<h2>Overview</h2>\n<p><strong>To keep your device secure, we strongly recommend upgrading to the latest version immediately.</strong>\nThis release fixes a vulnerability in the cloud platform’s remote management that could lead to unauthorized access to affected devices and the installation of malware.</p>\n<p>This release introduces significant improvements to DNS, Cellular, VPN, and GoodPAS, and enhances wireless stability.</p>\n<h2>Optimizations &amp; Enhancements</h2>\n<ul>\n<li><strong>Security</strong>: Strengthened the security of the cloud-based remote management service.</li>\n<li><strong>Kernel</strong>: Incorporated the security patch for CVE-2026-98432 and CVE-2026-99288.</li>\n<li><strong>DNS</strong>: Introduces a centralized DNS dashboard for WAN, VPN, Manual, and Encrypted DNS with clear active-status indicators.</li>\n<li><strong>Cellular</strong>: Simplifies the Cellular dashboard layout to improve visual consistency and streamline cellular configuration.</li>\n<li><strong>VPN</strong>: Expands VPN capabilities with MFA support for Surfshark and Windscribe, and integrates X-VPN with AmneziaWG 3.1 obfuscation support.</li>\n<li><strong>GoodPAS</strong>: Optimized the GoodPAS secure private access feature for use between home routers and travel routers.</li>\n<li><strong>ca-certificates</strong>: Upgrades to version 20260816 and adds the blacklist entry 'emSign ECC Root CA - G3'.</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li><strong>Wireless</strong>: Improved stability under specific conditions.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "mg1300-4.11.1_release2-1086-1122-1795355525.bin",
+          "url": "https://fw.gl-inet.com/firmware/mg1300/release/mg1300-4.11.1_release2-1086-1122-1795355525.bin",
+          "sha256": "ac63b3d0efa2675bfb0d1d6cc042a57c6971372a3f2f4e71d2d6ccdb80652ed5",
+          "size": 37184722,
+          "compiled": "2026-11-22 21:52:05"
+        }
+      ]
+    },
+    {
+      "model": "mg1300",
+      "type": "ROUTER",
+      "version": "4.10.1",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-09-16 18:24:19",
+      "notes_html": "<h1>V4.10.1</h1>\n<h2>Overview</h2>\n<p>This version fixes some issues to improve the user experience.</p>\n<h2>Bug Fixes</h2>\n<ul>\n<li><strong>File System</strong>: Fixed a rare file system error caused by a power outage during initialization.</li>\n<li><strong>Repeater</strong>: Fixed a Wi-Fi scanning error that could occur after a connection failure.</li>\n<li><strong>Network Storage</strong>: Fixed an issue where the status display was incorrect when a USB drive was not connected.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "mg1300-4.10.1_release1-1076-0910-1789031025.bin",
+          "url": "https://fw.gl-inet.com/firmware/mg1300/release/mg1300-4.10.1_release1-1076-0910-1789031025.bin",
+          "sha256": "b1d8534630db3f751f9e612cea484cf31747d8002c209ad8c952c464559bd93c",
+          "size": 36804201,
+          "compiled": "2026-09-10 17:03:45"
+        }
+      ]
+    },
+    {
+      "model": "mg1300",
+      "type": "ROUTER",
+      "version": "4.10.0",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-09-08 14:14:46",
+      "notes_html": "<h1>V4.10.0</h1>\n<h2>Overview</h2>\n<p>This is the initial firmware.</p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "mg1300-4.10.0_release1-1073-0831-1788171801.bin",
+          "url": "https://fw.gl-inet.com/firmware/mg1300/release/mg1300-4.10.0_release1-1073-0831-1788171801.bin",
+          "sha256": "75e6b7cad7d475be152cd55b23434bc9836e91b7749dfa34fae846394e99d132",
+          "size": 36803546,
+          "compiled": "2026-08-31 18:23:21"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,482 @@
+{
+  "code": "mt6000",
+  "name": "GL-MT6000 Flint 2",
+  "type": "ROUTER",
+  "versions": [
+    {
+      "model": "mt6000",
+      "type": "ROUTER",
+      "version": "4.11.0",
+      "stage": "SNAPSHOT",
+      "channel": "snapshot",
+      "released": "2026-12-04 00:32:58",
+      "notes_html": "<h2>Overview</h2>\n<p>This snapshot firmware is generated automatically each day. Use it with caution.</p>\n<h2>New Features</h2>\n<ul>\n<li>2026-12-03: Added DFS scan status.</li>\n<li>2026-12-02: Moved admin access to System when it is the only item in the Security menu.</li>\n<li>2026-12-01: Added the mDNS device discovery feature.</li>\n<li>2026-11-30: Added support for MT5000.</li>\n<li>2026-11-30: Added support for RTL8366UB builds with Linux 6.12.</li>\n<li>2026-11-24: Added Astrowarp parameter validation presets.</li>\n<li>2026-11-23: Added support for X300B.</li>\n<li>2026-11-20: Mapped management control translations to Security.</li>\n<li>2026-11-20: Hid router port access based on hidden features.</li>\n<li>2026-11-19: Added the GoodPAS client feature.</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>2026-12-03: Exposed adg_override_vpn in dns.get_config.</li>\n<li>2026-12-01: Validated APN database fields to prevent command injection.</li>\n<li>2026-12-01: Sanitized PPPoE backhaul configuration values to prevent command injection.</li>\n<li>2026-12-01: Retried AP MLD initialization when an affiliated AP lacked a link ID and VAP reload was unavailable.</li>\n<li>2026-12-01: Restored the mDNS refresh hook in rc.local after configuration-preserving upgrades.</li>\n<li>2026-12-01: Prevented shell injection in OTA reporting and upgrades.</li>\n<li>2026-12-01: Prevented MLO from remaining active after a band lock.</li>\n<li>2026-12-01: Fixed increased CPU usage caused by uninterrupted curl requests.</li>\n<li>2026-12-01: Fixed subnet isolation after a four-second reset.</li>\n<li>2026-12-01: Fixed slow mode switching caused by a single Nginx worker.</li>\n<li>2026-11-30: Replaced Quad9 with Cloudflare in the default DNS settings.</li>\n<li>2026-11-30: Fixed fw4 TTL and HL handling.</li>\n<li>2026-11-30: Fixed stale database records for clients that disappeared from the client list.</li>\n<li>2026-11-30: Fixed the b.co rule incorrectly blocking the ab.com domain.</li>\n<li>2026-11-30: Fixed IP range blocking after content protection was enabled.</li>\n<li>2026-11-30: Fixed query timeouts in the data statistics API.</li>\n<li>2026-11-27: Validated DNS host entries before writing them.</li>\n<li>2026-11-27: Retried exit node selection while netmap was synchronizing.</li>\n<li>2026-11-27: Restricted edit_acl_rule to GL-managed firewall rules.</li>\n<li>2026-11-27: Restored repeater band reporting.</li>\n<li>2026-11-27: Read the 6 GHz operating channel from RAX15.</li>\n<li>2026-11-27: Fixed a CPU deadlock during rule replacement.</li>\n<li>2026-11-27: Disabled automatic WebSocket error logging.</li>\n<li>2026-11-26: Restricted remove_rule to GL-managed firewall rules.</li>\n<li>2026-11-26: Removed an obsolete firewall rule and script.</li>\n<li>2026-11-26: Prevented arbitrary UCI writes through firewall rule APIs.</li>\n<li>2026-11-26: Ignored ifupdate events in VPN interface status notifications.</li>\n<li>2026-11-26: Added support for list-valued interface IP addresses.</li>\n<li>2026-11-26: Fixed DHCP range validation errors after automatic completion.</li>\n<li>2026-11-26: Fixed LAN-to-wgclient port forwarding.</li>\n<li>2026-11-24: Strengthened Astrowarp command input validation.</li>\n<li>2026-11-23: Returned the MLO write status.</li>\n<li>2026-11-23: Normalized the MLO disabled state.</li>\n<li>2026-11-23: Adjusted the log level.</li>\n<li>2026-11-22: Fixed an app failure caused by content filtering.</li>\n<li>2026-11-20: Added support for X2000 legacy netifd VLAN port switching.</li>\n<li>2026-11-20: Strengthened Admin-Token cookie flags and the default RPC validator.</li>\n<li>2026-11-20: Added APN 302500 for mobile.bm.</li>\n<li>2026-11-19: Waited for the firewall to reload after DNS override changes.</li>\n<li>2026-11-19: Preserved secure DNS during configuration migration.</li>\n<li>2026-11-19: Allowed 40 seconds for MIPS VPN failover.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "mt6000-4.11.0-1234-1204-1796315504.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt6000/snapshot/mt6000-4.11.0-1234-1204-1796315504.bin",
+          "sha256": "75d7944713d5b5dffc7bc2a62101e0ca28a198c380dfa97643b7d06fcb0aae34",
+          "size": 87259155,
+          "compiled": "2026-12-04 00:31:44"
+        }
+      ]
+    },
+    {
+      "model": "mt6000",
+      "type": "ROUTER",
+      "version": "4.11.3",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-11-27 19:11:15",
+      "notes_html": "<h1>V4.11.3</h1>\n<h2>Overview</h2>\n<p>This release fixes known issues.</p>\n<h2>Bug Fixes</h2>\n<ul>\n<li><strong>Mesh</strong>: Fixed an issue where Mesh logs could grow without limit and exhaust available space in /tmp.</li>\n<li><strong>AdGuard Home</strong>: Fixed an issue opening the AdGuard Home settings page from the admin panel over HTTPS.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "mt6000-4.11.3_release2-1226-1127-1795749389.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt6000/release/mt6000-4.11.3_release2-1226-1127-1795749389.bin",
+          "sha256": "a582ca3e0f2babd39a7ca61743630f3dcaccf46e9855ab24db31a4b3821ab83c",
+          "size": 86201373,
+          "compiled": "2026-11-27 11:16:29"
+        }
+      ]
+    },
+    {
+      "model": "mt6000",
+      "type": "ROUTER",
+      "version": "4.11.2",
+      "stage": null,
+      "channel": "unknown",
+      "released": "2026-11-25 17:49:21",
+      "notes_html": "<h1>V4.11.2</h1>\n<ul>\n<li>Fixed vulnerability vdb-submit-1112986 and hardened rtty security.</li>\n<li>Fixed vulnerability vdb-submit-1112997 by adding configuration and parameter validation to prevent shell injection attacks.</li>\n</ul>\n",
+      "partner": "ExpressVPN",
+      "files": [
+        {
+          "name": "mt6000-4.11.2_release1-1222-1124-1795496696.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt6000/expressvpn/release/mt6000-4.11.2_release1-1222-1124-1795496696.bin",
+          "sha256": "7a99af0dfc902f9cd82405c579e0021b98b45f4c3b9bfd88c1f9786349b94dbb",
+          "size": 86232598,
+          "compiled": "2026-11-24 13:04:56"
+        }
+      ]
+    },
+    {
+      "model": "mt6000",
+      "type": "ROUTER",
+      "version": "4.11.2",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-11-25 01:19:33",
+      "notes_html": "<h1>V4.11.2</h1>\n<ul>\n<li>Fixed vulnerability vdb-submit-1112986 and hardened rtty security.</li>\n<li>Fixed vulnerability vdb-submit-1112997 by adding configuration and parameter validation to prevent shell injection attacks.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "mt6000-4.11.2_release1-1222-1124-1795496695.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt6000/release/mt6000-4.11.2_release1-1222-1124-1795496695.bin",
+          "sha256": "1b8b0788915211ce6f761ed870f65df2ef7195ea34bf31a4e7609294538dbbcf",
+          "size": 86232081,
+          "compiled": "2026-11-24 13:04:55"
+        }
+      ]
+    },
+    {
+      "model": "mt6000",
+      "type": "ROUTER",
+      "version": "4.11.1",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-11-22 23:34:52",
+      "notes_html": "<h1>V4.11.1</h1>\n<h2>Overview</h2>\n<p><strong>To keep your device secure, we strongly recommend upgrading to the latest version immediately.</strong>\nThis release fixes a vulnerability in the cloud platform’s remote management that could lead to unauthorized access to affected devices and the installation of malware.</p>\n<p>This release improves GoodPAS secure private access between home and travel routers, and adds a whitelist guidance page for blocked web admin access.</p>\n<h2>Optimizations &amp; Enhancements</h2>\n<ul>\n<li><strong>Security</strong>: Strengthened the security of the cloud-based remote management service.</li>\n<li><strong>GL.iNet Mesh</strong>: Adds support for the GL.iNet Mesh App.</li>\n<li><strong>GoodPAS</strong>: Improves the GoodPAS feature for the secure private access system between your home router and travel router.</li>\n<li><strong>Web</strong>: Adds a guidance page when the web admin page is blocked because a custom DNS domain is not whitelisted, directing users to whitelist it.</li>\n<li><strong>kernel</strong>: Merges the CVE-2026-98432 and CVE-2026-99288 security patch.</li>\n<li><strong>Tor</strong>: Upgrades to version 0.4.9.15.</li>\n<li><strong>ca-certificates</strong>: Upgrades to version 20260816 and adds the blacklist entry 'emSign ECC Root CA - G3'.</li>\n<li><strong>AmneziaWG</strong>：Upgrades to 3.1 with stronger DPI resistance.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "mt6000-4.11.1_release3-1221-1122-1795350114.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt6000/release/mt6000-4.11.1_release3-1221-1122-1795350114.bin",
+          "sha256": "8126eb63c6e9558588692c9bb4646c7770cb005d1b6ff0ac1c427050e055440e",
+          "size": 86237380,
+          "compiled": "2026-11-22 20:21:54"
+        }
+      ]
+    },
+    {
+      "model": "mt6000",
+      "type": "ROUTER",
+      "version": "4.11.0",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-09-28 19:25:42",
+      "notes_html": "<h1>V4.11.0</h1>\n<h2>Overview</h2>\n<p>This release introduces new Mesh, GL.iNet Account, network monitoring, security, and VLAN features, alongside major enhancements to DNS, VPN, SQM, QoS, and traffic statistics.</p>\n<h2>New Features</h2>\n<ul>\n<li><strong>Network Quality</strong>: Adds GL.iNet Score, latency/jitter/packet loss metrics, real-time rate display, active speed tests, and Bufferbloat grading.</li>\n<li><strong>Security Scan</strong>: Scans Wi-Fi safety, WAN exposure, app security, and firmware status; provides a security score, risk list, and quick fixes.</li>\n<li><strong>VLAN</strong>: Adds native VLAN support based on IEEE 802.1Q for logical network segmentation, enhancing isolation and resource management efficiency.</li>\n<li><strong>UPnP</strong>: Adds global UPnP controls and supports toggle switches, automatic mapping lists, and manual deletion.</li>\n<li><strong>Mesh</strong>: Adds EasyMesh-compliant networking using local Mesh Nodes.</li>\n<li><strong>GL.iNet Account</strong>: Introduces a centralized profile page for viewing and managing GL.iNet account services.</li>\n</ul>\n<h2>Optimizations &amp; Enhancements</h2>\n<ul>\n<li><strong>DNS</strong>: Introduces a centralized DNS dashboard for WAN, VPN, Manual, and Encrypted DNS with clear active-status indicators.</li>\n<li><strong>VPN</strong>: Expands VPN capabilities with MFA support for Surfshark and Windscribe, and integrates X-VPN with AmneziaWG 2.0 obfuscation support.</li>\n<li><strong>SQM</strong>: Improves multi-WAN, guest network, IoT, and VLAN handling; rules now auto-sync queues and AutoRate instances upon interface changes.</li>\n<li><strong>QoS</strong>: Unifies configuration entry, adds mutually exclusive policy modes, and optimizes UDP small-packet prioritization for Gaming mode.</li>\n<li><strong>Data Statistics</strong>: Upgrades traffic visibility with client filtering, bar charts, and pie charts.</li>\n<li><strong>GoodPAS</strong>: Renames AstroWarp to GoodPAS.</li>\n<li><strong>GoodCloud</strong>: Streamlines the account binding process and adds an option to clear cloud account data during a factory reset.</li>\n<li><strong>VPN</strong>: Adds IP address and DNS conflict detection for cascaded VPN configurations.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "mt6000-4.11.0_release3-1147-0924-1790238424.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt6000/release/mt6000-4.11.0_release3-1147-0924-1790238424.bin",
+          "sha256": "4004632eaf516fd2844be0e5595b6e4171d243181ff49b81569b986c79007dae",
+          "size": 83146618,
+          "compiled": "2026-09-24 16:27:04"
+        }
+      ]
+    },
+    {
+      "model": "mt6000",
+      "type": "ROUTER",
+      "version": "4.9.0",
+      "stage": null,
+      "channel": "unknown",
+      "released": "2026-09-28 18:51:11",
+      "notes_html": "<h1>V4.9.0</h1>\n<h2>Overview</h2>\n<p>This firmware is exclusively designed for ExpressVPN co‑branded hardware devices. This version introduces several new features and enhancements that improve the interface interaction for the overall user experience.</p>\n<h2>New Features</h2>\n<ul>\n<li>DPI (Deep Packet Inspection), providing data statistics, content filtering, and intelligent QoS (Quality of Service).</li>\n<li>SQM (Smart Queue Management) to intelligently optimize network queues, reduce latency and jitter.</li>\n<li>Multi-node selection for VPN tunnels, with automatic failover in case of node failure.</li>\n<li>An option to enable or disable specific profile configurations in WireGuard Server.</li>\n<li>Support for creating dedicated networks for IoT devices.</li>\n<li>Cellular Profile management and online APN database updates.</li>\n<li>ACL (Access Control List) functionality to control network traffic based on rules such as protocol, source IP address, destination IP address, and port number.</li>\n<li>Support for running the router as a Tailscale exit node and an IP masquerade option.</li>\n<li>An option to disable automatic detection and cancel in-progress firmware download.</li>\n<li>An automatic cleanup function for offline clients on the Client page.</li>\n<li>Support for the AmneziaWG 2.0 obfuscation protocol.</li>\n<li>Address Reservation supports setting a custom Hostname.</li>\n</ul>\n<h2>Optimization</h2>\n<ul>\n<li>VPN functionality with core interaction flows and visual design for a more intuitive interface and smoother operation.</li>\n<li>Wireless UI with streamlined layout and consistent visual styling for improved simplicity and usability.</li>\n<li>Cellular interface integrating cellular features.</li>\n<li>Encrypted DNS functionality, supporting DoH, DoT, and DoQ encryption methods, along with more DNS provider options, and the ability to manually configure encrypted DNS servers.</li>\n<li>Parental Control feature with a streamlined setup process, supporting basic device management, internet time control, and content filtering.</li>\n<li>Tailscale version 1.92.5.</li>\n<li>AdGuard Home version 0.107.73.</li>\n<li>VPN Client supports batch selection and deletion of configurations.</li>\n<li>Port Forwarding feature automatically performs one-to-one mapping for external and internal port ranges.</li>\n<li>IPv6 connection status tracking in Multi-WAN is activated automatically when IPv6 is enabled.</li>\n<li>dnsmasq component version 2.92, incorporating upstream CVE fixes.</li>\n<li>AdGuardHome CVE-2026-47703 fix patch.</li>\n</ul>\n",
+      "partner": "ExpressVPN",
+      "files": [
+        {
+          "name": "mt6000-4.9.0_release5-1079-0729-1785298329.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt6000/expressvpn/release/mt6000-4.9.0_release5-1079-0729-1785298329.bin",
+          "sha256": "433cf871bf96f745d6e4f9e40e78d182b718ca5f4e1332be579e600eaf7fa199",
+          "size": 75980703,
+          "compiled": "2026-07-29 12:12:09"
+        }
+      ]
+    },
+    {
+      "model": "mt6000",
+      "type": "ROUTER",
+      "version": "4.9.1",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-08-05 20:33:07",
+      "notes_html": "<h1>V4.9.1</h1>\n<h2>Overview</h2>\n<p>This release primarily fixes several known defects to improve user experience.</p>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed an issue where the wireless configuration page still displayed the previous channel after modifying the wireless channel.</li>\n<li>Fixed an issue where the server listening port shown on the VPN dashboard did not match the actual port when connected to NordVPN-OpenVPN.</li>\n<li>Fixed an issue where an abnormal VPN URL download caused the server list to parse to 0, instead of reusing the locally cached file.</li>\n<li>Fixed an issue where hostnames of wired PCs appeared as 'Unknown' on the Clients page after enabling DPI and rebooting the router, which previously required re-plugging the Ethernet cable for recovery.</li>\n<li>Fixed an issue where guest clients failed to access the DUT management interface when an access rule from Guest to LAN (192.168.8.1:80) was configured.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "mt6000-4.9.1_release1-1079-0804-1785826264.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt6000/release/mt6000-4.9.1_release1-1079-0804-1785826264.bin",
+          "sha256": "0342114922db0b5e98750a8414eeb23849ce1b8f30f85c46d6d11d69a070bcef",
+          "size": 75972581,
+          "compiled": "2026-08-04 14:51:04"
+        }
+      ]
+    },
+    {
+      "model": "mt6000",
+      "type": "ROUTER",
+      "version": "4.9.0",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-06-11 12:27:25",
+      "notes_html": "<h1>V4.9.0</h1>\n<h2>Cautions</h2>\n<ul>\n<li>Due to a comprehensive redesign of the Parental Control feature in V4.9.0, existing configurations for this feature will not be preserved during the upgrade. You will need to reconfigure your settings after the update. Please back up your settings first.</li>\n<li>With the introduction of multi-select configuration and intra-tunnel failover for VPN tunnels in V4.9.0, the inter-tunnel failover feature has been removed. When upgrading with configuration retention, the Kill Switch will be enabled by default in all tunnels. Please back up your settings first.</li>\n</ul>\n<h2>Overview</h2>\n<p>This version introduces several new features and enhancements that improve the interface interaction for the overall user experience.</p>\n<h2>New Features</h2>\n<ul>\n<li>Added support for DPI (Deep Packet Inspection), providing data statistics, content filtering, and intelligent QoS (Quality of Service).</li>\n<li>Added SQM (Smart Queue Management) to intelligently optimize network queues, reduce latency and jitter.</li>\n<li>Added multi-node selection for VPN tunnels, with automatic failover in case of node failure.</li>\n<li>Added support for PureVPN and Windscribe services under the WireGuard protocol.</li>\n<li>Added an option to enable or disable specific profile configurations in WireGuard Server.</li>\n<li>Added support for creating dedicated networks for IoT devices.</li>\n<li>Added Cellular Profile management and online APN database updates.</li>\n<li>Added ACL (Access Control List) functionality to control network traffic based on rules such as protocol, source IP address, destination IP address, and port number.</li>\n<li>Added support for running the router as a Tailscale exit node and an IP masquerade option.</li>\n<li>Added an option to disable automatic detection and cancel in-progress firmware download.</li>\n<li>Added an automatic cleanup function for offline clients on the Client page.</li>\n<li>Added support for the AmneziaWG 2.0 obfuscation protocol.</li>\n<li>Address Reservation now supports setting a custom Hostname.</li>\n</ul>\n<h2>Optimization</h2>\n<ul>\n<li>Redesigned the VPN functionality, optimizing core interaction flows and visual design for a more intuitive interface and smoother operation.</li>\n<li>Redesigned the Wireless interface by simplifying the layout and unifying the visual hierarchy, making it cleaner and more intuitive.</li>\n<li>Optimized the Cellular interface by integrating cellular features, improving the user experience.</li>\n<li>Optimized encrypted DNS functionality, supporting DoH, DoT, and DoQ encryption methods, along with more DNS provider options, and added the ability to manually configure encrypted DNS servers.</li>\n<li>Improved the Parental Control feature by streamlining the setup process, supporting basic device management, internet time control, and content filtering.</li>\n<li>Upgraded Tailscale to version 1.92.5.</li>\n<li>Upgraded AdGuard Home to version 0.107.73.</li>\n<li>VPN Client now supports batch selection and deletion of configurations.</li>\n<li>Improved the Port Forwarding feature to automatically perform one-to-one mapping for external and internal port ranges.</li>\n<li>When IPv6 is enabled, IPv6 connection status tracking in Multi-WAN is activated automatically.</li>\n<li>Update the dnsmasq component to version 2.92, incorporating upstream CVE fixes.</li>\n<li>Merge the AdGuardHome CVE-2026-47703 fix patch.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "mt6000-4.9.0_release1-1015-0605-1780626850.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt6000/release/mt6000-4.9.0_release1-1015-0605-1780626850.bin",
+          "sha256": "6e8e6610f944996bb0c119fe95b5610c7091f14c3234739f68d3a5e73c0c60ce",
+          "size": 75832942,
+          "compiled": "2026-06-05 10:34:10"
+        }
+      ]
+    },
+    {
+      "model": "mt6000",
+      "type": "ROUTER",
+      "version": "4.8.4",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2026-04-03 10:18:51",
+      "notes_html": "<h1>V4.8.4</h1>\n<h2>Overview</h2>\n<p>This version mainly fixed some known bugs.</p>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "mt6000-4.8.4_release2-879-0330-1774852402.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt6000/release/mt6000-4.8.4_release2-879-0330-1774852402.bin",
+          "sha256": "45b55eb58d97583c9943f66a6a1fad121a91bbf171a96200a289d17190c131d2",
+          "size": 63519434,
+          "compiled": "2026-03-30 14:33:22"
+        }
+      ]
+    },
+    {
+      "model": "mt6000",
+      "type": "ROUTER",
+      "version": "4.8.3",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2025-10-16 12:13:21",
+      "notes_html": "<h1>V4.8.3</h1>\n<h2>Overview</h2>\n<p>This version mainly fixed some known bugs.</p>\n<h2>Optimization</h2>\n<ul>\n<li>Optimized the firmware upgrade function, replacing Release Candidate with Gray Release.</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed an issue where DNS packets failed to be blocked when toggling off the &lsquo;All Other Traffic&rsquo; switch during a VPN connection failure, while AdGuard Home was enabled and the tunnel Killswitch was disabled.</li>\n<li>Fixed an issue in OpenVPN Server mode where the client&rsquo;s IPv6 DNS was incorrectly pointed to Cloudflare (2606:4700:4700:1001) instead of the server&rsquo;s tunnel IP after connection.</li>\n<li>Fixed the issue where the VPN dashboard page renders incompletely and causes content display problems when accessing the Web UI via some older versions of iOS Safari.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "mt6000-4.8.3_release-877-1016-1760589400.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt6000/release/mt6000-4.8.3_release-877-1016-1760589400.bin",
+          "sha256": "177cb3dbcff52ad78ec2252fa0992ba6b7ee161f76dbfd75bf70354a885a6ccd",
+          "size": 63509973,
+          "compiled": "2025-10-16 12:13:21"
+        }
+      ]
+    },
+    {
+      "model": "mt6000",
+      "type": "ROUTER",
+      "version": "4.8.2",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2025-09-01 20:09:06",
+      "notes_html": "<h1>V4.8.2</h1>\n<h2>Overview</h2>\n<p>This version introduces several new features and enhancements that improve the interface interaction for the overall user experience.</p>\n<h2>New Features</h2>\n<ul>\n<li>Added VPN multi-instance to support enabling multiple VPN clients simultaneously.</li>\n<li>Added VPN composite policy for traffic diversion based on multiple criteria, including source interface, source MAC address, and destination domain/IP.</li>\n<li>Added an option to enable or disable VPN internet access on the Clients page, which is effective only for MAC-based VPN policies.</li>\n<li>Added the isolation feature between the Guest Network and the Upstream network.</li>\n<li>Added HTTPS support for RTTY.</li>\n<li>Added a one-click option to send logs to technical support.</li>\n<li>Added IPv6 support for VPN.</li>\n</ul>\n<h2>Optimization</h2>\n<ul>\n<li>Refactored the Cellular function for improved performance and user interface, supporting more parameter configurations and status displays.</li>\n<li>Redesigned the UI style, improved the Web Admin Panel topology, and introduced new controls to support the presentation of complex services.</li>\n<li>Optimized the guidance of VPN functionality to simplify usage.</li>\n<li>Optimized VPN configuration to support IPv6.</li>\n<li>Optimized the export of client configuration files for the VPN Server, allowing users to manually enter the server address in the configuration file.</li>\n<li>Optimized the Clients page, supporting quick setting of reserved IP addresses.</li>\n<li>Optimized the Log display to support filtering by Log level, module, and keywords, as well as exporting more debugging information.</li>\n<li>Optimized the GoodCloud platform's device binding functionality.</li>\n<li>Optimized the display of VPN Server page status information.</li>\n<li>Optimized the Repeater auto-switching logic.</li>\n<li>Improved the ease of use of the AstroWarp functionality.</li>\n<li>Upgraded OpenVPN to version 2.6.12.</li>\n<li>Upgraded Dnscrypt-proxy to version 2.1.5.</li>\n<li>Upgraded Stubby to version 0.4.3.</li>\n<li>Upgraded Zerotier to version 1.14.1.</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed security vulnerability CVE-2025-44018</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "mt6000-4.8.2-0901-1756730628.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt6000/release/mt6000-4.8.2-0901-1756730628.bin",
+          "sha256": "c348eadc98a3381f852d02d654a252c53ae2d646aaa785d6c0f413d5306619a9",
+          "size": 63696414,
+          "compiled": "2025-09-01 20:09:06"
+        }
+      ]
+    },
+    {
+      "model": "mt6000",
+      "type": "ROUTER",
+      "version": "4.7.7",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2025-04-15 10:02:41",
+      "notes_html": "<h1>V4.7.7</h1>\n<h2>Overview</h2>\n<p>This version mainly fixed some known bugs.</p>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed the issue where the transmit power was abnormal in certain situations.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-mt6000-4.7.7-0415-1744685993.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt6000/release/openwrt-mt6000-4.7.7-0415-1744685993.bin",
+          "sha256": "c04a125b6831a6426dafd5075d740f297d09b77e7201207ed5b3de25d76967d0",
+          "size": 60457703,
+          "compiled": "2025-04-15 10:02:41"
+        }
+      ]
+    },
+    {
+      "model": "mt6000",
+      "type": "ROUTER",
+      "version": "4.7.4",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2025-03-28 09:53:50",
+      "notes_html": "<h1>V4.7.4</h1>\n<h2>Overview</h2>\n<p>This version fixes some security vulnerabilities and other bugs.</p>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed the issue where the failed VPN policy subscription URL request would display an unknown error.</li>\n<li>Fixed the issue where turning off 'Override DNS Settings of All Clients' would not take effect after enabling AdGuard Home or VPN Client.</li>\n<li>Fixed the issue where DDNS testing failed to display the WAN address of Ethernet 2.</li>\n<li>Fixed an issue where no error message was displayed when entering an incorrect old password, while changing the administrator password.</li>\n<li>Fixed the issue where manually adding a WireGuard Client configuration would incorrectly prompt the error message.</li>\n<li>Fixed the issue where modifying the administrator password did not log out the current LuCI session.</li>\n<li>Fixed the issue where the AzireVPN login password containing special characters, such as '$', would incorrectly trigger an 'invalid login info' error message.</li>\n<li>Fixed the issue where the client name containing a comma prevented address retrieval.</li>\n<li>Fixed the issue where the GL.iNet APP could not customize client types.</li>\n<li>Fixed the issue where network storage could not share directories containing special characters.</li>\n<li>Fixed the issue where Wi-Fi 5G downlink rate decreased after the client was connected for a period of time.</li>\n<li>Fixed the issue where turning on the 'Camouflage' mode would still fail to pass the portal authentication.</li>\n<li>Fixed the issue where switching from DHCPv6 to PPPoEv6 prevented the downstream devices from accessing the internet.</li>\n<li>Fixed the issue where switching to WDS mode, after enabling AP isolation, would cause address acquisition failure.</li>\n<li>Fixed the issue where the WireGuard Client name field would close automatically when tapping outside the input area.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-mt6000-4.7.4-0328-1743128642.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt6000/release/openwrt-mt6000-4.7.4-0328-1743128642.bin",
+          "sha256": "5c78e3ac46fb32fb886728b2b0aa1c02a742305bde0777a949aaa900f38cb06c",
+          "size": 60479849,
+          "compiled": "2025-03-28 09:53:50"
+        }
+      ]
+    },
+    {
+      "model": "mt6000",
+      "type": "ROUTER",
+      "version": "4.7.0",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-12-05 09:28:24",
+      "notes_html": "<h1>V4.7.0</h1>\n<h2>Overview</h2>\n<p>This version introduces several new features and enhancements that improve the interface interaction for overall user experience.</p>\n<h2>Synchronize Updated Models</h2>\n<p>Beryl AX (GL-MT3000), Brume 2 (GL-MT2500), Flint 2 (GL-MT6000).</p>\n<h2>New Features</h2>\n<ul>\n<li>Added device initialization wizard, including settings for administrator and WiFi password, networking connection, VPN and other core functionalities.</li>\n<li>Added AstroWarp mode (Beta), allowing you to create your own network using aggregated connections and cloud gateways for a high-speed, stable network experience.</li>\n<li>Added cloud account login functionality, supporting device binding to the cloud from the firmware web page.</li>\n<li>Added domain name list subscription feature, supporting VPN policies and parental control through URL subscriptions for online domain name or IP list.</li>\n<li>Added support for Control D DNS.</li>\n<li>Added AP Isolation function.</li>\n<li>Added Luci Access Restriction function.</li>\n<li>Added USB port protocol conversion function, allowing downgrading to use USB 2.0.</li>\n<li>Added Network Port Management page, supporting scheduled and reboot of automatic updates for Ethernet MAC, WAN/LAN port switching, and displaying network port negotiation rates.</li>\n<li>Added support for NordVPN, PIA, Surfshark, Hideme, IPVanish WireGuard VPN services, along with AzireVPN registration functionality.</li>\n</ul>\n<h2>Optimization</h2>\n<ul>\n<li>Optimized the process for manually adding the WireGuard client configuration files and supporting automatic key generation.</li>\n<li>Optimized the process of configuring vendor profiles for VPN clients.</li>\n<li>Optimized repeater random MAC settings, supporting scheduled and reboot of automatic updates for repeater MAC.</li>\n<li>Optimized the detection process for multi-WAN load network status.</li>\n<li>Optimized OpenVPN Client functionality, allowing modification of configuration file names.</li>\n<li>Optimized the page names in the web management panel so that the router's hostname is displayed in the browser tab.</li>\n<li>Optimized the design of interface error messages and interactive elements like input dropdown lists.</li>\n<li>Upgraded AdGuard Home to version 0.107.52.</li>\n<li>Upgraded Tor to version 0.4.8.9.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-mt6000-4.7.0-1205-1733363900.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt6000/release/openwrt-mt6000-4.7.0-1205-1733363900.bin",
+          "sha256": "eb57b0b596be9446fd60aa9c20b00740f0a3757885d5910f00b4ea9aabcbb531",
+          "size": 60285616,
+          "compiled": "2024-12-05 09:28:24"
+        }
+      ]
+    },
+    {
+      "model": "mt6000",
+      "type": "ROUTER",
+      "version": "4.6.8",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-10-17 18:34:54",
+      "notes_html": "<h1>V4.6.8</h1>\n<h2>Overview</h2>\n<p>This version mainly focuses on fixing a few known bugs.</p>\n<h2>Synchronized Updated Models</h2>\n<p>Flint (GL-AX1800), Slate AX (GL-AXT1800), Beryl AX (GL-MT3000), Brume 2 (GL-MT2500)/(GL-MT2500A), Flint 2 (GL-MT6000).</p>\n<h2>Improvement</h2>\n<ul>\n<li>Upgrade AdGuard Home version to v0.107.52.</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed the issue where, after enabling the VPN client and using Global Proxy, enabling AdGuard Home to handle client requests resulted in only localhots 127.0.0.1 appearing in the client list on the settings page.</li>\n<li>Fixed the issue that TCP port can be probed when WireGuard Server is enabled.</li>\n<li>Fixed the issue where the 5G wireless disappeared after the device relayed an upstream device with a 5G channel set to 20M dfs.</li>\n<li>Fixed the issue that resulted in unusual log messages.</li>\n<li>Fixed the issue where the router's own DNS requests always went through the dnsmasq proxy after switching DNS settings on the page.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-mt6000-4.6.8-1017-1729163236.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt6000/release/openwrt-mt6000-4.6.8-1017-1729163236.bin",
+          "sha256": "d496846f44cfae16a9579ea6cc8c7880f38f603fa099ad71eb1fce2a2b174c8f",
+          "size": 49593821,
+          "compiled": "2024-10-17 18:34:54"
+        }
+      ]
+    },
+    {
+      "model": "mt6000",
+      "type": "ROUTER",
+      "version": "4.6.4",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-09-05 10:13:35",
+      "notes_html": "<h1>V4.6.4</h1>\n<h2>Overview</h2>\n<p>This version mainly focuses on fixing a few known bugs and fixes some security vulnerabilities to enhance the user experience.</p>\n<h2>Supported Models</h2>\n<p>GL-AX1800, GL-AXT1800, GL-MT2500/GL-MT2500A, GL-MT3000, GL-MT6000.</p>\n<h2>Improvement</h2>\n<ul>\n<li>Updated WiFi driver(MT3000).</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed an issue with DNS leaks when upgrading from version 4.5.x reserved configurations to 4.6.x with VPN connected.</li>\n<li>Fixed the issue that when the 5G main network is not a DFS channel, the 5G main network page will be opened again with a prompt of about 3s for DFS channel availability detection.</li>\n<li>Fixed a relay scan timeout issue when the WiFi was configured with DFS channels.</li>\n<li>Fixed the issue where the relay icon did not turn gray when disconnecting the relay connection while the internet connection mode was set to relay and wired.</li>\n<li>Fixed the issue where language packs were not retained after upgrading with preserved configuration.</li>\n<li>Fixed the issue where PC WebDAV access would show no data, after enabling WebDAV, inserting a USB drive, and rebooting.</li>\n<li>Fixed the issue where RTTY-WEB remote access encountered relay scan errors and failed to relay.</li>\n<li>Fixed a crash of the device's WiFi driver when connecting with a D-Link DWA-192 AC1900 network adapter to 2.4G WiFi.</li>\n<li>Corrected an issue where adding and applying any custom rule in parental control had no effect on Google Chrome.</li>\n<li>Fixed an issue where trunks were configured with static IPs, and the trunks showed up as connected even though the trunks were disconnected.</li>\n<li>Fixed the issue of DNS leakage when VPN Client and DNS encryption are enabled.</li>\n<li>Corrected a problem where switching internet connection modes did not update the IP address in DDNS resolution.</li>\n<li>Fixed an issue where videos and images on the USB drive could not be accessed after inserting a USB drive, enabling DLNA, and soft resetting the device.</li>\n<li>Resolved a DNS leak issue when switching VPN policy from global proxy to IP/domain-based mode.</li>\n<li>Fixed the issue that the client's hostname was reported to the relay's superior after the relay set a random MAC.</li>\n<li>Fixed the issue that the WAN port does not show IPv6 address when connecting to a VPN client and then enabling IPv6.</li>\n<li>Addressed a program crash caused by relay scanning when no other APs were nearby.</li>\n<li>Corrected a crash caused by wireless scanning of SSIDs containing carriage return characters.</li>\n<li>Fixed the issue where accessing the device management page using an IPv6 address displayed incorrect MAC cloning information for Ethernet and relay.</li>\n<li>Fixed the issue where the WebDAV function did not work properly when using an account or password with a length of 64-bit characters.</li>\n<li>Fixed the issue that after pulling Mullvad VPN configuration, when the corresponding Public Key is deleted from the Mullvad website and the configuration is pulled again, the IP address in the pulled configuration changes to 'The'.</li>\n<li>Resolved the issue of relay scanning crashing when IBSS exists in the surrounding area.</li>\n<li>Fixed the issue where firewall rules would occasionally disappear after rebooting the device following a connection to wgclient.</li>\n<li>Fixed the issue where dip switch is bound to wireguard client, the device turns on ovpn client, and restarting the device causes vpn policy to fail.</li>\n<li>Fixed the issue where the killswitch failed to work when the DNS service was proxied by the AdGuard program or an encrypted DNS program, and the VPN was in a connected state.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-mt6000-4.6.4-0905-1725504335.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt6000/release/openwrt-mt6000-4.6.4-0905-1725504335.bin",
+          "sha256": "f9bf50d5e2b3fbabc96353656970b825d3a95b613887db8b938809a18728dcd0",
+          "size": 49698795,
+          "compiled": "2024-09-05 10:13:35"
+        }
+      ]
+    },
+    {
+      "model": "mt6000",
+      "type": "ROUTER",
+      "version": "4.6.2",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-06-28 17:59:09",
+      "notes_html": "<h1>V4.6.2</h1>\n<h2>Overview</h2>\n<p>This version mainly provides the following improvements:</p>\n<ul>\n<li>Improved the user experience with the repeater feature. Resolved an issue where most hotspots using Captive Portal could not be repeated.</li>\n<li>Improved the display of IPv6 addresses, and added support for customization of the interface language packs.</li>\n</ul>\n<h2>Supported models</h2>\n<p>Flint (GL-AX1800), Slate AX (GL-AXT1800), Beryl AX (GL-MT3000), Brume 2 (GL-MT2500)/(GL-MT2500A), Flint 2 (GL-MT6000).</p>\n<h2>New features</h2>\n<ul>\n<li>Added the Login Mode for Public Hotspots and the Camouflage Mode. This resolved an issue where most hotspots using Captive Portal could not be repeated.</li>\n<li>Added the option to use a randomized BSSID to prevent devices from being traced by BSSID.</li>\n<li>Added the UI language pack management feature. This allows adding additional language packs and subscribing to language pack updates.</li>\n<li>Added an option to choose whether the VPN interface uses manually configured DNS. This allows using the VPN's DNS servers, if Encrypted DNS or AdGuard Home is enabled.</li>\n<li>Added support for port range forwarding and port forwarding rule prioritization options.</li>\n<li>Added TTL, HL, and MTU options for each interface.</li>\n<li>Added support for connecting to Wi-Fi via QR code.</li>\n</ul>\n<h2>Improvements</h2>\n<ul>\n<li>Optimized the repeater feature to enhance performance and user experience. Added support for configuring MAC address for SSIDs individually.</li>\n<li>Optimized the display of IPv6 address on the Internet page and the Client page.</li>\n<li>Optimized the MAC address setting logic to support cloning or setting random MAC addresses for each interface.</li>\n<li>Optimized the status display on the Tethering interface to make a clear distinction between 'disabled' and 'enabled but no device'.</li>\n<li>Optimized the port forwarding feature. It now has its own page within the admin panel and  can function simultaneously as DMZ. The port opening (previously on the Firewall page) has been moved to the Security page.</li>\n<li>Optimized the logic of jumping after LAN IP is modified so that users do not need to sign in again.</li>\n<li>Optimized the logic of guest network enabling. If guest Wi-Fi is disabled, guest network will also be disabled.</li>\n<li>Optimized the logic of toggle switches. When rebooting a device, the enabling status of corresponding services (such as VPN) will be set according to the status of the toggle switch.</li>\n<li>Removed the length restriction on mobile phone number in SMS sending and forwarding.</li>\n<li>Removed the option 'Force 20MHz Bandwidth For 2.4G' from the Repeater settings.</li>\n<li>Upgraded AdGuard Home to version 0.107.46.</li>\n</ul>\n<h2>Bug fixes</h2>\n<ul>\n<li>Fixed an issue where reserved IP addresses were incorrectly sorted by IP if the IP address range was large.</li>\n<li>Fixed instances where abnormal issues would occur during firmware grade when “keep settings” was selected during IPv6 mode.</li>\n<li>Fixed an issue where the reset feature would not work when Tailscale was enabled.</li>\n<li>Fixed an issue where parental controls would not properly resolve domain names using capital letters (e.g., WWW.GOOGLE.COM).</li>\n<li>Fixed an issue where manually configured routes would not work in some cases when the VPN client was in custom routing proxy mode.</li>\n<li>Fixed an issue where the cellular interface would incorrectly determine the internet status of the IPv6 protocol.</li>\n<li>Fixed an issue where the manual DNS server address in the DNS interface would be invalid after disabling AdGuard Home.</li>\n<li>Fixed an issue where the imported WireGuard profiles with multi-line AllowedIPs entries were parsed incorrectly.</li>\n<li>Fixed an issue where re-uploading an OpenVPN profile ZIP file with an additional certificate file would not overwrite the old certificate file upload the first time. (This caused some configurations provided by the VPN service providers to not update properly when manually uploaded again.)</li>\n<li>Fixed an issue where the router would not recognize USB cellular modems using the M2 EM05G model.</li>\n<li>Fixed an issue that prevented the VPN from properly following the interface connection status for failover to function when using policy-based proxy mode.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-mt6000-4.6.2-0628-1719570657.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt6000/release/openwrt-mt6000-4.6.2-0628-1719570657.bin",
+          "sha256": "e2d6f1ce8c24f1d8cc25753e602f5f42dc55d5fb7bb14361346985df7f74ace5",
+          "size": 49607234,
+          "compiled": "2024-06-28 17:59:09"
+        }
+      ]
+    },
+    {
+      "model": "mt6000",
+      "type": "ROUTER",
+      "version": "4.5.8",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-04-12 13:00:31",
+      "notes_html": "<h1>V4.5.8</h1>\n<h2>Overview</h2>\n<p>This firmware version brings significant enhancements to Wi-Fi stability and compatibility as well as provides fixes to security vulnerabilities.</p>\n<h2>Supported Models</h2>\n<p>GL-MT6000</p>\n<h2>Improvements</h2>\n<ul>\n<li>Optimized Wi-Fi network speeds and compatibility.</li>\n<li>Improved stability of Wi-Fi networks.</li>\n<li>Upgraded Tailscale to version 1.58.2.</li>\n</ul>\n<h2>Bug Fixes</h2>\n<ul>\n<li>Fixed an issue of slow download speeds with the 2.5Gbps ethernet port.</li>\n<li>Fixed an issue where Wi-Fi country code and power were shown inaccurately on the LuCI page.</li>\n<li>Fixed various known vulnerabilities.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-mt6000-4.5.8-0412-1712898190.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt6000/release/openwrt-mt6000-4.5.8-0412-1712898190.bin",
+          "sha256": "2b23e7309512b1614f3557fb01db71bad7aba01dbca387f2dd809481951e7da7",
+          "size": 48200832,
+          "compiled": "2024-04-12 13:00:31"
+        }
+      ]
+    },
+    {
+      "model": "mt6000",
+      "type": "ROUTER",
+      "version": "4.5.6",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-01-19 14:47:45",
+      "notes_html": "<h1>V4.5.6</h1>\n<h2>Bugfixes</h2>\n<ul>\n<li>Fixed wifi driver crash caused by null pointers.</li>\n<li>Fixed the issue of WiFi 160M speed reduction.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-mt6000-4.5.6-0119-1705633734.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt6000/release/openwrt-mt6000-4.5.6-0119-1705633734.bin",
+          "sha256": "40cb56474375622f8f60b04a988d5cc91b7c437a92abac616737e9df23d4344f",
+          "size": 50524850,
+          "compiled": "2024-01-19 14:47:45"
+        }
+      ]
+    },
+    {
+      "model": "mt6000",
+      "type": "ROUTER",
+      "version": "4.5.5",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2024-01-05 18:37:55",
+      "notes_html": "<h1>V4.5.5</h1>\n<h2>Bugfixes</h2>\n<ul>\n<li>Update WiFi firmware.</li>\n<li>Fixed hardware acceleration enabled, unable to connect to the network after lower level wds.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-mt6000-4.5.5-0105-1704449365.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt6000/release/openwrt-mt6000-4.5.5-0105-1704449365.bin",
+          "sha256": "62939271a2f78191b9013ee8b55a0e326311799a7149f94f19cec4376e3bb056",
+          "size": 50524870,
+          "compiled": "2024-01-05 18:37:55"
+        }
+      ]
+    },
+    {
+      "model": "mt6000",
+      "type": "ROUTER",
+      "version": "4.5.4",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2023-12-12 15:09:47",
+      "notes_html": "<h1>V4.5.4 - Dec 12 ,2023</h1>\n<h2>Bugfixes</h2>\n<ul>\n<li>Fixed the problem of probability crash when using 2.4G and 5Gwifi at the same time.</li>\n<li>Fixed abnormal restart of cloud platform service after long-term use.</li>\n</ul>\n<h2>Vulnerability fix</h2>\n<ul>\n<li>Fixed a vulnerability that allows arbitrary shell commands to be executed through carefully crafted package names. (CVE-2023-46454)</li>\n<li>Fixed an injection vulnerability in the gl_system_log and gl_crash_log interface in the logread module, which allows arbitrary shell commands to be executed via JSON parameters. (CVE-2023-50445)</li>\n<li>Fixed an injection vulnerability in the upgrade_online interface of the upgrade module, which allowed arbitrary shell commands to be executed through JSON parameters. (CVE-2023-50445)</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-mt6000-4.5.4-1212-1702364339.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt6000/release/openwrt-mt6000-4.5.4-1212-1702364339.bin",
+          "sha256": "0649291142da087c507f93adf04c14b075e38edef3e862bab6eb8d74e8cf8737",
+          "size": 50433299,
+          "compiled": "2023-12-12 15:09:47"
+        }
+      ]
+    },
+    {
+      "model": "mt6000",
+      "type": "ROUTER",
+      "version": "4.5.3",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2023-12-01 12:17:34",
+      "notes_html": "<h1>V4.5.3 - Dec 01 ,2023</h1>\n<h2>UI</h2>\n<ul>\n<li>Optimized language packs and prompts.</li>\n</ul>\n<h2>WiFi</h2>\n<ul>\n<li>Fixed the probabilistic crash problem and restart wifi after relaying.</li>\n</ul>\n<h2>IPv6</h2>\n<ul>\n<li>Fixed the low wired rate of pppoe in ipv6 native mode.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-mt6000-4.5.3-1201-1701400128.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt6000/release/openwrt-mt6000-4.5.3-1201-1701400128.bin",
+          "sha256": "44fd56b1fc71d75a1444806f22d845c9bd825211fd80606830735cbcaa193528",
+          "size": 50402305,
+          "compiled": "2023-12-01 12:17:34"
+        }
+      ]
+    },
+    {
+      "model": "mt6000",
+      "type": "ROUTER",
+      "version": "4.5.2",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2023-11-13 15:50:20",
+      "notes_html": "<h1>V4.5.2 - Nov 13 ,2023</h1>\n<h2>UI</h2>\n<ul>\n<li>Optimized language packs and prompts.</li>\n</ul>\n<h2>Tethering</h2>\n<ul>\n<li>Compatible with iOS 16.5.</li>\n</ul>\n<h2>Upgrade</h2>\n<ul>\n<li>Resolve occasional configuration loss during online upgrades.</li>\n<li>Network Storage</li>\n<li>Address WebDAV and Samba exceptions related to anonymous access.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-mt6000-4.5.2-1113-1699861035.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt6000/release/openwrt-mt6000-4.5.2-1113-1699861035.bin",
+          "sha256": "ee0252409ab844bd3a6dacade348a066e5a6df7c89cf68644bdafa4a5dd02462",
+          "size": 51241847,
+          "compiled": "2023-11-13 15:50:20"
+        }
+      ]
+    },
+    {
+      "model": "mt6000",
+      "type": "ROUTER",
+      "version": "4.5.0",
+      "stage": "RELEASE",
+      "channel": "stable",
+      "released": "2023-10-17 20:10:22",
+      "notes_html": "<h1>V4.5.0</h1>\n<h2>Bug fix</h2>\n<ul>\n<li>GL.iNet SDK support MT6000.</li>\n</ul>\n",
+      "partner": null,
+      "files": [
+        {
+          "name": "openwrt-mt6000-4.5.0-1018-1697596347.bin",
+          "url": "https://fw.gl-inet.com/firmware/mt6000/release/openwrt-mt6000-4.5.0-1018-1697596347.bin",
+          "sha256": "8e0fe622394a20eef9d7dc352caa1db448f91b5519fa57e88c73c58976011e7d",
+          "size": 51169888,
+          "compiled": "2023-10-17 20:10:22"
+        }
+      ]
+    }
+  ]
+}
