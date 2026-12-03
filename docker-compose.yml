@@ -1,0 +1,34 @@
+name: gl-firmware-mirror
+
+services:
+  mirror:
+    image: ghcr.io/wickedyoda/gl-firmware-mirror:${IMAGE_TAG:-latest}
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: gl-firmware-mirror
+    restart: unless-stopped
+    ports:
+      - "${BIND_ADDRESS:-0.0.0.0}:${PORT:-8080}:8080"
+    environment:
+      TZ: ${TZ:-Etc/UTC}
+      # Host used in the download links. Set this to the URL people actually use.
+      MIRROR_BASE_URL: ${MIRROR_BASE_URL:-}
+      # Catalogue refresh, seconds (default 6h).
+      REFRESH_INTERVAL: ${REFRESH_INTERVAL:-21600}
+      REFRESH_ON_START: ${REFRESH_ON_START:-true}
+      # Firmware mirroring. Leave MIRROR_MODELS empty for a catalogue-only site
+      # whose download links point at fw.gl-inet.com.
+      MIRROR_MODELS: ${MIRROR_MODELS:-}
+      MIRROR_CHANNEL: ${MIRROR_CHANNEL:-stable}
+      MIRROR_JOBS: ${MIRROR_JOBS:-2}
+      MIRROR_INTERVAL: ${MIRROR_INTERVAL:-86400}
+      MIRROR_ON_START: ${MIRROR_ON_START:-true}
+    volumes:
+      - ${DATA_PATH:-./data}:/data
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8080/healthz"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
