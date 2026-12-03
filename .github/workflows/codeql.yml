@@ -20,7 +20,7 @@ concurrency:
 
 jobs:
   analyze:
-    name: Analyze (go)
+    name: Analyze (python)
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
@@ -34,4 +34,4 @@ jobs:
 
       - uses: github/codeql-action/analyze@v4
         with:
-          category: "/language:go"
+          category: "/language:python"
