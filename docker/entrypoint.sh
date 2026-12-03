@@ -21,7 +21,7 @@ MIRROR_ON_START="${MIRROR_ON_START:-true}"
 if ! mkdir -p "$CATALOG_DIR" "$FILES_DIR" 2>/dev/null; then
     echo "[entrypoint] WARNING: $DATA_DIR is not writable by uid $(id -u)."
     echo "[entrypoint]   Bind mount? Run: chown -R $(id -u):$(id -g) <host path>"
-    echo "[entrypoint]   Or use the named volume from docker-compose.yml."
+    echo "[entrypoint]   Or use the named volume from docker-compose/.env."
     echo "[entrypoint]   Serving the catalogue baked into the image; mirroring disabled."
     CATALOG_DIR=/app/catalog
     FILES_DIR=/app/catalog/files

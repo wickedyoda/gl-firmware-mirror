@@ -15,7 +15,8 @@ node_modules/
 # Local environment
 .env
 .env.*
-!.env.example
+# the deployment bundle ships a .env with configuration only, no credentials
+!docker-compose/.env
 
 # Editors / OS
 .idea/

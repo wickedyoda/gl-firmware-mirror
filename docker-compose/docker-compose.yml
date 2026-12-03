@@ -1,0 +1,49 @@
+name: gl-firmware-mirror
+
+# Deployment bundle. Copy this folder to the host, edit .env, then:
+#
+#   docker compose pull && docker compose up -d     # the published image
+#   docker compose up -d --build                    # build from the repo above
+#
+# The image runs as uid 100 (nginx), so if DATA_PATH points at a host directory it
+# has to be owned by that uid once, before the first start:
+#   mkdir -p data && chown -R 100:101 data
+
+services:
+  mirror:
+    image: ghcr.io/wickedyoda/gl-firmware-mirror:${IMAGE_TAG:-latest}
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    container_name: gl-firmware-mirror
+    restart: unless-stopped
+    ports:
+      - "${BIND_ADDRESS:-127.0.0.1}:${PORT:-8080}:8080"
+    environment:
+      TZ: ${TZ:-Etc/UTC}
+      # Base URL used in the download links. Set it to the URL people actually use.
+      MIRROR_BASE_URL: ${MIRROR_BASE_URL:-}
+      # Catalogue refresh, seconds.
+      REFRESH_INTERVAL: ${REFRESH_INTERVAL:-21600}
+      REFRESH_ON_START: ${REFRESH_ON_START:-true}
+      # Firmware mirroring. Empty MIRROR_MODELS = catalogue-only site whose links
+      # point at fw.gl-inet.com.
+      MIRROR_MODELS: ${MIRROR_MODELS:-}
+      MIRROR_CHANNEL: ${MIRROR_CHANNEL:-stable}
+      MIRROR_JOBS: ${MIRROR_JOBS:-2}
+      MIRROR_INTERVAL: ${MIRROR_INTERVAL:-86400}
+      MIRROR_ON_START: ${MIRROR_ON_START:-true}
+    volumes:
+      # Empty DATA_PATH gives a named volume, which Docker initialises from the
+      # image — correct ownership on the first start, nothing to chown. Set
+      # DATA_PATH=./data to keep the firmware in a directory beside this file.
+      - ${DATA_PATH:-gl-firmware-mirror-data}:/data
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8080/healthz"]
+      interval: 30s
+      timeout: 5s
+      start_period: 20s
+      retries: 3
+
+volumes:
+  gl-firmware-mirror-data:
