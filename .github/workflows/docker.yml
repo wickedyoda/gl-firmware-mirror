@@ -58,12 +58,32 @@ jobs:
           cache-from: type=gha
           cache-to: type=gha,mode=max
 
-      - name: Smoke test the built image
-        if: github.event_name == 'pull_request'
+      # The image published to GHCR must be the image that was tested. Before this,
+      # the smoke test ran only on pull_request, so everything landing on `main` was
+      # published unverified.
+      - name: Choose the image under test
+        id: pick
         run: |
           set -euo pipefail
-          docker build -t gl-firmware-mirror:test .
-          docker run -d --name smoke -p 18080:8080 gl-firmware-mirror:test
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            docker build -t gl-firmware-mirror:test .
+            echo "image=gl-firmware-mirror:test" >> "$GITHUB_OUTPUT"
+          else
+            # First tag of the newline-separated list. No pipeline: piping into
+            # head/grep closes the pipe early and fails the step under pipefail.
+            TAGS="${{ steps.meta.outputs.tags }}"
+            echo "image=${TAGS%%$'\n'*}" >> "$GITHUB_OUTPUT"
+          fi
+        shell: bash
+
+      - name: Smoke test the image
+        env:
+          IMAGE: ${{ steps.pick.outputs.image }}
+        run: |
+          set -euo pipefail
+          echo "testing $IMAGE"
+          docker pull "$IMAGE"
+          docker run -d --name smoke -p 18080:8080 "$IMAGE"
           trap 'docker rm -f smoke >/dev/null 2>&1 || true' EXIT
 
           for i in $(seq 1 30); do
@@ -89,3 +109,8 @@ jobs:
           code="$(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:18080/firmware/nope.bin)"
           [ "$code" = "404" ] || { echo "expected 404 for a missing file, got $code"; exit 1; }
           echo "404 for a missing file: ok"
+
+          # The runtime identity is a security property, so test it rather than trust it.
+          uid="$(docker exec smoke id -u)"
+          [ "$uid" = "100" ] || { echo "expected uid 100 (nginx), got $uid"; exit 1; }
+          echo "runs as uid $uid (non-root): ok"
