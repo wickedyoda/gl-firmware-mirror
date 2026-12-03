@@ -64,11 +64,28 @@ jobs:
           set -euo pipefail
           docker build -t gl-firmware-mirror:test .
           docker run -d --name smoke -p 18080:8080 gl-firmware-mirror:test
+          trap 'docker rm -f smoke >/dev/null 2>&1 || true' EXIT
+
           for i in $(seq 1 30); do
-            if curl -fsS http://127.0.0.1:18080/healthz >/dev/null 2>&1; then break; fi
+            if curl -fsS http://127.0.0.1:18080/healthz >/dev/null; then break; fi
             sleep 2
           done
-          curl -fsS http://127.0.0.1:18080/healthz
-          curl -fsS http://127.0.0.1:18080/ | grep -q 'class="model"'
-          curl -fsS http://127.0.0.1:18080/catalog.json | head -c 200
-          docker rm -f smoke
+          curl -fsS http://127.0.0.1:18080/healthz; echo
+
+          # Read the bodies to files: piping into `head`/`grep -q` closes the pipe
+          # early and curl exits 23 on the SIGPIPE, failing the step for no reason.
+          curl -fsS http://127.0.0.1:18080/ -o /tmp/page.html
+          curl -fsS http://127.0.0.1:18080/catalog.json -o /tmp/catalog.json
+          python3 - <<'PY'
+          import json
+          page = open("/tmp/page.html", encoding="utf-8").read()
+          cat = json.load(open("/tmp/catalog.json", encoding="utf-8"))
+          assert 'class="model"' in page, "page has no model cards"
+          assert cat["stats"]["files"] > 0, "catalogue is empty"
+          print(f'page ok ({len(page)} bytes), catalogue ok '
+                f'({cat["stats"]["models"]} models, {cat["stats"]["files"]} files)')
+          PY
+
+          code="$(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:18080/firmware/nope.bin)"
+          [ "$code" = "404" ] || { echo "expected 404 for a missing file, got $code"; exit 1; }
+          echo "404 for a missing file: ok"
