@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-only
+# Copyright (C) 2026 WickedYoda
 """Crawl the public GL.iNet firmware catalogue into a JSON index.
 
 The download site (dl.gl-inet.com) is a single-page app over a public API at

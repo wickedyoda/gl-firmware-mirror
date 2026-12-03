@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-only
+# Copyright (C) 2026 WickedYoda
 """Mirror firmware files listed in the catalogue, verifying every sha256.
 
     ./scripts/mirror.py --list                 # what would be downloaded
@@ -29,6 +31,7 @@ import urllib.parse
 import urllib.request
 
 UA = "gl-firmware-mirror/1.0 (+https://github.com/wickedyoda/gl-firmware-mirror)"
+FILES_HOST = os.environ.get("GLFW_FILES_HOST", "fw.gl-inet.com")
 CHUNK = 1 << 20  # 1 MiB
 
 
@@ -66,16 +69,18 @@ def already_good(path: str, want: str | None) -> bool:
 
 
 def check_url(url: str) -> str:
-    """Refuse anything that is not https.
+    """Refuse anything that is not https on the expected download host.
 
     The URL comes from the catalogue, and the catalogue is input: treat it as
-    untrusted. This guard is what makes the urlopen below safe.
+    untrusted. Pinning the host as well as the scheme means a tampered or rewritten
+    catalogue cannot point the downloader at somewhere else. This guard is what makes
+    the urlopen below safe.
     """
     parsed = urllib.parse.urlparse(url)
     if parsed.scheme != "https":
         raise ValueError(f"refusing non-https URL: {url}")
-    if not parsed.hostname:
-        raise ValueError(f"refusing URL with no host: {url}")
+    if parsed.hostname != FILES_HOST:
+        raise ValueError(f"refusing host {parsed.hostname!r}; expected {FILES_HOST!r}")
     return url
 
 
